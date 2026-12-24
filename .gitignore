@@ -1,0 +1,11 @@
+node_modules
+.next
+.corpus
+.env*
+.vercel
+next-env.d.ts
+*.tsbuildinfo
+.DS_Store
+.playwright-mcp
+
+*.tsbuildinfo
