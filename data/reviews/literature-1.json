@@ -1,0 +1,381 @@
+[
+ {
+  "tm": "61652",
+  "status": "already known",
+  "knownFrom": "A. S. Hunt, P.Oxy. VIII (1911) 251-253 no. 1151 (his translation gives John 1:1-3); B. C. Jones, New Testament Texts on Greek Amulets (2016) 134-140 no. 17; A. Luijendijk in Daughters of Hecate (2014) 418-433",
+  "checks": [
+   {
+    "source": "DCLP/LDAB record (local)",
+    "url": ".corpus/idp/DCLP/61/61652.xml",
+    "result": "Content field: 'New Testament; amulet against fever for a woman with references to the gospel of Johannes'. Lists Jones no. 17, Luijendijk, de Bruyn checklist no. 21 and others."
+   },
+   {
+    "source": "P.Oxy. VIII translation in papyri.info data (local)",
+    "url": ".corpus/idp/Translations/61/61652-1.xml",
+    "result": "Hunt's translation renders the John 1:1-3 passage in full."
+   },
+   {
+    "source": "Kyprianos database M420",
+    "url": "https://www.coptic-magic.phil.uni-wuerzburg.de/index.php/manuscript/kyp-m420",
+    "result": "Describes it as an amulet 'citing the Gospel of John'; bibliography includes Hunt, Jones, Luijendijk, Meyer-Smith."
+   },
+   {
+    "source": "WebSearch",
+    "url": "query: Sanzo P.Oxy. 8.1151 amulet John 1:1-3 Joannia",
+    "result": "Results describe the John 1:1, 3 quotation; one lists it as New Testament amulet T9."
+   }
+  ],
+  "notOpened": [
+   "Jones 2016 and Luijendijk 2014 themselves (seen only as citations)"
+  ],
+  "why": "One of the best-known Gospel amulets; the quotation has been in print since 1911."
+ },
+ {
+  "tm": "77998",
+  "status": "already known",
+  "knownFrom": "4CARE artefact 1336 (V. Schram, 2021): the letter closes with 'a quotation from the Pauline epistles'; it cites the ed. pr. (Papapolychroniou 2000, no. 5), Bagnall-Cribiore 2006, 326, and Choat 2006 and 2017",
+  "checks": [
+   {
+    "source": "4CARE artefact 1336",
+    "url": "https://4care-skos.mf.no/4care-artefacts/1336",
+    "result": "States that the letter closes with 'a quotation from the Pauline epistles' and tags it 'Biblical quote or paraphrase'. Names no verse."
+   },
+   {
+    "source": "HGV metadata (local)",
+    "url": ".corpus/idp/HGV_meta_EpiDoc/HGV78/77998.xml",
+    "result": "Edition and BL XII 9 references; no biblical note."
+   }
+  ],
+  "notOpened": [
+   "P.Benaki 5 (2000)",
+   "Bagnall-Cribiore, Women's Letters, 326",
+   "Choat 2017, 42 n. 143"
+  ],
+  "why": "The closing grace is already identified as Pauline. The same wording fits Phil 4:23 and Phlm 25, so no single verse should be claimed. The 'all greet you' half is an ordinary letter greeting."
+ },
+ {
+  "tm": "78964",
+  "status": "unchecked",
+  "knownFrom": null,
+  "checks": [
+   {
+    "source": "HGV page",
+    "url": "https://aquila.zaw.uni-heidelberg.de/hgv/78964",
+    "result": "Catalogued as 'Gebet' on plaster (Gips); cites BL XI 237, XII 232 and CE 77 (2002) 339. No biblical note."
+   },
+   {
+    "source": "papyri.info edition data (local)",
+    "url": ".corpus/idp/DDbDP/78/78964.xml",
+    "result": "Text and publications (BASP 31, SEG 44 1436, SB 22 15375); no commentary."
+   },
+   {
+    "source": "Ed. pr., NYU archive copy",
+    "url": "https://archive.nyu.edu/bitstream/2451/63115/1/D125-Abu%20Shaar%201992-3.pdf",
+    "result": "Not readable: site under maintenance (503)."
+   },
+   {
+    "source": "Ed. pr., BASP 31 at Michigan",
+    "url": "https://quod.lib.umich.edu/b/basp/0599796.0031.003?rgn=full+text",
+    "result": "Not readable: 403."
+   },
+   {
+    "source": "WebSearch, three queries",
+    "url": "queries on Abu Sha'ar prayer, BASP 31, SEG 44 1436, God of our fathers",
+    "result": "Found the article but no text of its notes on no. 4."
+   },
+   {
+    "source": "Local corpus phrase search",
+    "url": ".corpus/idp/DDbDP/244/244072.xml",
+    "result": "The same 'God of our fathers Abraham and Isaac and Jacob' formula opens another Christian prayer (TM 244072, SB 30 17596)."
+   }
+  ],
+  "notOpened": [
+   "Bagnall-Sheridan, BASP 31 (1994) 109-120, no. 4 (free online, but both copies failed today)",
+   "SEG 44 1436",
+   "BL XI 237, XII 232",
+   "CE 77 (2002) 339"
+  ],
+  "why": "The only source likely to settle it, the first edition, could not be read. The phrase is a common prayer formula (also Exod 3:15-16, Acts 3:13), so a specific link to Ode 8:1 (the 'Odae 8' of the lead is the Prayer of Manasseh) is weak. Retry the NYU copy."
+ },
+ {
+  "tm": "33599",
+  "status": "worth asking a papyrologist",
+  "knownFrom": null,
+  "checks": [
+   {
+    "source": "papyri.info",
+    "url": "https://papyri.info/hgv/33599",
+    "result": "Not readable: bot-check page only. Not counted as a sound check."
+   },
+   {
+    "source": "4CARE artefact 1623",
+    "url": "https://4care-skos.mf.no/4care-artefacts/1623",
+    "result": "Full record (V. Landau, 2023) with bibliography. Selection criteria are only Christian terms/formulas and nomina sacra; the 'Biblical quote or paraphrase' tag, used on other letters, is absent. No mention of Philemon."
+   },
+   {
+    "source": "HGV page",
+    "url": "https://aquila.zaw.uni-heidelberg.de/hgv/33599",
+    "result": "Cites Harrauer no. 215, Kim pp. 98-101, BL IX 205. No biblical note (HGV does note biblical quotations for some other letters)."
+   },
+   {
+    "source": "CEDOPAL list of Christian letters with literary citations (state of 2011)",
+    "url": "https://www.cedopal.uliege.be/upload/docs/application/pdf/2022-05/lettres_chretiennes_litt.pdf",
+    "result": "Read in full (27 entries, including 'reminiscences'). P.Oxy. 3858 is not listed. The list is selective: it also omits P.Lond. VI 1927, which certainly quotes Paul."
+   },
+   {
+    "source": "MultiPal document 282",
+    "url": "https://www.multipal.fr/en/palaeography/documents/282/",
+    "result": "Transcription and note on the hand; no biblical parallel."
+   },
+   {
+    "source": "Blumell 2011, Christians on the Move",
+    "url": "https://www.philipharland.com/travel/Blumell%202011%20Christians%20on%20the%20Move%20Oxyrhynchus.pdf",
+    "result": "Extracted text searched: 3858 appears in the table of Christian letters; no mention of Philemon."
+   },
+   {
+    "source": "Blumell-Wayment, Christian Oxyrhynchus, table of contents",
+    "url": "https://urn.ub.unibe.ch/urn:ch:slsp:zbz:9781602585393:ihv:pdf",
+    "result": "The letter is re-edited there as no. 151, p. 567. Contents page only; the notes were not seen."
+   },
+   {
+    "source": "Kim dissertation (Trier 2011)",
+    "url": "https://ubt.opus.hbz-nrw.de/opus45-ubtr/files/416/Kim_Chinook_Dissertation.pdf",
+    "result": "Not readable: bot check."
+   },
+   {
+    "source": "Oxford Research Archive page",
+    "url": "https://portal.sds.ox.ac.uk/articles/online_resource/P_Oxy_LVI_3858_Barys_to_Diogenes/21176557",
+    "result": "Not readable: 403."
+   },
+   {
+    "source": "WebSearch, eight queries",
+    "url": "queries combining 3858, Barys, Philemon, Phlm, Blumell, Choat, Kim, Arzt-Grabner, Fournet",
+    "result": "No result linking this letter to Philemon."
+   },
+   {
+    "source": "Local corpus phrase search",
+    "url": ".corpus/idp/DDbDP",
+    "result": "'which you have toward' (ἣν ἔχεις πρός) also occurs in non-Christian papyri (e.g. TM 31776, 3424, 18870), so that part alone proves nothing."
+   }
+  ],
+  "notOpened": [
+   "P.Oxy. LVI (1989) 117-120, ed. Sirivianou: introduction and notes",
+   "Blumell-Wayment, Christian Oxyrhynchus (2015) no. 151, p. 567",
+   "Blumell, Lettered Christians (2012), section on scriptural echoes and Index of Biblical References",
+   "Kim, Gruesse in Gott, dem Herrn! (2011) 98-101",
+   "Choat 2006, Belief and Cult, and his chapter 'Echo and Quotation of the New Testament in Papyrus Letters' (2006) 267-292",
+   "Arzt-Grabner, Philemon (2003)",
+   "BL IX 205",
+   "In-copyright scans on archive.org, scribd, dokumen.pub and ebin.pub were deliberately not opened"
+  ],
+  "why": "No mention found, but every work most likely to mention it is unread; start with Christian Oxyrhynchus p. 567 and the 1989 notes. The letter has 'piety' (θεοσέβειαν) where Philemon has 'faith', and 'toward us' where Philemon has 'toward the Lord Jesus': at most an echo, not a quotation. Our own observation, unsourced: 'not commanding' (οὐκ ἐπιτάσσων, l. 13) also recalls Phlm 8-9 and 2 Cor 8:8, which would strengthen a Pauline echo."
+ },
+ {
+  "tm": "341737",
+  "status": "already known",
+  "knownFrom": "L. Berkes, 'Schreibuebungen mit einem Psalm-Zitat: Neues aus der Verwaltung des Fayums im 8. Jh.', ZPE 188 (2014) 241-244",
+  "checks": [
+   {
+    "source": "ZPE 188 contents, What's New in Papyrology",
+    "url": "http://papyrology.blogspot.com/2014/02/zpe-188-2014.html",
+    "result": "Gives the first edition's title, which itself announces a psalm quotation; starts p. 241."
+   },
+   {
+    "source": "HGV metadata (local)",
+    "url": ".corpus/idp/HGV_meta_EpiDoc/HGV342/341737.xml",
+    "result": "Keywords 'Schreibuebung', 'Psalm'."
+   }
+  ],
+  "notOpened": [
+   "The ZPE article itself"
+  ],
+  "why": "The first editor put the psalm quotation in his title. The lead's label is wrong: the words are Psalm 109:1 LXX (110:1), which Acts 2:34 quotes."
+ },
+ {
+  "tm": "36021",
+  "status": "already known",
+  "knownFrom": "K. Treu, 'Ein Papyrusbrief mit Pauluszitaten (Berlin P. 13889)', Studia Evangelica VI (TU 112, 1973) 534ff.; G. H. R. Horsley, New Documents 2 (1982) 154-158 no. 97",
+  "checks": [
+   {
+    "source": "Berliner Papyrusdatenbank P. 13889",
+    "url": "https://berlpap.smb.museum/03918/",
+    "result": "Title 'Private letter with Pauline quotations'; cites Treu 1973, Horsley 1982 and ZPE 131 (2000) 122 n. 26."
+   },
+   {
+    "source": "HGV page",
+    "url": "https://aquila.zaw.uni-heidelberg.de/hgv/36021",
+    "result": "Title 'Privatbrief mit Pauluszitaten'; keyword 'Bibel (Zitat)'."
+   }
+  ],
+  "notOpened": [
+   "Treu 1973",
+   "Horsley 1982"
+  ],
+  "why": "The Pauline quotations are the title of the first edition."
+ },
+ {
+  "tm": "220289",
+  "status": "already known",
+  "knownFrom": "A. Boud'hors and C. Heurtel, O.Frange (2010) no. 751, as summarised in HGV: 'Sentences de Menandre, citation biblique et invocation en grec'",
+  "checks": [
+   {
+    "source": "HGV metadata (local)",
+    "url": ".corpus/idp/HGV_meta_EpiDoc/HGV221/220289.xml",
+    "result": "Keywords: school exercise; 'Sentences de Menandre, citation biblique et invocation en grec'. Names no verse."
+   },
+   {
+    "source": "papyri.info edition data (local)",
+    "url": ".corpus/idp/DDbDP/220/220289.xml",
+    "result": "Lists later treatments: CPF 2.2 pp. 137-138 no. MS 11 (2015) and BASP 53 (2016) 275-282. No note naming the verse."
+   },
+   {
+    "source": "WebSearch, two queries",
+    "url": "queries: O.Frange 751 Menander Matthew 25:13; BASP 53 275-282",
+    "result": "No page discussing the verse was found."
+   }
+  ],
+  "notOpened": [
+   "O.Frange 751 (2010)",
+   "CPF 2.2 (2015) 137-138",
+   "BASP 53 (2016) 275-282 (download refused)"
+  ],
+  "why": "A biblical quotation is already recorded here. We did not see which verse the editors name, though only Matt 25:13 (cf. 24:42) fits the wording."
+ },
+ {
+  "tm": "39851",
+  "status": "rejected",
+  "knownFrom": null,
+  "checks": [
+   {
+    "source": "Local corpus phrase search",
+    "url": ".corpus/idp/DDbDP",
+    "result": "'before every magistracy and authority' (ἐπὶ πάσης ἀρχῆς καὶ ἐξουσίας) recurs in at least twelve other Byzantine legal documents, e.g. TM 18404, 18440, 18905, 18923, 19677, 15321, 21416, 38237, usually after 'produced everywhere', as here."
+   },
+   {
+    "source": "HGV metadata (local)",
+    "url": ".corpus/idp/HGV_meta_EpiDoc/HGV40/39851.xml",
+    "result": "Bibliography (Krause, Harrauer, BL); no biblical note."
+   },
+   {
+    "source": "WebSearch, four queries",
+    "url": "queries on the testament of Abraham, Ephesians 1:21, Garel, and the legal formula",
+    "result": "No source connecting the clause to Ephesians."
+   }
+  ],
+  "notOpened": [
+   "Garel, Heritage et transmission dans le monachisme egyptien (IFAO 2020)",
+   "Kenyon, P.Lond. I (1893)",
+   "MacCoull's translation (2000)"
+  ],
+  "why": "Standard legal wording: the will is to be valid before every court and authority. TM 18905 extends the formula with 'throne and lordship' (cf. Col 1:16), so the formula may have a biblical flavour in general, but that is not a find in this will."
+ },
+ {
+  "tm": "32660",
+  "status": "already known",
+  "knownFrom": "H. I. Bell, Jews and Christians in Egypt (1924) 110-113 no. 1927, note to ll. 44-47: 'Eph. v, 16'",
+  "checks": [
+   {
+    "source": "Bell 1924, full text",
+    "url": "https://www.cristoraul.org/ENGLISH/readinghall/THIRDMILLENNIUMLIBRARY/THE-IMPERIAL-CRISIS-AND-RECOVERY/pdf_library/Jews-and-Christians-in-Egypt.pdf",
+    "result": "P. 113, note to ll. 44-47: 'Eph. v, 16'; Bell also calls it 'a loose quotation' and prints it in quotation marks in the translation."
+   },
+   {
+    "source": "4CARE artefact 351",
+    "url": "https://4care-skos.mf.no/4care-artefacts/351/",
+    "result": "States that the recto quotes Ephesians 5:16 (ll. 44-47); also lists Blumell-Wayment 2015 no. 145."
+   }
+  ],
+  "notOpened": [],
+  "why": "Identified by the first editor; the letter itself credits 'the thrice-blessed apostle'."
+ },
+ {
+  "tm": "37198",
+  "status": "already known",
+  "knownFrom": "The papyrus is a published biblical witness: LDAB 3192 / TM 62033 = MPER N.S. 4 9 (1946), Rahlfs-Fraenkel 2091, 'Psalm 034 + Ode 8 (= Daniel 3, 73-76)'; the papyri.info commentary on CPR 14 13 l. 4 links the added lines to it",
+  "checks": [
+   {
+    "source": "papyri.info",
+    "url": "https://papyri.info/hgv/37198",
+    "result": "Not readable: bot-check page only. Not counted as a sound check."
+   },
+   {
+    "source": "papyri.info edition data for CPR 14 13, line commentary (local)",
+    "url": ".corpus/idp/DDbDP/37/37198.xml",
+    "result": "Note on l. 4: this and the next line are in a calligraphic bookhand, 'likely related to the psalm on the back of the papyrus (TM 62033 ...)', though not part of Psalm 34 and not in the same hand. Does not name Daniel."
+   },
+   {
+    "source": "DCLP/LDAB record TM 62033 (local)",
+    "url": ".corpus/idp/DCLP/62/62033.xml",
+    "result": "P.Vindob. G 26205 + 26607 verso, Arsinoites, 6th-7th c.: 'Psalm 034 + Ode 8 (= Daniel 3, 73-76)'. Cites JOeB 35 (1985) 123-127, Biblos 44 (1995) 193-195, Rahlfs-Fraenkel 2091 (p. 411)."
+   },
+   {
+    "source": "WebSearch",
+    "url": "query: review CPR XIV Fantoni Nr. 13 Bibelzitat Daniel",
+    "result": "A search summary of the P.Coles bibliography equates CPR XIV 13 with LDAB 3192. The page itself (unauthorised copy) was not opened."
+   },
+   {
+    "source": "HGV page",
+    "url": "https://aquila.zaw.uni-heidelberg.de/hgv/37198",
+    "result": "Contract only; BL X 54-55; no biblical note."
+   },
+   {
+    "source": "WebSearch, four queries",
+    "url": "queries on CPR XIV 13, Benedicite, G 26205",
+    "result": "Confirmed the TM 62033 record; found nothing else."
+   },
+   {
+    "source": "Tyche, Textbeitraege zu CPR XIV",
+    "url": "https://tyche.univie.ac.at/index.php/tyche/article/download/4585/4381/8851",
+    "result": "Not readable: bot check."
+   },
+   {
+    "source": "Trismegistos",
+    "url": "https://trismegistos.org/tm/detail.php?tm=37198",
+    "result": "Not readable: 403."
+   }
+  ],
+  "notOpened": [
+   "CPR XIV 13 (Fantoni 1989)",
+   "MPER N.S. 4 9 (1946)",
+   "JOeB 35 (1985) 123-127",
+   "Biblos 44 (1995) 193-195",
+   "Rahlfs-Fraenkel p. 411",
+   "BL X 54-55"
+  ],
+  "why": "'Lightnings and clouds, bless the Lord' is Daniel 3:73, the first verse of the range already catalogued for this papyrus. One inference: no source we read says in so many words that ll. 4-5 are the Daniel verses, but the range, papyrus and date all match. JOeB 1985 or Rahlfs-Fraenkel should state it outright."
+ },
+ {
+  "tm": "16855",
+  "status": "worth asking a papyrologist",
+  "knownFrom": null,
+  "checks": [
+   {
+    "source": "Bell 1924, full text (pp. 80-86, no. 1917)",
+    "url": "https://www.cristoraul.org/ENGLISH/readinghall/THIRDMILLENNIUMLIBRARY/THE-IMPERIAL-CRISIS-AND-RECOVERY/pdf_library/Jews-and-Christians-in-Egypt.pdf",
+    "result": "Translation and notes read (rough OCR). Bell translates 'to him to whom God is compassionate and merciful so do you too be compassionate and merciful'; his notes on ll. 18-24 give no biblical reference."
+   },
+   {
+    "source": "4CARE artefact 220",
+    "url": "https://4care-skos.mf.no/4care-artefacts/220/",
+    "result": "No biblical reference and no 'Biblical quote or paraphrase' tag, though a neighbouring Meletian letter (artefact 218) has one. Cites Choat 2006, 120, Hauben 2002 and others."
+   },
+   {
+    "source": "CEDOPAL list of Christian letters with literary citations",
+    "url": "https://www.cedopal.uliege.be/upload/docs/application/pdf/2022-05/lettres_chretiennes_litt.pdf",
+    "result": "Not listed (selective list)."
+   },
+   {
+    "source": "HGV metadata (local)",
+    "url": ".corpus/idp/HGV_meta_EpiDoc/HGV17/16855.xml",
+    "result": "BL references and Hauben, AncSoc 32; no biblical note."
+   }
+  ],
+  "notOpened": [
+   "Choat, Belief and Cult (2006) 120",
+   "Choat, 'Echo and Quotation of the New Testament in Papyrus Letters' (2006)",
+   "Hauben, AncSoc 32 (2002) 337-352",
+   "BL II.2 88, III 100, VIII 195, XII 110"
+  ],
+  "why": "Low priority, and Psalm 85:15 is probably the wrong verse: 'compassionate and merciful' is a stock description of God (Exod 34:6, Ps 102:8, 110:4). Our own observation, unsourced: the sentence 'as God is compassionate ... so you too be compassionate' is closer to Luke 6:36. If asked about, ask about Luke 6:36."
+ }
+]

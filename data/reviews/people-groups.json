@@ -1,0 +1,288 @@
+[
+ {
+  "clue": "alias",
+  "key": [
+   "ιρακλ",
+   "διμιτρ",
+   "σαραπιον"
+  ],
+  "series": 2,
+  "places": [
+   "Oxyrhynchos"
+  ],
+  "archive": false,
+  "docs": [
+   {
+    "tm": "16602",
+    "ref": "P.Oxy. 40 2894 col. 2",
+    "lo": 270,
+    "hi": 270,
+    "place": "Oxyrhynchos",
+    "title": "Applications to Receive the Dole",
+    "context": "Ἔρωτος ἐπιδέδωκα. Αὐρήλιος Ἡρακλῆς ὁ καὶ Δημήτριος Σαραπίωνος ἔγραψα ὑπὲρ αὐτοῦ"
+   },
+   {
+    "tm": "30199",
+    "ref": "P.Oxy. Hels. 43",
+    "lo": 276,
+    "hi": 300,
+    "place": "Oxyrhynchos",
+    "title": "Acknowledgement of a Loan of Money",
+    "context": "μητρὸς Ἀμμωνοῦτος καὶ Ἡρακλήῳ τῷ καὶ Δημητρίῳ Σαραπίωνος μητρὸς Τασαραπίωνος ἀμφοτέροις"
+   }
+  ],
+  "id": "P018"
+ },
+ {
+  "clue": "alias",
+  "key": [
+   "σαραπU",
+   "ταδιογ",
+   "διογενU"
+  ],
+  "series": 2,
+  "places": [
+   "Oxyrhynchos",
+   "Oxyrhynchos (?)"
+  ],
+  "archive": false,
+  "docs": [
+   {
+    "tm": "30259",
+    "ref": "Aegyptus 60 (1980), p. 124-125",
+    "lo": 214,
+    "hi": 225,
+    "place": "Oxyrhynchos (?)",
+    "title": "Landregister",
+    "context": "πα τριώβολον […] Σαραποῦς ἡ καὶ Ταδιογᾶς Διογένους ἄρουραι γίνονται γ"
+   },
+   {
+    "tm": "20339",
+    "ref": "P.Oxy. 7 1044",
+    "lo": 234,
+    "hi": 235,
+    "place": "Oxyrhynchos",
+    "title": "Taxing - List",
+    "context": "ἀπὸ μητροπόλεως ὀνόματος Σαραποῦτος τῆς καὶ Ταδιογᾶτος Διογένους τοῦ καὶ Παυσανίου"
+   }
+  ],
+  "id": "P025"
+ },
+ {
+  "clue": "grandfather",
+  "key": [
+   "σοτ",
+   "πτολεμε",
+   "μισθ"
+  ],
+  "series": 3,
+  "places": [
+   "Bubastos (Arsinoites)",
+   "Ptolemais Euergetis (Arsinoites)",
+   "Soknopaiu Nesos (Arsinoites)"
+  ],
+  "archive": false,
+  "docs": [
+   {
+    "tm": "15051",
+    "ref": "Stud.Pal. 22 124",
+    "lo": 172,
+    "hi": 172,
+    "place": "Soknopaiu Nesos (Arsinoites)",
+    "title": "Solvitur λαογραφία",
+    "context": "ἀριθμήσεως Ἐπείφ. διέγραψε Σωτᾶς Πτολεμαίου τοῦ Μύσθου μητρὸς Θαισαρίου λαογραφίας δωδεκάτου"
+   },
+   {
+    "tm": "14511",
+    "ref": "Stud.Pal. 22 141",
+    "lo": 173,
+    "hi": 173,
+    "place": "Ptolemais Euergetis (Arsinoites)",
+    "title": "Steuerquittung (für λαογραφία)",
+    "context": "ἀριθμήσεως Παῦνι. διέγραψε Σωτᾶς Πτολεμαίου τοῦ Μύσθου μητρὸς Θαισαρίου λαογραφίας τρισκαιδεκάτου"
+   },
+   {
+    "tm": "11720",
+    "ref": "P.Lond. 2 p. 213 no. 341",
+    "lo": 183,
+    "hi": 183,
+    "place": "Bubastos (Arsinoites)",
+    "title": "keiner",
+    "context": "τοῦ πατρὸς Θεογίτωνος Σώτατι Πτολεμαίου τοῦ Μύσθου χαίρειν· ἔσχον παρὰ σοῦ"
+   }
+  ],
+  "id": "P044"
+ },
+ {
+  "clue": "grandfather",
+  "key": [
+   "ερμ",
+   "ιρον",
+   "ερμ"
+  ],
+  "series": 2,
+  "places": [
+   "Apias (Arsinoites)",
+   "Ptolemais Euergetis (Arsinoites)"
+  ],
+  "archive": false,
+  "docs": [
+   {
+    "tm": "10559",
+    "ref": "BASP 23 (1986), p. 150",
+    "lo": 146,
+    "hi": 146,
+    "place": "Ptolemais Euergetis (Arsinoites)",
+    "title": "Loan through a Bank",
+    "context": "Ἀθηνᾶς Ἰσίδωρος Μαρίωνος Ἑρμᾷ Ἥρωνος τοῦ Ἑρμᾶ ἀπὸ ἀμφόδου Χηνοβοσκίων ἑτέρων,"
+   },
+   {
+    "tm": "11299",
+    "ref": "P.Graux 2 21",
+    "lo": 151,
+    "hi": 151,
+    "place": "Apias (Arsinoites)",
+    "title": "Offre de bail concernant la ταριχοπωλική",
+    "context": "κώμης Ἀπιάδος παρὰ Ἑρμᾶτος Ἥρωνος τοῦ Ἑρμᾶ ὥς φησιν ἀπὸ ἀμφόδου"
+   }
+  ],
+  "id": "P093"
+ },
+ {
+  "clue": "grandfather",
+  "key": [
+   "πακισ",
+   "ονοφρ",
+   "σαταβU"
+  ],
+  "series": 2,
+  "places": [
+   "Karanis (Arsinoites)"
+  ],
+  "archive": false,
+  "docs": [
+   {
+    "tm": "11998",
+    "ref": "P.Mich. 4 223",
+    "lo": 172,
+    "hi": 172,
+    "place": "Karanis (Arsinoites)",
+    "title": "Tax rolls from Karanis",
+    "context": "Τααρμώθου δραχμαὶ η Πακῦσις Ὀννώφρεως τοῦ Σαταβοῦτος μητρὸς Σοήρεως δραχμαὶ η"
+   },
+   {
+    "tm": "9209",
+    "ref": "BGU 2 514",
+    "lo": 172,
+    "hi": 172,
+    "place": "Karanis (Arsinoites)",
+    "title": "keiner",
+    "context": "οὐλὴ […]. μέσῃ Πακύσι Ὀννώφρεως τοῦ Σαταβοῦτος ὡς ἐτῶν κ οὐλὴ"
+   }
+  ],
+  "id": "P102"
+ },
+ {
+  "clue": "grandfather",
+  "key": [
+   "αλεξ",
+   "ερι",
+   "αφροδισ"
+  ],
+  "series": 2,
+  "places": [
+   "Euhemeria (Arsinoites)",
+   "Theadelphia (Arsinoites)"
+  ],
+  "archive": false,
+  "docs": [
+   {
+    "tm": "9461",
+    "ref": "BGU 9 1891",
+    "lo": 133,
+    "hi": 133,
+    "place": "Theadelphia (Arsinoites)",
+    "title": "Κατ᾿ ἄνδρα - Bericht der πράκτορες ἀργυρικῶν von Theadelphia über die täglichen Eingänge: λαογραφίας καὶ ἄλλων μερισμῶν",
+    "context": "ποταμοφυλακίδος στατίωνος β Ἀλεξᾶς Ἑριέως τοῦ Ἀφροδισίου μητρὸς Ταπιτύνεως η φυλάκων"
+   },
+   {
+    "tm": "12563",
+    "ref": "P.Oslo 2 36",
+    "lo": 145,
+    "hi": 145,
+    "place": "Euhemeria (Arsinoites)",
+    "title": "Contract for building a Mud - Wall around a Palm - Grove",
+    "context": "Ἀλεξᾶς Ἑριέως τοῦ Ἀφροδισίου ἀπὸ κώμης Θεαδελφείας γενόμενος"
+   }
+  ],
+  "id": "P108"
+ },
+ {
+  "clue": "grandfather",
+  "key": [
+   "αρπαγαθ",
+   "ερι",
+   "αρπαγαθ"
+  ],
+  "series": 2,
+  "places": [
+   "Soknopaiu Nesos (Arsinoites)"
+  ],
+  "archive": false,
+  "docs": [
+   {
+    "tm": "15094",
+    "ref": "Stud.Pal. 22 18",
+    "lo": 149,
+    "hi": 149,
+    "place": "Soknopaiu Nesos (Arsinoites)",
+    "title": "Pueri partus nuntiatur",
+    "context": "Σοκνοπαίου Νήσου παρὰ Ἁρπαγάθου Ἐριέως τοῦ Ἁρπαγάθου μητρὸς Ταφιώμιος ἱερέως ε"
+   },
+   {
+    "tm": "12950",
+    "ref": "P.Ryl. 2 162",
+    "lo": 159,
+    "hi": 159,
+    "place": "Soknopaiu Nesos (Arsinoites)",
+    "title": "Sale of House",
+    "context": "τοῦ ἑαυτῆς συνγενοῦς Ἁρπαγάθου Ἑριέως τοῦ Ἁρπαγάθου ὡς ἐτῶν λ οὐλὴ"
+   }
+  ],
+  "id": "P110"
+ },
+ {
+  "clue": "grandfather",
+  "key": [
+   "σοτιριχ",
+   "πολιον",
+   "θεον"
+  ],
+  "series": 2,
+  "places": [
+   "Tebtynis (Arsinoites)"
+  ],
+  "archive": false,
+  "docs": [
+   {
+    "tm": "28896",
+    "ref": "P. Münch. 3 145 Vo",
+    "lo": 126,
+    "hi": 175,
+    "place": "Tebtynis (Arsinoites)",
+    "title": "Namenliste",
+    "context": "υἱὸς μητρὸς Πολίττης Σωτήριχος Πολλίωνος τοῦ Θέωνος μητρὸς Διδύμης ....... Παώπεως"
+   },
+   {
+    "tm": "13491",
+    "ref": "P.Tebt. 2 332",
+    "lo": 176,
+    "hi": 176,
+    "place": "Tebtynis (Arsinoites)",
+    "title": "Complaint of a Robbery",
+    "context": "Ε[…]ν[…]αι[…] παρὰ Σωτηρίχου Πολλίωνος τοῦ Θέωνος ἀπὸ κώμης Τεπτύνεως. ἐπῆλθόν"
+   }
+  ],
+  "id": "P116"
+ }
+]

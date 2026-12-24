@@ -1,0 +1,472 @@
+[
+ {
+  "tm": "61652",
+  "route": "scripture",
+  "context": "A fifth-century healing amulet from Oxyrhynchus, made to protect a woman named Joannia, daughter of Anastasia, from fevers. A trained but unnamed writer copied the opening of John's Gospel between two prayers and then called on Mary, the archangels and local saints. It was found tightly folded and tied with string.",
+  "valueForBibleUse": "high",
+  "valueForJesus": "none",
+  "evidence": [
+   {
+    "source": "Papyri.info text and metadata, read in the local copy",
+    "url": "https://papyri.info/hgv/61652",
+    "says": "Greek text and the first editor's English translation: the prayers name the God of the sheep-pool, quote John 1:1 and 1:3, and address Christ who healed every sickness."
+   },
+   {
+    "source": "Kyprianos database, manuscript M420",
+    "url": "https://www.coptic-magic.phil.uni-wuerzburg.de/index.php/manuscript/kyp-m420",
+    "says": "Applied amulet for Ioannia citing John; fifth century; professional-looking hand; found folded and tied."
+   }
+  ],
+  "why": "The John text is quoted exactly and at length, so scripture is the source even though the object is an amulet. John's opening was a favourite protective text, so the writer may have known it as a set piece and not from an open Gospel book. The prayers add echoes of John 5:2 and Matthew 4:23. It shows faith in Jesus as healer in the fifth century, not new evidence about him."
+ },
+ {
+  "tm": "77998",
+  "route": "scripture",
+  "context": "A letter from a Christian man in the Fayum to his mother, written on the back of the letter she had sent him. He thanks God that she came home safely, passes on greetings from everyone with him, and signs off with a blessing used by Paul. She had addressed him as 'most holy', so he may have led a religious community, and 'mother' may be a spiritual title.",
+  "valueForBibleUse": "high",
+  "valueForJesus": "none",
+  "evidence": [
+   {
+    "source": "4CARE database, artefact 1336",
+    "url": "https://4care-skos.mf.no/4care-artefacts/1336",
+    "says": "Son's reply to his mother on the reused sheet; ends with a quotation from the Pauline letters introduced by a cross-shaped sign; hand 4th century, possibly early 5th."
+   },
+   {
+    "source": "Papyri.info text and metadata, read in the local copy",
+    "url": "https://papyri.info/hgv/77998",
+    "says": "The last three lines read 'the grace of our Lord Jesus Christ with your spirit' and are almost fully preserved."
+   },
+   {
+    "source": "SBL Greek New Testament, local copy",
+    "url": ".corpus/sblgnt/data/sblgnt/text",
+    "says": "Philippians 4:23 and Philemon 25 have the same blessing. Philemon 7 has 'I had much joy', close to this letter's 'I had much joy then'."
+   }
+  ],
+  "why": "Ordinary Greek letters end with a wish for good health. This one ends as Paul's letters do, and a sign marks the change. The words fit Philippians 4:23 and Philemon 25 equally well, so one verse should not be named as the source. The 'much joy' phrase recalls Philemon 7 but is common enough to be chance."
+ },
+ {
+  "tm": "78964",
+  "route": "liturgy",
+  "context": "A short prayer written on plaster at the Roman fort of Abu Sha'ar on the Red Sea, which Christians later reused. An unnamed person calls himself a sinner and a useless servant and asks God, Mary, the Trinity and Jesus for mercy.",
+  "valueForBibleUse": "some",
+  "valueForJesus": "none",
+  "evidence": [
+   {
+    "source": "Papyri.info text and metadata, read in the local copy",
+    "url": "https://papyri.info/hgv/78964",
+    "says": "Text and metadata: plaster, 5th-6th century, Abu Sha'ar; full Greek of the prayer with many spelling mistakes."
+   },
+   {
+    "source": "Swete's Septuagint, Odes 8 (Prayer of Manasseh), local copy",
+    "url": ".corpus/swete/data/28.Odae.txt",
+    "says": "The prayer opens 'God of our fathers, Abraham and Isaac and Jacob' and goes on to speak of repentance 'for me the sinner'."
+   }
+  ],
+  "why": "The match is to the Prayer of Manasseh, a penitential prayer copied with the psalms and used in worship. Both the opening and the 'sinner' theme agree, but the God of Abraham, Isaac and Jacob was also a general prayer address. The Trinity and 'holy Mother of God' come from church prayer. A direct quotation cannot be shown."
+ },
+ {
+  "tm": "33599",
+  "route": "scripture",
+  "context": "A fourth-century letter from Oxyrhynchus. Barys asks Diogenes, whom he calls father, to excuse a poor man named Horus from public service for four months. He says he is asking, not ordering.",
+  "valueForBibleUse": "high",
+  "valueForJesus": "none",
+  "evidence": [
+   {
+    "source": "The Oxyrhynchus Papyri LVI, no. 3858 (M. G. Sirivianou)",
+    "url": "",
+    "says": "Edition, translation and notes. The editor says this is the only papyrus where the word for piety keeps its full sense, comparing 1 Timothy 2:10, and does not mention Philemon."
+   },
+   {
+    "source": "SBL Greek New Testament, local copy",
+    "url": ".corpus/sblgnt/data/sblgnt/text",
+    "says": "Philemon 5: 'your love and the faith which you have toward'; verse 8: 'to command you'; verses 9-10: 'I rather appeal to you ... about' Onesimus."
+   },
+   {
+    "source": "Papyri.info text and metadata, read in the local copy",
+    "url": "https://papyri.info/hgv/31819",
+    "says": "A business letter from the Heroninos archive has the same frame, 'knowing your goodwill, for this reason I wrote to you', so that part is ordinary letter style."
+   }
+  ],
+  "why": "The wording follows Philemon 5 with 'piety' in place of 'faith'. The letter then does what Philemon does: it declines to command and appeals for a third person. A search of the local papyri files found no other 'not commanding'. This is a probable echo, not a quotation, because 'knowing your ...' was a normal way to begin a request. The editor did not suggest it, so a specialist should check it."
+ },
+ {
+  "tm": "341737",
+  "route": "scripture",
+  "context": "An eighth-century practice sheet from the Fayum. The writer copied the same official line about the estate of Onnitai four times, then wrote the first words of Psalm 110 (109 in Greek).",
+  "valueForBibleUse": "some",
+  "valueForJesus": "none",
+  "evidence": [
+   {
+    "source": "Papyri.info text and metadata, read in the local copy",
+    "url": "https://papyri.info/hgv/341737",
+    "says": "Writing exercise, 8th century, Arsinoite district: four copies of 'estate of Onnitai through John son of George', then 'The Lord said to my Lord, sit'."
+   }
+  ],
+  "why": "The source is the psalm, not Acts 2:34, which itself quotes the psalm. Clerks and pupils knew the psalms by heart from school and church, so the line was probably written from memory. It shows a psalm used as writing practice beside office work, well into the Arab period."
+ },
+ {
+  "tm": "36021",
+  "route": "scripture",
+  "context": "The right-hand part of a sixth- or seventh-century letter asking for advice about Abba Petronius, a respected churchman or monk in great pain from bleeding in the bowel. Writer and recipient are unknown. The writer brings in two sentences from 1 Corinthians, apparently to contrast his own foolishness with the reader's wisdom.",
+  "valueForBibleUse": "high",
+  "valueForJesus": "none",
+  "evidence": [
+   {
+    "source": "Berlin Papyrus Database, P. 13889",
+    "url": "https://berlpap.smb.museum/03918/",
+    "says": "'Private letter with quotations from Paul'; first edited by K. Treu, 1973; translated in New Documents 2, no. 97; asks advice about Abba Petronius's bleeding."
+   },
+   {
+    "source": "SBL Greek New Testament, local copy",
+    "url": ".corpus/sblgnt/data/sblgnt/text",
+    "says": "1 Corinthians 1:27 and 4:10 supply the two sentences; the closing 'soul, body and spirit' recalls 1 Thessalonians 5:23."
+   }
+  ],
+  "why": "Two separate verses from the same letter, joined by the theme of foolishness, point to someone who knew Paul's text. 1:27 is shortened, which suggests memory. The left side is lost, so we cannot see how the quotations were introduced."
+ },
+ {
+  "tm": "220289",
+  "route": "scripture",
+  "context": "A potsherd from the hills of western Thebes, probably linked to the hermit Frange. The writer practised wise sayings of the kind credited to the playwright Menander, a warning from Matthew's Gospel, and the words 'in the name of the Father and the Son and the Holy Spirit'.",
+  "valueForBibleUse": "high",
+  "valueForJesus": "none",
+  "evidence": [
+   {
+    "source": "Papyri.info text and metadata, read in the local copy",
+    "url": "https://papyri.info/hgv/220289",
+    "says": "School exercise with Menander sentences, a biblical quotation and an invocation in Greek; Thebes; the Matthew line is complete."
+   },
+   {
+    "source": "Brussels University repository, on the tomb TT 29 excavation",
+    "url": "https://difusion.ulb.ac.be/vufind/Record/ULB-DIPOT:oai:dipot.ulb.ac.be:2013/143744/TOC",
+    "says": "The tomb was a Coptic hermitage in the early 8th century; more than 800 ostraca document the life of the monk Frange."
+   },
+   {
+    "source": "SBL Greek New Testament, local copy",
+    "url": ".corpus/sblgnt/data/sblgnt/text",
+    "says": "Matthew 25:13: 'Keep awake, then, because you do not know the day or the hour'."
+   }
+  ],
+  "why": "The line matches Matthew 25:13 except for the missing 'then'. Its neighbours are short sayings for copying, so it was probably learned as a saying and not read from a Gospel at that moment. It is a clear case of the words of Jesus taught beside pagan proverbs. It copies a known Gospel verse, so it adds nothing about the historical Jesus. The link to Frange himself is uncertain."
+ },
+ {
+  "tm": "39851",
+  "route": "legal formula",
+  "context": "The will of Abraham, bishop of Hermonthis and head of the monastery of St Phoibammon near Thebes, made about 610. He leaves the monastery and his property to the priest and monk Victor. The phrase says that the will is to be valid before every authority and power.",
+  "valueForBibleUse": "none",
+  "valueForJesus": "none",
+  "evidence": [
+   {
+    "source": "British Library catalogue, Papyrus 77",
+    "url": "https://searcharchives.bl.uk/catalog/040-002104477",
+    "says": "Will of Abraham, bishop of Hermonthis, leaving the cell of St Phoebammon and all his property to Victor, priest and monk."
+   },
+   {
+    "source": "Papyri.info text and metadata, read in the local copy",
+    "url": "https://papyri.info/hgv/39851",
+    "says": "The clause reads: valid 'wherever it is produced and read, before every authority and office and power'."
+   },
+   {
+    "source": "Papyri.info text and metadata, read in the local copy",
+    "url": "https://papyri.info/hgv/18440",
+    "says": "One of more than a dozen other contracts in the same databank using 'before every authority and office' for courts and officials."
+   }
+  ],
+  "why": "The phrase is a standard enforcement clause. A search found it in more than a dozen other contracts and wills. The added 'and power' may come from Ephesians or church prayer through the notary's habit, but the sense here is human courts."
+ },
+ {
+  "tm": "32660",
+  "route": "scripture",
+  "context": "A mid-fourth-century letter from Dorotheus of Oxyrhynchus, probably a monk, to a holy man almost certainly called Paphnutius. He praises the hermit's way of life and asks whether he may visit. He quotes Ephesians and says that 'the thrice-blessed apostle proclaims' it.",
+  "valueForBibleUse": "high",
+  "valueForJesus": "none",
+  "evidence": [
+   {
+    "source": "H. I. Bell, Jews and Christians in Egypt (1924), no. 1927",
+    "url": "https://www.cristoraul.org/ENGLISH/readinghall/THIRDMILLENNIUMLIBRARY/THE-IMPERIAL-CRISIS-AND-RECOVERY/pdf_library/Jews-and-Christians-in-Egypt.pdf",
+    "says": "Edition, translation and notes; identifies Ephesians 5:16 and calls it a loose quotation run into the writer's own sentence."
+   },
+   {
+    "source": "4CARE database, artefact 351",
+    "url": "https://4care-skos.mf.no/4care-artefacts/351",
+    "says": "Lists the quotation; dates the letter 325-375; reports Choat's view that Dorotheus was more likely a monk than a bishop."
+   }
+  ],
+  "why": "The writer names the apostle as his source, so there is no doubt that he is quoting scripture. He fits the verse into his own sentence and uses it as advice for monastic life. The recipient's name is not in the letter. It is inferred from the group of letters it was found with."
+ },
+ {
+  "tm": "37198",
+  "route": "scripture",
+  "context": "A sixth- or seventh-century contract in which family members from the Fayum capital exchange inherited rooms and houses. A different hand later wrote a line from the Song of the Three Young Men, 'lightnings and clouds, bless the Lord', in a blank space. The back of the sheet carries a psalm.",
+  "valueForBibleUse": "some",
+  "valueForJesus": "none",
+  "evidence": [
+   {
+    "source": "Papyri.info text and metadata, read in the local copy",
+    "url": "https://papyri.info/hgv/37198",
+    "says": "Lines 4-5 are in a second, book-style hand; an editorial note says they do not belong to the contract and are probably related to the psalm on the back."
+   },
+   {
+    "source": "Papyri.info text and metadata, read in the local copy",
+    "url": "https://papyri.info/dclp/62033",
+    "says": "The back is catalogued as Psalm 34 with Ode 8 (Daniel 3:73-76), 6th-7th century."
+   }
+  ],
+  "why": "The line is not part of the legal text. It belongs to the reuse of the sheet for psalms and biblical songs. The Song of the Three was sung in worship and copied with the psalms, so the writer may have known it from singing. The changed word order fits that. The purpose, whether practice, devotion or protection, is unknown."
+ },
+ {
+  "tm": "16855",
+  "route": "scripture",
+  "context": "A letter of about 330-340 from Horion, a disgraced member of the Melitian church, a breakaway Egyptian movement, to Apa Paieous, head of the community at Hathor. He begs the monks to pray for him after a 'diabolical transgression'. He asks them to be merciful and compassionate as God is.",
+  "valueForBibleUse": "high",
+  "valueForJesus": "none",
+  "evidence": [
+   {
+    "source": "H. I. Bell, Jews and Christians in Egypt (1924), no. 1917",
+    "url": "https://www.cristoraul.org/ENGLISH/readinghall/THIRDMILLENNIUMLIBRARY/THE-IMPERIAL-CRISIS-AND-RECOVERY/pdf_library/Jews-and-Christians-in-Egypt.pdf",
+    "says": "Edition and translation: 'to whom God is compassionate and merciful so do you too be compassionate and merciful'; the editor notes the confused, repetitive style."
+   },
+   {
+    "source": "4CARE database, artefact 220",
+    "url": "https://4care-skos.mf.no/4care-artefacts/220",
+    "says": "Horion writes to Apa Paieous, head of the Melitian community, asking for prayers and forgiveness; 330-340."
+   },
+   {
+    "source": "SBL Greek New Testament, local copy",
+    "url": ".corpus/sblgnt/data/sblgnt/text",
+    "says": "Luke 6:36: 'Be merciful, just as your Father is merciful'. Colossians 2:14 has the cancelled bond of debt."
+   }
+  ],
+  "why": "The two adjectives come from the psalms and were common in prayer. The better lead is Luke 6:36: the letter turns God's mercy into a command to show mercy, as that saying does. It also asks God to cancel 'the bond of my sins', an image like Colossians 2:14. These are free echoes from memory, not quotations. A saying of Jesus may be shaping a plea here, but it is no independent witness to the saying."
+ },
+ {
+  "tm": "18004",
+  "route": "scripture",
+  "context": "Part of a fourth-century Christian letter, perhaps from the reign of Constantine. The unknown writer apologises for not visiting, relies on the reader's prayers and uses the words of 2 Timothy about the household of Onesiphorus. The papyrus was bought at Giza in 1899 and was last recorded in private hands.",
+  "valueForBibleUse": "high",
+  "valueForJesus": "none",
+  "evidence": [
+   {
+    "source": "Papyri.info text and metadata, read in the local copy",
+    "url": "https://papyri.info/hgv/18004",
+    "says": "Line-by-line text: only '-phorus' house, because often' survives; 'May the Lord grant mercy to the Onesi-' and 'he refreshed me' are the editor's restoration."
+   },
+   {
+    "source": "4CARE database, artefact 1717",
+    "url": "https://4care-skos.mf.no/4care-artefacts/1717",
+    "says": "Describes a fragment broken near the middle of each line; reports the echo of 2 Timothy 1:16 and a conjectured echo of John 13:34; 4th century."
+   },
+   {
+    "source": "SBL Greek New Testament, local copy",
+    "url": ".corpus/sblgnt/data/sblgnt/text",
+    "says": "2 Timothy 1:16: 'May the Lord grant mercy to the house of Onesiphorus, because he often refreshed me'."
+   }
+  ],
+  "why": "The rare name ending, 'house' and 'because often' come in the same order as the verse, so the identification is strong. More than half of the matched words are modern restoration, and this must be said wherever the match is shown. The writer may be applying the verse to a real host. The papyrus cannot be used to check the wording of 2 Timothy."
+ },
+ {
+  "tm": "32935",
+  "route": "letter piety",
+  "context": "A damaged early fourth-century Christian letter addressed to Philoxenus, a teacher. It names several people, including a woman called Kyria 'the teacher'. It closes with a blessing in the style of Paul's letters.",
+  "valueForBibleUse": "some",
+  "valueForJesus": "none",
+  "evidence": [
+   {
+    "source": "Papyri.info text and metadata, read in the local copy",
+    "url": "https://papyri.info/hgv/32935",
+    "says": "Line 11 breaks off after 'the grace of our Lord Jesus'; 'Christ with you all' is restored. The address names Philoxenus the teacher; line 5 has 'Kyria the teacher' in the feminine."
+   },
+   {
+    "source": "Berichtigungsliste online, entry 3909",
+    "url": "https://beehive.zaw.uni-heidelberg.de/info/3909",
+    "says": "Reports M. Choat's view that Philoxenus and Kyria probably taught secular subjects."
+   }
+  ],
+  "why": "The blessing imitates the way Paul ends his letters, but its ending is lost, so no verse can be named. The link to 2 Thessalonians 3:18 depends on the modern restoration. The more interesting point is the woman teacher, though she was probably a schoolteacher and not a teacher of doctrine."
+ },
+ {
+  "tm": "372070",
+  "route": "magic",
+  "context": "A fourth- or fifth-century curse from Oxyrhynchus, probably made for a racing fan or gambler. It orders a spirit of the dead to bring down the horses of the Blue team. It calls on Horus and other Egyptian gods beside Gabriel, Raphael and Michael.",
+  "valueForBibleUse": "none",
+  "valueForJesus": "none",
+  "evidence": [
+   {
+    "source": "The Oxyrhynchus Papyri LXXIX, no. 5205",
+    "url": "https://archive.org/download/p.-oxy.-16/Oxyrhynchus%20Papyri/P.%20Oxy.%2079_text.pdf",
+    "says": "Edition and translation: 'I adjure you by the God of the Gods', in a curse against the horses of the Blues."
+   },
+   {
+    "source": "4CARE database, artefact 1616",
+    "url": "https://4care-skos.mf.no/4care-artefacts/1616",
+    "says": "Curse against the Blue team naming Gabriel, Raphael, Michael and Bouel; 300-499."
+   }
+  ],
+  "why": "'I adjure you by the god' is standard spell language. The high priest's words in Matthew 26:63 use the same oath formula, and the curse goes on with 'of the gods', not 'the living God'. It shows angel names mixed with Egyptian magic, but not Bible reading."
+ },
+ {
+  "tm": "39105",
+  "route": "ordinary Greek",
+  "context": "A letter of the later seventh century from the papers of Papas, governor of the Edfu district, probably written by a man named Pesynthius. After polite greetings he asks that the wife of Jacob, a farm worker, be sent to join her husband, who is in low spirits.",
+  "valueForBibleUse": "none",
+  "valueForJesus": "none",
+  "evidence": [
+   {
+    "source": "Papyri.info text and metadata, read in the local copy",
+    "url": "https://papyri.info/hgv/39105",
+    "says": "Text and summary: Pesynthius(?) to Papas(?); asks for the wife of a worker to be sent to him; the phrase is 'knowing the love which Kyris has for ...'."
+   },
+   {
+    "source": "SBL Greek New Testament, local copy",
+    "url": ".corpus/sblgnt/data/sblgnt/text",
+    "says": "1 John 4:16: 'the love which God has for us'."
+   }
+  ],
+  "why": "The overlap is only the everyday phrase 'the love which he has'. The person who loves is a man called Kyris, not God. The program's match is accidental."
+ },
+ {
+  "tm": "749353",
+  "route": "cannot tell",
+  "context": "A strange fourth-century letter found in a house at Kellis in the Dakhla oasis. Theodoros writes to church leaders there about God, says 'I am God, but crucified, begotten and unbegotten', and demands the return of golden carriages, dishes and robes. We do not know his community or his state of mind.",
+  "valueForBibleUse": "some",
+  "valueForJesus": "none",
+  "evidence": [
+   {
+    "source": "Papyri.info translation by I. Gardner and K. A. Worp (2018), read in the local copy",
+    "url": "https://papyri.info/hgv/749353",
+    "says": "'after having scarcely remembered that I am God; but crucified, begotten and unbegotten'; also claims support from Jeremiah and says that God became a clothes-mender."
+   },
+   {
+    "source": "4CARE database, artefact 1368",
+    "url": "https://4care-skos.mf.no/4care-artefacts/1368",
+    "says": "Scripture-like quotations do not match canonical verses; Theodoros's community is unknown and apparently not Manichaean; found in House 4; 350-399."
+   }
+  ],
+  "why": "The match with Psalm 46:10 is too short to prove anything, because here the writer speaks of himself. He appeals to 'true writings' and to Jeremiah, but the words he gives are not in our Bible. He may be using a lost book, a sermon or his own ideas. It shows scripture being claimed as authority, and it is no evidence about the crucifixion of Jesus."
+ },
+ {
+  "tm": "244019",
+  "route": "ordinary Greek",
+  "context": "A badly damaged Christian letter, probably of the fourth or fifth century. It reports something that a deacon named Stephen said in church, apparently about a man in fine clothing and helping a poor man. The writer, recipient and full story are unknown.",
+  "valueForBibleUse": "some",
+  "valueForJesus": "none",
+  "evidence": [
+   {
+    "source": "A. Mihalyko, Acta Antiqua 51 (2011), repository record for PL III/633, apparently this papyrus",
+    "url": "https://real.mtak.hu/43771/",
+    "says": "Reads the letter as describing a speech by the deacon Stephan that may echo James 2:2-6; date 3rd-4th century, or perhaps 5th."
+   },
+   {
+    "source": "Papyri.info text and metadata, read in the local copy",
+    "url": "https://papyri.info/hgv/244019",
+    "says": "Surviving words include 'in shining clothing', 'he said to them: listen to me, and I teach you', 'a poor man' and 'Stephen the deacon'."
+   },
+   {
+    "source": "SBL Greek New Testament, local copy",
+    "url": ".corpus/sblgnt/data/sblgnt/text",
+    "says": "James 2:2-3 sets a man 'in shining clothing' against a poor man in the assembly."
+   }
+  ],
+  "why": "The match with Judges 9:7, 'he said to them, listen to me', is ordinary speech and should be dropped. The real lead is James 2, where rich clothing and a poor man also meet in a church setting. The papyrus uses a different word for clothing, and much is missing, so that echo is possible but unproved."
+ },
+ {
+  "tm": "33603",
+  "route": "letter piety",
+  "context": "A cheerful letter of the fourth or fifth century from Philoxenus to his parents and uncle in Oxyrhynchus. He thanks them for food and wine sent by boat, greets a long list of people including a nun, and asks for prayers linked to five saints.",
+  "valueForBibleUse": "some",
+  "valueForJesus": "none",
+  "evidence": [
+   {
+    "source": "The Oxyrhynchus Papyri LVI, no. 3862 (M. G. Sirivianou)",
+    "url": "",
+    "says": "Edition and translation; the editor notes the exuberant pious language and an allusion to 1 Peter 1:3 in 'living hope'; Greek hand described as unpractised."
+   },
+   {
+    "source": "SBL Greek New Testament, local copy",
+    "url": ".corpus/sblgnt/data/sblgnt/text",
+    "says": "1 Peter 1:3 has 'a living hope'; Acts 20:28 speaks of the Holy Spirit appointing overseers."
+   }
+  ],
+  "why": "The match with Acts 20:28 is only 'you' next to 'the Holy Spirit'. The letter wishes that the Spirit may clothe or enter the family, which is a different idea. The editor's own echo, 'living hope' from 1 Peter 1:3, is the better one. It may have come through church language and not from reading."
+ },
+ {
+  "tm": "102801",
+  "route": "liturgy",
+  "context": "A prayer on the carved wooden lintel of the Hanging Church in Old Cairo, now in the Coptic Museum. It praises God with the 'Holy, holy, holy' of the church service and asks help for the bishop Theodore and the deacon and steward George. Its date reads year 451 of the Diocletian era, which is AD 735, not 335.",
+  "valueForBibleUse": "some",
+  "valueForJesus": "none",
+  "evidence": [
+   {
+    "source": "Papyri.info text and metadata, read in the local copy",
+    "url": "https://papyri.info/dclp/102801",
+    "says": "Full Greek text ending 'Pachon 12, indiction 3, Diocletian 451'; the record still gives the date as '335 (?)'."
+   },
+   {
+    "source": "Egyptian Ministry of Tourism and Antiquities, lintel page",
+    "url": "https://egymonuments.gov.eg/en/collections/lintel-depicting-jesus-christ-s-entry-into-jerusalem-11/",
+    "says": "Wooden lintel with Christ's entry into Jerusalem, from the Hanging Church; gives a 4th- or 5th-century date, which conflicts with the inscription."
+   },
+   {
+    "source": "SBL Greek New Testament, local copy",
+    "url": ".corpus/sblgnt/data/sblgnt/text",
+    "says": "Colossians 2:9: 'in him all the fullness of deity dwells bodily'."
+   }
+  ],
+  "why": "'All the fullness of deity dwells' is Colossians 2:9 word for word, but it stands inside a hymn-like prayer with the Sanctus, so church language is the likely route. The date in our data must be corrected. Year 451 began in 734, and the third indiction, a 15-year tax cycle, fits May 735 but not 335."
+ },
+ {
+  "tm": "370029",
+  "route": "liturgy",
+  "context": "Fragments of a priest's service book from the cathedral at Qasr Ibrim in Nubia, copied between about 900 and 1200. They hold the Greek communion prayer of St Mark, the traditional prayer of the church of Alexandria, with parts for priest and deacon.",
+  "valueForBibleUse": "some",
+  "valueForJesus": "none",
+  "evidence": [
+   {
+    "source": "Database of Medieval Nubian Texts, no. 1490",
+    "url": "https://www.dbmnt.uw.edu.pl/texts/1490/",
+    "says": "Anaphora of St Mark: opening dialogue, thanksgiving and intercessions; cathedral, Qasr Ibrim; probably 900-1199; Trismegistos 370029."
+   },
+   {
+    "source": "Papyri.info text and metadata, read in the local copy",
+    "url": "https://papyri.info/dclp/370029",
+    "says": "The matching words are in the thanksgiving to God 'who made heaven and what is in heaven, earth and what is on it'."
+   }
+  ],
+  "why": "The words belong to the fixed thanksgiving for creation in the communion prayer. That prayer draws on biblical creation language found in many places, not on Revelation 10:6 in particular. It shows how worshippers in Nubia heard biblical phrases in Greek."
+ },
+ {
+  "tm": "64926",
+  "route": "liturgy",
+  "context": "Part of a fifth- or sixth-century papyrus book of prayers for the communion service in Egypt. The priest asks God to send the Spirit on the bread and cup and make the bread the body of Christ. The people's reply is written in.",
+  "valueForBibleUse": "some",
+  "valueForJesus": "none",
+  "evidence": [
+   {
+    "source": "Papyri.info text and metadata, read in the local copy",
+    "url": "https://papyri.info/dclp/64926",
+    "says": "Catalogued as a liturgical prayer, perhaps the anaphora of Mark or Cyril; Vienna papyrus codex, 5th-6th century; includes the heading 'the people'."
+   }
+  ],
+  "why": "The match with Eusebius should be dropped. 'Our Lord and Saviour Jesus Christ' was a title used everywhere in the church. The page is a service book, so its value is for the history of worship."
+ },
+ {
+  "tm": "370041",
+  "route": "liturgy",
+  "context": "Parchment fragments of a priest's prayer book from a church on the Nubian island of Sunnarti. They hold part of a Greek communion prayer, with the angels' hymn, the calling of the Spirit on bread and cup, and the start of the Last Supper story. The Nubian database dates them between 1000 and 1399.",
+  "valueForBibleUse": "some",
+  "valueForJesus": "none",
+  "evidence": [
+   {
+    "source": "Database of Medieval Nubian Texts, no. 1502",
+    "url": "https://dbmnt.uw.edu.pl/texts/1502",
+    "says": "Eucharistic prayer on parchment from the north side-room of the church at Sunnarti; 1000-1399; Trismegistos 370041."
+   },
+   {
+    "source": "Papyri.info text and metadata, read in the local copy",
+    "url": "https://papyri.info/dclp/370041",
+    "says": "The matching words speak of the Holy Spirit 'through whom all things in heaven and on earth are made holy'; the text then recalls 'the night in which he gave himself up'."
+   }
+  ],
+  "why": "The match with Ephesians 1:10 is a stock phrase about heaven and earth, used here of the Holy Spirit. The Last Supper words come from Paul and the Gospels through centuries of church use, so they are not a separate source. The date in our data, 900-1099, differs from the two databases checked."
+ }
+]

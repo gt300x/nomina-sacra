@@ -1,0 +1,98 @@
+[
+  {
+    "id": "papyri",
+    "name": "papyri.info",
+    "what": "Greek, Latin and Coptic papyri from Egypt, with catalogue data",
+    "use": "The main collection we search",
+    "credit": "Duke Databank of Documentary Papyri, HGV, DCLP and APIS",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "url": "https://papyri.info",
+    "version": "7a77fa25e",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "iip",
+    "name": "Inscriptions of Israel/Palestine",
+    "what": "Inscriptions from the region, about 500 BCE to 640 CE",
+    "use": "Inscriptions naming Jesus, Christ or Christians. Non-commercial use only, so this site has no ads or paid features",
+    "credit": "Michael L. Satlow, ed., Inscriptions of Israel/Palestine, 2002–2026, Brown University, doi.org/10.26300/pz1d-st89",
+    "license": "CC BY-NC 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "url": "https://doi.org/10.26300/pz1d-st89",
+    "version": "0b7dc8358",
+    "date": "2024-07-17"
+  },
+  {
+    "id": "sblgnt",
+    "name": "SBL Greek New Testament",
+    "what": "Modern critical text of the New Testament",
+    "use": "Finding quotations",
+    "credit": "Society of Biblical Literature and Logos Bible Software",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://github.com/Faithlife/SBLGNT",
+    "version": "489e9591f",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "nestle",
+    "name": "Nestle 1904, tagged",
+    "what": "New Testament with a dictionary form for each word",
+    "use": "Kept for checking spellings",
+    "credit": "Biblical Humanities",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://github.com/biblicalhumanities/Nestle1904",
+    "version": "713f28a3b",
+    "date": "2023-05-11"
+  },
+  {
+    "id": "swete",
+    "name": "Swete’s Septuagint",
+    "what": "The Greek Old Testament",
+    "use": "Finding quotations",
+    "credit": "lxx-swete project, from First1KGreek",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://github.com/nathans/lxx-swete",
+    "version": "26bad3eb4",
+    "date": "2025-12-18"
+  },
+  {
+    "id": "fathers",
+    "name": "Open Apostolic Fathers",
+    "what": "The earliest Christian writers after the New Testament",
+    "use": "Finding quotations",
+    "credit": "James Tauber and contributors",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://github.com/jtauber/apostolic-fathers",
+    "version": "a07f92079",
+    "date": "2019-11-22"
+  },
+  {
+    "id": "first1k",
+    "name": "First1KGreek",
+    "what": "Philo, Justin, Origen, Eusebius and the apocryphal Acts",
+    "use": "Matching literary scraps",
+    "credit": "Open Greek and Latin Project",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://github.com/OpenGreekAndLatin/First1KGreek",
+    "version": "7d1ceb0a8",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "josephus",
+    "name": "Josephus, Perseus edition",
+    "what": "First-century Jewish history in Greek",
+    "use": "Measuring how often matches happen by chance",
+    "credit": "Perseus Digital Library",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "version": "7d430e754",
+    "date": "2026-12-18"
+  }
+]

@@ -3,91 +3,16 @@
 
 Usage: python3 -I scripts/extract.py .corpus/idp data/texts.json
 """
-import sys, re, json, subprocess, unicodedata
+import sys, json, subprocess
 from pathlib import Path
 from collections import defaultdict, Counter
 from multiprocessing import Pool
 import xml.etree.ElementTree as ET
 
-T = '{http://www.tei-c.org/ns/1.0}'
-XL = '{http://www.w3.org/XML/1998/namespace}lang'
+sys.path.insert(0, str(Path(__file__).resolve().parent / 'lib'))
+from epidoc import T, XL, CHRIST, JESUS, XIAN, FORMULA, fold, render, ids, meta, scan_tr, hgv_file
+
 ROOT = Path(sys.argv[1]).resolve()
-
-def fold(s):
-    s = unicodedata.normalize('NFD', s)
-    s = ''.join(c for c in s if not unicodedata.combining(c))
-    return s.lower().replace('ς', 'σ').replace('ϲ', 'σ')
-
-# Whole-word patterns on folded text. Names such as Christodoros do not match.
-CHRIST = re.compile(r'(?<!…)\bχριστ(?:οσ|ου|ω|ον|ε)\b')
-JESUS = re.compile(r'(?<!…)\bιησου(?:σ|ν)?\b')
-XIAN = re.compile(r'\bχρ(?:ι|η|ει)στιαν(?:οσ|ου|ω|ον|οι|ων|οισ|ουσ|η|ησ|ην|αι|ικ\w*)\b')
-FORMULA = re.compile(r'\bεν ονοματι\b')
-
-def render(el, mark):
-    """mark=True: Leiden-style display text. mark=False: plain text for searching."""
-    out = []
-    def kids(e):
-        if e.text: out.append(re.sub(r'\s+', ' ', e.text))
-        for c in e:
-            walk(c)
-            if c.tail: out.append(re.sub(r'\s+', ' ', c.tail))
-    def wrap(e, a, b):
-        if mark: out.append(a)
-        kids(e)
-        if mark: out.append(b)
-    def walk(e):
-        t = e.tag.replace(T, '') if isinstance(e.tag, str) else ''
-        if t == 'lb':
-            nb = e.get('break') == 'no'
-            out.append(('\x01' if nb else '\x02'))
-        elif t == 'choice':
-            pick = e.find(T + 'reg')
-            if pick is None: pick = e.find(T + 'corr')
-            if pick is None and len(e): pick = e[0]
-            if pick is not None: kids(pick)
-        elif t == 'app':
-            pick = e.find(T + 'lem')
-            if pick is None and len(e): pick = e[0]
-            if pick is not None: kids(pick)
-        elif t == 'subst':
-            a = e.find(T + 'add')
-            if a is not None: kids(a)
-        elif t == 'supplied':
-            if e.get('reason') == 'omitted': wrap(e, '<', '>')
-            else: wrap(e, '[', ']')
-        elif t == 'ex': wrap(e, '(', ')')
-        elif t == 'surplus': wrap(e, '{', '}')
-        elif t == 'del':
-            if mark: wrap(e, '⟦', '⟧')
-        elif t == 'gap':
-            if mark:
-                lost = e.get('reason') == 'lost'
-                if e.get('unit') == 'line': out.append(' — — — ')
-                else:
-                    q = e.get('quantity') or ''
-                    n = min(int(q), 12) if q.isdigit() else 3
-                    out.append('[' + '.' * n + ']' if lost else '.' * n)
-            else: out.append('\x03')
-        elif t in ('note', 'figure', 'head', 'desc', 'certainty', 'figDesc'): pass
-        elif t in ('div', 'ab', 'lg'):
-            out.append('\x02'); kids(e)
-        else: kids(e)
-    kids(el)
-    s = ''.join(out)
-    if mark:
-        s = re.sub(r' *\x01 *', '-\n', s); s = re.sub(r'\s*\x02\s*', '\n', s)
-        s = s.replace('][', '')
-        s = re.sub(r'[ \t]+', ' ', s)
-        return '\n'.join(l.strip() for l in s.split('\n') if l.strip(' -'))
-    s = re.sub(r'\s*\x01\s*', '', s)
-    return re.sub(r'[\s\x02]+', ' ', s).replace('\x03', '…').strip()
-
-def ids(root):
-    d = defaultdict(list)
-    for i in root.iter(T + 'idno'):
-        if i.text: d[i.get('type')] += i.text.split()
-    return d
 
 def scan(path):
     try: root = ET.parse(path).getroot()
@@ -112,37 +37,6 @@ def scan(path):
     if kind == 'literary': rec.update(meta(root))
     return ('hit', rec)
 
-def meta(root):
-    g = lambda p: (' '.join(''.join(e.itertext()).split()) if (e := root.find(p)) is not None else '')
-    m = dict(title=g(f'.//{T}titleStmt/{T}title'), place=g(f'.//{T}origPlace'),
-             terms=[' '.join((t.text or '').split()) for t in root.iter(T + 'term') if t.text],
-             material=g(f'.//{T}material'), inv=g(f".//{T}msIdentifier//{T}idno"))
-    lo, hi, lab = [], [], []
-    for o in root.iter(T + 'origDate'):
-        a = o.get('when') or o.get('notBefore'); b = o.get('when') or o.get('notAfter')
-        yr = lambda v: int(re.match(r'-?\d+', v).group())
-        if a: lo.append(yr(a))
-        if b: hi.append(yr(b))
-        if (t := ' '.join(''.join(o.itertext()).split())): lab.append(t)
-    m.update(lo=min(lo) if lo else None, hi=max(hi) if hi else None, dateLabel='; '.join(lab))
-    return m
-
-def scan_tr(path):
-    """Return ids + translation languages + English text."""
-    try: root = ET.parse(path).getroot()
-    except ET.ParseError: return None
-    langs, en = set(), ''
-    for d in root.iter(T + 'div'):
-        if d.get('type') != 'translation': continue
-        s = ' '.join(''.join(d.itertext()).split())
-        if len(s) < 15: continue
-        l = d.get(XL) or 'en'; langs.add(l)
-        if l == 'en': en = en or s
-    if not langs: return None
-    i = ids(root)
-    keys = {('hgv', v) for v in i['HGV']} | {('hyb', v) for v in i['ddb-hybrid']} | {('tm', v) for v in i['TM']}
-    return keys, langs, en
-
 if __name__ == '__main__':
     files = [str(p) for d in ('DDbDP', 'DCLP') for p in (ROOT / d).rglob('*.xml')]
     trf = [str(p) for d in ('Translations', 'APIS') for p in (ROOT / d).rglob('*.xml')]
@@ -158,8 +52,7 @@ if __name__ == '__main__':
         if h['kind'] == 'documentary':
             m = None
             for v in h['hgv']:
-                n = re.match(r'\d+', v)
-                p = ROOT / 'HGV_meta_EpiDoc' / f'HGV{(int(n.group()) - 1) // 1000 + 1}' / f'{v}.xml' if n else None
+                p = hgv_file(ROOT, v)
                 if p and p.exists(): m = meta(ET.parse(p).getroot()); break
             h.update(m or dict(title='', place='', terms=[], material='', inv='', lo=None, hi=None, dateLabel=''))
         L, en = set(), ''

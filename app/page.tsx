@@ -2,13 +2,14 @@ import Link from "next/link";
 import { Timeline } from "@/components/Timeline";
 import { Transcription } from "@/components/Transcription";
 import { byId, rows, stats } from "@/lib/data";
+import { leadById } from "@/lib/leads";
 import log from "@/data/log.json";
 
 const RECEIPTS: [string, string, string][] = [
   ["23269", "96", "Poll tax"], ["18281", "98", "Dike, bath, guard"], ["20005", "99", "Poll tax"], ["23272", "101", "Dike, bath"],
   ["18282", "103", "Jewish tax"], ["18047", "104", "Poll tax"], ["79066", "108", "Poll tax"], ["23274", "110", "Jewish tax"],
 ];
-const FEATURED = ["20466", "97079", "16434", "32659", "32410", "77998"];
+const FEATURED = ["jeru0300", "20466", "97079", "16434", "32659", "32410"];
 
 export default function Home() {
   const hero = byId.get("23269")!;
@@ -18,7 +19,7 @@ export default function Home() {
         <div>
           <h1>In February of 96, a man called Jesus paid his poll tax.</h1>
           <p className="lede">He lived in Edfu, in southern Egypt, and he is not Jesus of Nazareth. He is one of the real people who turn up when you search {stats.scanned.toLocaleString("en")} ancient texts for that name.</p>
-          <p>This project collects the papyri that name Jesus, Christ or Christians, and works through the ones with no open translation.</p>
+          <p>This project collects papyri and inscriptions that name Jesus, Christ or Christians, and works through the ones with no open translation.</p>
           <p className="actions"><Link className="button" href="/texts">Browse {stats.found} texts</Link><Link href="/guide">How to read them</Link></p>
         </div>
         <Link href="/texts/23269" className="receipt">
@@ -43,6 +44,17 @@ export default function Home() {
       </section>
 
       <section>
+        <h2>Leads we’re checking</h2>
+        <p className="intro">Two private letters from the 300s have lines close to Paul’s letter to Philemon. We found no earlier mention of this, but no papyrologist has checked it for us yet. They may show how early Christians used Paul. They are not evidence about Jesus himself.</p>
+        <ul className="featured">
+          {["33599", "77998"].map((id) => { const l = leadById.get(id)!; return (
+            <li key={id}><Link href={`/leads/${id}`}><h3>{l.title}</h3><p>{l.summary}</p></Link></li>
+          ); })}
+        </ul>
+        <p><Link href="/leads">All leads, including the ones that failed</Link></p>
+      </section>
+
+      <section>
         <h2>Start with these</h2>
         <ul className="featured">
           {FEATURED.map((id) => { const t = byId.get(id)!; return (
@@ -54,8 +66,8 @@ export default function Home() {
       <section className="split">
         <div>
           <h2>What this can and can’t tell us</h2>
-          <p>No papyrus here is an eyewitness record of Jesus of Nazareth. The earliest gospel copy in the set dates to roughly 125–175.</p>
-          <p>What papyri do show is the world around him: how ordinary his name was, when officials began to write the word “Christian”, and how early believers wrote to each other.</p>
+          <p>Nothing here is an eyewitness record of Jesus of Nazareth. The earliest gospel copy in the set dates to roughly 125–175.</p>
+          <p>What these texts do show is the world around him: how ordinary his name was, when officials began to write the word “Christian”, and how early believers wrote to each other.</p>
         </div>
         <div>
           <h2>Latest from the log</h2>

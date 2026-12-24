@@ -1,0 +1,7 @@
+.corpus
+.git
+.next
+node_modules
+.playwright-mcp
+.env*
+scripts

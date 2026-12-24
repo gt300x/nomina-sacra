@@ -23,7 +23,7 @@ export default function Page() {
       </tbody></table>
       <p>Where an editor corrected the spelling, we show the correction. The papyri.info record shows both.</p>
       <h2 id="method">How the search works</h2>
-      <p>We searched {stats.scanned.toLocaleString("en")} transcribed texts from papyri.info for the Greek words for Jesus, Christ and Christian, including restored and abbreviated ones. That found {stats.found}. For each, we checked whether the same dataset holds a translation; {stats.open} do.</p>
+      <p>We searched {stats.papyri.toLocaleString("en")} transcribed papyri and {stats.inscriptions.toLocaleString("en")} inscriptions from Israel/Palestine for the words for Jesus, Christ and Christian in Greek and, for the inscriptions, Hebrew, Aramaic and Latin, including restored and abbreviated ones. That found {stats.found}. For each, we checked whether its source also has a translation; {stats.open} do.</p>
       <p>The search has limits:</p>
       <ul>
         <li>It covers published, transcribed texts only. Unpublished papyri are not in the data.</li>

@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-12-24",
+    "title": "Thirty leads checked, two worth a closer look",
+    "body": "Our search turned up 30 possible finds. AI reviewers checked each one against the Greek and against published scholarship. Thirteen were already known. The two best that remain are letters with lines close to Paul’s letter to Philemon. Neither is a discovery until a papyrologist says so.",
+    "link": "/leads",
+    "linkLabel": "See every lead"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Inscriptions from Israel/Palestine added",
+    "body": "We added 127 inscriptions naming Jesus, Christ or Christians. The oldest are burial boxes and potsherds from Jerusalem and Masada that name other men called Jesus. All were already published, with translations.",
+    "link": "/texts?kind=name",
+    "linkLabel": "People named Jesus"
+  },
+  {
+    "date": "2026-12-24",
     "title": "Following one Jesus through eight tax receipts",
     "body": "Searching for the name turned up the same man again and again: Sambathion, also called Jesus, son of Papias, paying taxes at Edfu between 96 and 110 CE. This is not a new find. All eight receipts are already numbered in the standard collection of Jewish papyri. They now have draft translations here.",
     "link": "/texts/23269",

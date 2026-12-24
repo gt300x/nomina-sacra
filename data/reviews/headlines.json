@@ -1,0 +1,463 @@
+{
+ "order": [
+  "33599",
+  "77998",
+  "p102",
+  "p110",
+  "16855"
+ ],
+ "texts": {
+  "33599": {
+   "title": "A letter that reads like Philemon",
+   "summary": "Barys asks a favour for a third man in words close to Paul’s letter to Philemon.",
+   "reason": "A plausible echo that can’t be proved. The first editor doesn’t mention it, and we could not read the later books most likely to.",
+   "passage": "Philemon 5",
+   "for": [
+    "The letter has “your love and the piety that you have toward us”. Philemon 5 has “your love and the faith that you have toward the Lord Jesus”.",
+    "It then says “not commanding” while pleading for a man called Horos. In Philemon 8–10 Paul says he could command, but appeals for Onesimus instead.",
+    "“Not commanding” appears in no other papyrus of the 58,420 we searched."
+   ],
+   "against": [
+    "Barys writes “piety” where Philemon has “faith”, and “toward us” where it has “toward the Lord Jesus”.",
+    "“Knowing your …, I wrote to you” was a normal way to begin a request, in non-Christian letters too."
+   ],
+   "checks": [
+    {
+     "source": "First edition, The Oxyrhynchus Papyri LVI (1989), no. 3858",
+     "url": null,
+     "result": "The editor’s notes compare the word for “piety” with 1 Timothy 2:10 and do not mention Philemon."
+    }
+   ]
+  },
+  "77998": {
+   "status": "ask",
+   "title": "A son’s letter with Philemon and Titus in it",
+   "summary": "A 4th-century letter to a mother has a line close to Philemon 7 and ends much like Titus.",
+   "reason": "Scholars have already noted that the letter ends with a quotation from Paul. We found no mention of the earlier line that resembles Philemon 7.",
+   "match": {
+    "passage": "Philemon 7, Titus 3:15 and Philemon 25",
+    "restored": 0.03,
+    "papyrus": [
+     [
+      "χαρὰν",
+      true
+     ],
+     [
+      "οὖν",
+      false
+     ],
+     [
+      "πολλὴν",
+      true
+     ],
+     [
+      "ἔσχον,",
+      true
+     ],
+     [
+      "ὅτι",
+      true
+     ],
+     [
+      "[…]",
+      false
+     ],
+     [
+      "ἀσπάζονται",
+      true
+     ],
+     [
+      "ὑμᾶς",
+      false
+     ],
+     [
+      "πάντες",
+      true
+     ],
+     [
+      "οἱ",
+      true
+     ],
+     [
+      "μετʼ",
+      true
+     ],
+     [
+      "ἐμοῦ.",
+      true
+     ],
+     [
+      "ἄσπασαι",
+      true
+     ],
+     [
+      "τοὺς",
+      true
+     ],
+     [
+      "φιλοῦντας",
+      true
+     ],
+     [
+      "ἡμᾶς",
+      true
+     ],
+     [
+      "[…]",
+      false
+     ],
+     [
+      "ἡ",
+      true
+     ],
+     [
+      "χάρις",
+      true
+     ],
+     [
+      "τοῦ",
+      true
+     ],
+     [
+      "κυρίου",
+      true
+     ],
+     [
+      "ἡμῶν",
+      false
+     ],
+     [
+      "Ἰησοῦ",
+      true
+     ],
+     [
+      "Χριστοῦ",
+      true
+     ],
+     [
+      "μετὰ",
+      true
+     ],
+     [
+      "τοῦ",
+      true
+     ],
+     [
+      "πνεύματος",
+      true
+     ],
+     [
+      "ὑμῶν.",
+      true
+     ]
+    ],
+    "source": [
+     [
+      "χαρὰν",
+      true
+     ],
+     [
+      "γὰρ",
+      false
+     ],
+     [
+      "πολλὴν",
+      true
+     ],
+     [
+      "ἔσχον",
+      true
+     ],
+     [
+      "…",
+      false
+     ],
+     [
+      "ὅτι",
+      true
+     ],
+     [
+      "…",
+      false
+     ],
+     [
+      "Ἀσπάζονταί",
+      true
+     ],
+     [
+      "σε",
+      false
+     ],
+     [
+      "οἱ",
+      true
+     ],
+     [
+      "μετʼ",
+      true
+     ],
+     [
+      "ἐμοῦ",
+      true
+     ],
+     [
+      "πάντες.",
+      true
+     ],
+     [
+      "ἄσπασαι",
+      true
+     ],
+     [
+      "τοὺς",
+      true
+     ],
+     [
+      "φιλοῦντας",
+      true
+     ],
+     [
+      "ἡμᾶς",
+      true
+     ],
+     [
+      "…",
+      false
+     ],
+     [
+      "ἡ",
+      true
+     ],
+     [
+      "χάρις",
+      true
+     ],
+     [
+      "τοῦ",
+      true
+     ],
+     [
+      "κυρίου",
+      true
+     ],
+     [
+      "Ἰησοῦ",
+      true
+     ],
+     [
+      "Χριστοῦ",
+      true
+     ],
+     [
+      "μετὰ",
+      true
+     ],
+     [
+      "τοῦ",
+      true
+     ],
+     [
+      "πνεύματος",
+      true
+     ],
+     [
+      "ὑμῶν.",
+      true
+     ]
+    ]
+   },
+   "for": [
+    "“I had great joy, because …” is nearly word for word Philemon 7, and we found it in no other papyrus.",
+    "The greetings follow Titus 3:15 in the same order.",
+    "The closing blessing is the one Paul uses in Philemon 25 and Philippians 4:23."
+   ],
+   "against": [
+    "The joy phrase is short and plain enough to be chance.",
+    "“Everyone with me greets you” is common in ordinary letters."
+   ],
+   "useSkeptic": false,
+   "checks": [
+    {
+     "source": "Two web searches for this letter with Philemon or Titus",
+     "url": null,
+     "result": "Nothing linking it to either. The edition and Choat’s study of New Testament echoes in letters were not read."
+    }
+   ]
+  },
+  "16855": {
+   "title": "A disgraced man asks for mercy",
+   "summary": "A plea from the 330s calls on God as “compassionate and merciful”.",
+   "reason": "Certainly biblical in flavour, but no single verse can be named.",
+   "for": [
+    "The plea may be shaped by Luke 6:36, “be merciful, as your Father is merciful”."
+   ],
+   "against": [
+    "Our program matched Psalm 85, which fits less well than Luke.",
+    "These words for God were common in prayer."
+   ],
+   "status": "unchecked"
+  },
+  "749353": {
+   "title": "“I am God” in a letter from Kellis",
+   "summary": "A 4th-century letter has a line that resembles Psalm 45:11.",
+   "reason": "The writer is speaking of himself: “I am God, crucified, begotten, unbegotten”. The psalm says nothing like that, so the match fails, though the letter is remarkable in its own right.",
+   "for": [],
+   "against": [],
+   "status": "rejected"
+  },
+  "37198": {
+   "title": "Daniel 3 inside a property exchange",
+   "summary": "Lines from the Song of the Three Young Men turn up among a contract’s clauses.",
+   "reason": "Almost certainly explained. The back of this papyrus is already published as a biblical text with Daniel 3:73–76, so the lines probably belong to that.",
+   "passage": "Daniel 3:73 (Odes 10:73)"
+  },
+  "32660": {
+   "title": "“The days are evil”",
+   "summary": "A letter to the monk Paphnutius quotes Ephesians 5:16.",
+   "reason": "The writer credits “the apostle”, and the first editor identified the verse in 1924.",
+   "passage": "Ephesians 5:16"
+  },
+  "36021": {
+   "title": "“You are wise in Christ”",
+   "summary": "A letter about a sick abba quotes 1 Corinthians.",
+   "reason": "Published in 1973 under a title that says it quotes Paul.",
+   "passage": "1 Corinthians 4:10"
+  },
+  "61652": {
+   "title": "John’s gospel against a fever",
+   "summary": "A healing charm copies the opening of the Gospel of John.",
+   "reason": "Identified by its first editor in 1911.",
+   "passage": "John 1:1–3"
+  },
+  "341737": {
+   "title": "A psalm copied for practice",
+   "summary": "A writing exercise uses “The Lord said to my lord, sit …”.",
+   "reason": "Its editor recognised the psalm in 2014. Our program picked Acts 2:34, which quotes the same psalm.",
+   "passage": "Acts 2:34, quoting Psalm 109:1"
+  },
+  "220289": {
+   "title": "“You do not know the day”",
+   "summary": "A Theban exercise mixes sayings of Menander with Matthew 25:13.",
+   "reason": "The catalogue already records a biblical quotation here.",
+   "passage": "Matthew 25:13"
+  },
+  "18004": {
+   "title": "The house of Onesiphorus",
+   "summary": "A 4th-century letter borrows Paul’s prayer from 2 Timothy.",
+   "reason": "Noted by the first editor in 1934. Much of the match is the editor’s own restoration.",
+   "passage": "2 Timothy 1:16"
+  },
+  "32935": {
+   "title": "“The grace of our Lord Jesus Christ”",
+   "summary": "A letter closes with a blessing in Paul’s style.",
+   "reason": "Already discussed in print. The end is restored, so it cannot be tied to one verse.",
+   "passage": "2 Thessalonians 3:18"
+  },
+  "102801": {
+   "title": "Colossians on a church lintel",
+   "summary": "The Hanging Church in Cairo works “all the fullness of the Godhead” into a prayer.",
+   "reason": "Identified in 1986. The catalogue says 335, but the inscription’s own dating gives 735.",
+   "passage": "Colossians 2:9",
+   "date": "735 CE"
+  },
+  "370029": {
+   "title": "“Heaven and earth and all in it”",
+   "summary": "A leaf from Nubia with a creation formula.",
+   "reason": "This is the Liturgy of St Mark, and its biblical sources were listed long ago. Our program’s match to Revelation was wrong.",
+   "passage": "Revelation 10:6"
+  },
+  "78964": {
+   "title": "God of Abraham, Isaac and Jacob",
+   "summary": "A prayer on the wall of a Red Sea fort opens with the God of the patriarchs.",
+   "reason": "Probably a common prayer opening, but we could not open the first edition to check.",
+   "passage": "Odes 8:1"
+  },
+  "39851": {
+   "title": "“Every rule and authority”",
+   "summary": "A bishop’s will shares a phrase with Ephesians 1:21.",
+   "reason": "A stock legal phrase. At least a dozen other contracts use it.",
+   "passage": "Ephesians 1:21"
+  },
+  "372070": {
+   "title": "“I adjure you by God”",
+   "summary": "A curse on racehorses shares the high priest’s words to Jesus.",
+   "reason": "A standard formula in spells, not a quotation.",
+   "passage": "Matthew 26:63"
+  },
+  "39105": {
+   "title": "“The love that he has”",
+   "summary": "An official letter overlaps with 1 John 4:16.",
+   "reason": "Ordinary words in a different construction. Coincidence.",
+   "passage": "1 John 4:16"
+  },
+  "33603": {
+   "title": "“You” and “the Holy Spirit”",
+   "summary": "A letter from Philoxenus overlaps with Acts 20:28.",
+   "reason": "The overlap is too slight. A different allusion in this letter, to 1 Peter, is already published.",
+   "passage": "Acts 20:28"
+  },
+  "244019": {
+   "title": "“Listen to me”",
+   "summary": "An early Christian letter overlaps with Judges 9:7.",
+   "reason": "Ordinary storytelling words. Scholars have already suggested an echo of James 2 instead.",
+   "passage": "Judges 9:7"
+  },
+  "64926": {
+   "title": "“Our Lord and Saviour Jesus Christ”",
+   "summary": "A prayer shares a title of Jesus with Eusebius.",
+   "reason": "A stock title in a liturgy that was identified long ago.",
+   "passage": "Eusebius, Church History 1.13.1",
+   "match": {
+    "edition": "First1KGreek, CC BY-SA 4.0"
+   }
+  },
+  "370041": {
+   "title": "“Things in heaven and on earth”",
+   "summary": "A Nubian prayer overlaps with Ephesians 1:10.",
+   "reason": "Only the stock pairing of heaven and earth is shared, in a known communion prayer.",
+   "passage": "Ephesians 1:10"
+  }
+ },
+ "people": {
+  "P102": {
+   "title": "Pakysis of Karanis, taxed and in debt",
+   "summary": "A man in a loan of 172 may be the taxpayer in that year’s village tax roll.",
+   "reason": "Name, father, grandfather, village and year all agree. All three names were common there, and we could not read the tax roll’s commentary."
+  },
+  "P110": {
+   "title": "Harpagathes, the young priest",
+   "summary": "A priest registering a birth in 149 may be a guardian in a document of 159.",
+   "reason": "Three generations of names and the village agree, but he would have been a father at about 18, and families there reused names."
+  },
+  "P108": {
+   "title": "Alexas and the palm grove",
+   "summary": "The former tenant of a palm grove may be a taxpayer listed twelve years earlier.",
+   "reason": "Probably already noted. The link rests on a corrected reading published in 2022, in an article we could not open."
+  },
+  "P018": {
+   "title": "Demetrios, who signed for others",
+   "summary": "A man who signed for someone who couldn’t write may also be a moneylender.",
+   "reason": "Alias, father and city agree, but the names are common and one document is only roughly dated."
+  },
+  "P044": {
+   "title": "Sotas, taxpayer and debtor",
+   "summary": "A poll-tax payer of 172 may be a debtor in 183.",
+   "reason": "Three common names agree, and nothing else confirms it."
+  },
+  "P093": {
+   "title": "Hermas the borrower",
+   "summary": "A borrower in 146 is the tenant in a lease of 151.",
+   "reason": "Correct, and already published by the lease’s editor."
+  },
+  "P025": {
+   "title": "Sarapous, also called Tadiogas",
+   "summary": "A landowner appears in two Oxyrhynchus registers.",
+   "reason": "Correct, and already published in 1996."
+  },
+  "P116": {
+   "title": "Soterichos, who was robbed",
+   "summary": "A robbery victim of 176 appears in a second document.",
+   "reason": "Scholars have already suggested that these are probably the same man."
+  }
+ }
+}

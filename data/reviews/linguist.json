@@ -1,0 +1,592 @@
+[
+ {
+  "tm": "61652",
+  "verdict": "quotation",
+  "sameSense": true,
+  "differences": "John 1:1 and 1:3 stand word for word; only 1:2 ('This one was in the beginning with God') is skipped. πάντα δι' αὐτοῦ is also present on the papyrus, although the program did not mark it. The amulet goes straight from ὃ γέγονεν into a new prayer, so it takes those words with what precedes ('not one thing that has come to be'); the SBL edition starts a new sentence there.",
+  "parallels": [
+   {
+    "tm": "61837",
+    "note": "Gospel excerpts on ostraca: John 1:1-3 including verse 2, and ὃ γέγονεν read with what follows"
+   },
+   {
+    "tm": "64853",
+    "note": "John 1:1 copied straight after Psalm 90:1"
+   }
+  ],
+  "translation": "[…] deliver your slave Ioannia, whom Anastasia also called Euphemia bore, from every evil. In the beginning was the Word, and the Word was with God, and the Word was God. All things came into being through him, and without him not one thing came into being that has come into being. Lord Christ, Son and Word of the living God, who healed every disease and every sickness, heal […]",
+  "doubts": "Whether verse 2 was left out on purpose or by eye-skip cannot be decided. 'Also called Euphemia' refers to the mother, Anastasia.",
+  "why": "This is the opening of John's Gospel copied into a healing charm. Local search: 'In the beginning was the Word' occurs in 3 texts including this one, all of them Christian scripture or amulets."
+ },
+ {
+  "tm": "77998",
+  "verdict": "quotation",
+  "sameSense": true,
+  "differences": "The better match is Titus 3:15, not Philippians: ἀσπάζονταί σε οἱ μετ' ἐμοῦ πάντες. ἄσπασαι τοὺς φιλοῦντας ἡμᾶς ἐν πίστει. ἡ χάρις… The letter has the same three steps in the same order, with ὑμᾶς for σε, πάντες moved forward, and a damaged word ending -αιότατα where Titus has 'in faith'. The blessing has ἡμῶν ('our Lord'), as in Galatians 6:18; Phil 4:23 lacks it in the SBL text. Earlier in the letter χαρὰν οὖν πολλὴν ἔσχον, ὅτι is very close to Philemon 7, χαρὰν γὰρ πολλὴν ἔσχον… ὅτι. The scribe wrote ἀσπάδονται (or a badly made ζ).",
+  "parallels": [
+   {
+    "tm": "27224",
+    "note": "ordinary letter: 'all those in the house greet you'"
+   },
+   {
+    "tm": "21123",
+    "note": "'all the brothers with us greet you'"
+   },
+   {
+    "tm": "33632",
+    "note": "'all those here greet you' (partly restored)"
+   },
+   {
+    "tm": "30784",
+    "note": "'all of ours greet you' (partly restored)"
+   },
+   {
+    "tm": "171823",
+    "note": "'all the brothers in the church greet you' (partly restored)"
+   },
+   {
+    "tm": "32935",
+    "note": "the only other papyrus letter found with the 'grace of our Lord Jesus Christ' blessing"
+   },
+   {
+    "tm": "32498",
+    "note": "'those who love us' is common: 25 texts including 77998, for example this one, 33708, 10784 and 30387"
+   }
+  ],
+  "translation": "[…] So I had great joy, because […]. Glory to God that you have come in good health, my lady mother. All those with me greet you. Greet those who love us […] most […]. The grace of our Lord Jesus Christ be with your spirit.",
+  "doubts": "The word before the blessing is broken (-αιότατα, perhaps 'most sincerely' (?)). The gap after 'because' is not construable. Greetings alone would prove nothing; the case rests on the sequence and the blessing.",
+  "why": "The greeting to 'all' is everyday letter Greek, but the whole ending follows the close of Titus step by step and finishes with a Pauline blessing. 'With your spirit' in this form was found in no other document in the corpus."
+ },
+ {
+  "tm": "78964",
+  "verdict": "shared formula",
+  "sameSense": true,
+  "differences": "Same words as the Prayer of Manasseh (Odes 8:1 in Swete), without τοῦ before Abraham and with ὦ θεός for ὁ θεός. After καί it goes its own way: 'and of all the saints and of the holy Mother of God', not 'and of their righteous seed'. The scribe confuses o-sounds (τον, ημον, Ιακοβ for τῶν, ἡμῶν, Ἰακώβ); πατέρων is spelled correctly in the original, although the digital text 'regularises' it to πατέρον. The title also stands in Acts 3:13 and 7:32 and Exodus 3:15-16.",
+  "parallels": [
+   {
+    "tm": "244072",
+    "note": "epitaph: 'Lord Jesus Christ, the God of our fathers Abraham and Isaac and Jacob, give rest…'"
+   },
+   {
+    "tm": "62313",
+    "note": "prayer or charm: 'O God of Abraham, O God of Isaac, O God of Jacob'"
+   },
+   {
+    "tm": "141653",
+    "note": "epitaph: 'in the bosom of Abraham and Isaac and Jacob'"
+   },
+   {
+    "tm": "102578",
+    "note": "epitaph with the same bosom-of-Abraham wording"
+   },
+   {
+    "tm": "128923",
+    "note": "'Blessed are you, Lord, the God of our fathers' (Odes)"
+   },
+   {
+    "tm": "65221",
+    "note": "the same blessing (restored)"
+   }
+  ],
+  "translation": "I beg you, Lord, O God of our fathers Abraham and Isaac and Jacob, and of all the saints and of the holy Mother of God, Mary: Holy Trinity, have mercy on your sinful and worthless slave. Have mercy, Lord Jesus Christ.",
+  "doubts": "The genitives after Jacob can depend on 'God' (as translated) or loosely mean 'by the prayers of' (?). ὦ may be only a misspelling of ὁ.",
+  "why": "This is a standard biblical title for God that lived on in prayers and epitaphs. Nothing ties it to the Prayer of Manasseh in particular."
+ },
+ {
+  "tm": "33599",
+  "verdict": "echo",
+  "sameSense": true,
+  "differences": "Philemon 5 has πίστιν ('faith') and 'toward the Lord Jesus'; the letter has θεοσέβειαν ('piety') and 'toward us'. Philemon has 'hearing of', the letter 'knowing'. The match is not alone: the letter, like Philemon, pleads for a third man; it says οὐκ ἐπιτάσσων, περὶ Ὥρου ('not ordering, about Horos') beside Philemon 8-10 ἐπιτάσσειν… παρακαλῶ σε περί; and ἔγραψά σοι with εἰδώς beside Philemon 21.",
+  "parallels": [
+   {
+    "tm": "29702",
+    "note": "ordinary opening: 'Knowing your piety I wrote to you, lord' (2nd century)"
+   },
+   {
+    "tm": "20351",
+    "note": "'I write to you knowing your zeal'"
+   },
+   {
+    "tm": "31819",
+    "note": "'Knowing your goodwill, for this reason I wrote to you'"
+   },
+   {
+    "tm": "28339",
+    "note": "'knowing your zeal toward all'"
+   },
+   {
+    "tm": "3424",
+    "note": "Ptolemaic petition: 'because of the holiness you have toward the divine'; same wording in 3425 and 3427"
+   },
+   {
+    "tm": "26874",
+    "note": "'the affection I have toward you'"
+   },
+   {
+    "tm": "19419",
+    "note": "'keep you free from harm' (ἀπρόσκοπον) in a pagan letter; the adjective is in 9 texts in all"
+   }
+  ],
+  "translation": "To the beloved and father Diogenes, Barys, the brother, greetings in the Lord. Knowing your love and the piety that you have toward us, my lord father, for this very reason I wrote to you, asking you, so that I need not burden you by coming to you, knowing how busy you are. This then I ask of you, not giving an order, about Horos […]",
+  "doubts": "'So that I need not burden you by coming' is the likely sense of a loose infinitive (?). The echo is probable, not proven: 'knowing your…, I wrote to you' and 'that you have toward' (16 texts in all) are normal letter and petition Greek.",
+  "why": "The frame is ordinary letter Greek, but 'your love' in this position and 'not giving an order' in a plea for another man were found together only here. That combination looks like a writer who knew Philemon."
+ },
+ {
+  "tm": "341737",
+  "verdict": "quotation",
+  "sameSense": true,
+  "differences": "Source is Psalm 109:1 (Greek numbering); Acts 2:34 only quotes it. Wording is identical as far as it survives. The scribe wrote ὡ κύριως for ὁ κύριος. The end of κάθου is restored.",
+  "parallels": [
+   {
+    "tm": "62681",
+    "note": "the same verse, with 'The Lord said to my Lord' written repeatedly"
+   },
+   {
+    "tm": "62249",
+    "note": "'sit at my right hand' written repeatedly"
+   },
+   {
+    "tm": "68817",
+    "note": "the verse with 'my' added after the first 'Lord'"
+   }
+  ],
+  "translation": "[…] village of the Onnitai, through Ioannes son of Georgios, Semeon(?) […] (the same line four times). (cross) The Lord said to my Lord: 'Sit […]'",
+  "doubts": "Semeon may be a further name in the genitive or a place (?). χωρίον may mean 'estate' or 'village'.",
+  "why": "A scribe practising an office heading four times then wrote the start of a psalm. It is a pen exercise, not a quotation used to make a point."
+ },
+ {
+  "tm": "36021",
+  "verdict": "quotation",
+  "sameSense": true,
+  "differences": "1 Cor 4:10 is exact where preserved; 'we are fools for the sake of' is lost in the gap. The line before is 1 Cor 1:27, shortened: τὰ γὰρ μωρὰ ἐξελέξατο ὁ θεός for ἀλλὰ τὰ μωρὰ τοῦ κόσμου ἐξελέξατο ὁ θεός, with 'of the world' missing and 'for' instead of 'but'.",
+  "parallels": [
+   {
+    "tm": "32660",
+    "note": "another monastic letter quoting Paul"
+   },
+   {
+    "tm": "16853",
+    "note": "another monastic letter, citing 'the blessed apostle' (partly restored)"
+   },
+   {
+    "tm": "39126",
+    "note": "an official letter citing 'the divine apostle'"
+   }
+  ],
+  "translation": "[…] about the most reverend abba Petronios, so that you may show […] of the blood and that of the bowel, for he is terribly tormented. […] this world. For God chose the foolish things, so that he might shame […] Christ, but you are wise in Christ. God ought […] many good years, healthy in soul and body and spirit.",
+  "doubts": "'God ought' (ὤφειλεν) is probably the start of a wish, 'would that God…' (?). The left side is lost throughout, so the link between the illness and the quotations is unclear.",
+  "why": "Two verses of 1 Corinthians stand next to each other in a letter about a sick abbot. No other document in the corpus has either phrase."
+ },
+ {
+  "tm": "220289",
+  "verdict": "quotation",
+  "sameSense": true,
+  "differences": "γρηγορεῖτε is on the ostracon too. Only οὖν ('therefore') is missing. The text breaks off after ὥραν, so it cannot show whether it had the longer Byzantine ending 'in which the Son of Man comes'.",
+  "parallels": [
+   {
+    "tm": "33325",
+    "note": "the only everyday document with 'you do not know' (οὐκ οἴδατε): a letter, with no link to Matthew"
+   }
+  ],
+  "translation": "[…] The greatest beginning of [wisdom(?)] is letters. A life in need of livelihood is no life. Stay awake, because you do not know the day or the hour […]. An old tree is hard to transplant. In the name of the Father and of the Son and of the Holy Spirit […]",
+  "doubts": "'Of wisdom' follows one suggested restoration (τοῦ φρονεῖν). The final Greek and Coptic letters cannot be construed.",
+  "why": "This is a list of maxims in which Matthew 25:13 stands among pagan school proverbs. 'Day' and 'hour' joined this way were found nowhere else in the corpus."
+ },
+ {
+  "tm": "39851",
+  "verdict": "shared formula",
+  "sameSense": false,
+  "differences": "The six words are the same as Ephesians 1:21, but there Christ sits above every heavenly rule and power; here the will may be read out 'before every office and authority'. The preposition is ἐπί + genitive ('before'), a legal phrase, not ὑπεράνω ('above').",
+  "parallels": [
+   {
+    "tm": "18440",
+    "note": "will, 567: 'before every office and authority'"
+   },
+   {
+    "tm": "18905",
+    "note": "570: same clause extended with 'and throne and dominion', like Colossians 1:16"
+   },
+   {
+    "tm": "18923",
+    "note": "same clause"
+   },
+   {
+    "tm": "18404",
+    "note": "same clause"
+   },
+   {
+    "tm": "17209",
+    "note": "same clause, 586"
+   },
+   {
+    "tm": "21416",
+    "note": "same clause"
+   },
+   {
+    "tm": "37327",
+    "note": "same clause"
+   },
+   {
+    "tm": "15321",
+    "note": "same clause, 594"
+   },
+   {
+    "tm": "22899",
+    "note": "same clause, already in 457-474"
+   },
+   {
+    "tm": "69769",
+    "note": "same clause"
+   },
+   {
+    "tm": "38237",
+    "note": "same clause"
+   },
+   {
+    "tm": "19677",
+    "note": "same clause"
+   },
+   {
+    "tm": "16212",
+    "note": "same clause, 5th century"
+   },
+   {
+    "tm": "65239",
+    "note": "liturgy: a real use of Ephesians 1:21"
+   }
+  ],
+  "translation": "[…] this will, which I have made for you as security, being valid and firm, produced everywhere and read out before every office and authority and power, lawful and strong, with the signature of the one signing for me and of the trustworthy witnesses who testify below, on my instruction and request […]",
+  "doubts": "'And power' was found in no other contract. It may be coloured by Ephesians, but a lawyer's pile of synonyms explains it equally well.",
+  "why": "'Before every office and authority' is a stock clause found in 13 other legal documents, meaning courts and officials. It is not about heavenly powers."
+ },
+ {
+  "tm": "32660",
+  "verdict": "quotation",
+  "sameSense": true,
+  "differences": "The writer names his source ('the thrice-blessed apostle proclaims'). He writes active ἐξαγοράζοντες and puts it after 'the time'; Ephesians has middle ἐξαγοραζόμενοι τὸν καιρόν. The rest is exact.",
+  "parallels": [
+   {
+    "tm": "16853",
+    "note": "contemporary monastic letter with 'the blessed apostle saying' (partly restored)"
+   },
+   {
+    "tm": "39126",
+    "note": "'the divine apostle' cited in a 7th-century letter"
+   }
+  ],
+  "translation": "[…] how fittingly God has perhaps granted you to find the opponent suited to the time and healing (?) […]; for, 'making the most of the time', proclaims the thrice-blessed apostle, 'because the days are evil.' And I trusted that I would also see your face, if the Lord permits […]",
+  "doubts": "The clause before the quotation is obscure: ἀντίπαλον, θεραπευτικόν and ἀποφατικόν (scribe: ἀποφαστικόν) do not make clear sense to me together. 'Face' for χαρακτήρ is a guess from context (?).",
+  "why": "The writer announces that he is quoting the apostle and then quotes Ephesians 5:16. 'The days are evil' was found in no other text in the corpus."
+ },
+ {
+  "tm": "37198",
+  "verdict": "quotation",
+  "sameSense": true,
+  "differences": "Song of the Three Young Men (Daniel 3:73). The papyrus has ἀστραπέ for ἀστραπαί and abbreviates 'and', 'clouds' and 'Lord'. εὐλογεῖτε follows 'the Lord'; it most likely opens the next verse, with the first 'bless' lost on the left. The refrain 'sing and exalt him for ever' is absent. The verse is by a second hand, written above the lines of the contract.",
+  "parallels": [
+   {
+    "tm": "18776",
+    "note": "the only other everyday document with νεφέλαι, and there it is an item in an account"
+   }
+  ],
+  "translation": "(second hand, between the lines) […] lightnings and clouds, the Lord; bless […] the Lord; bless the Lord […]. (first hand) […] of Liphourios son of the late Menas […] of the city, from the quarter of the Camp of the […] we acknowledge that we have given and exchanged […]",
+  "doubts": "The broken word ending -θυνη, where the hymn should name the next creature, cannot be identified. Why the hymn was written into a contract is unknown; it is not part of the contract's text.",
+  "why": "Someone added lines from a well-known church hymn above a property contract. No other text in the corpus joins 'lightnings and clouds'."
+ },
+ {
+  "tm": "16855",
+  "verdict": "echo",
+  "sameSense": true,
+  "differences": "Psalm 85:15 addresses God ('and you, Lord God, compassionate and merciful'); here the words are a statement ('as God is compassionate and merciful'). The argument 'so you too be compassionate' is that of Luke 6:36, 'Be compassionate, as your Father is compassionate'. Further on the letter has 'God, patient and merciful', again psalm language (Psalm 102:8). ᾧ stands for ὡς ('as'); the scribe wrote singular οικτιρμων for the plural.",
+  "parallels": [
+   {
+    "tm": "61991",
+    "note": "biblical Jonah 4:2: 'merciful and compassionate, patient…'"
+   },
+   {
+    "tm": "61945",
+    "note": "Psalm 144:8 manuscript, same word pair (restored)"
+   }
+  ],
+  "translation": "[…] and that they may not deprive me and not […] me, but as God is compassionate and merciful, so you too be compassionate and merciful for my sake, being zealous (?) toward God. So do everything, beloved, to write from monastery to monastery, both to Apa Sourous and to Apa Pebe, so that they too may be merciful about me […]",
+  "doubts": "'From monastery to monastery' (κατὰ μονήν) and 'being zealous' (the scribe's spelling is confused) are likely, not certain.",
+  "why": "The pair 'compassionate and merciful' is Bible language for God; it was found in no other everyday document. The writer turns it into an appeal much like Luke 6:36, without quoting one verse."
+ },
+ {
+  "tm": "18004",
+  "verdict": "quotation",
+  "sameSense": true,
+  "differences": "What survives on the papyrus is only -φορω οικω οτι πολλακις ('…phorus's house, because often'). 'May the Lord give mercy to the', 'Onesi-' and 'refreshed me' are the editor's restoration from 2 Timothy 1:16. The scribe wrote the dative -φόρῳ for genitive -φόρου. Paul continues 'and was not ashamed of my chain'; the letter continues 'because I was never able to come to you'.",
+  "parallels": [
+   {
+    "tm": "62479",
+    "note": "the only other text with the letters ονησιφόρου: an ordinary adjective, 'profitable', in a philosophical roll"
+   }
+  ],
+  "translation": "[…] and I hope to be saved through your prayers. [May the Lord give mercy to the] house of [Onesi]phorus, because often [he refreshed me], because I was not able ever [to come to] you. For I ought to make [my obeisance to you every] sabbath […] but no [chance came to me] until breakfast time […]",
+  "doubts": "Square brackets here also mark words the editor supplied. How the second 'because' joins on is unclear. 'Every sabbath' is partly restored.",
+  "why": "Few words survive, but 'the house of -phorus, because often' fits 2 Timothy 1:16 and nothing else known to me. The restoration is convincing, but the exact wording around it cannot be checked."
+ },
+ {
+  "tm": "32935",
+  "verdict": "echo",
+  "sameSense": true,
+  "differences": "'The grace of our Lord Jesus' survives; 'Christ be with you all' is restored. So the ending could equally have been 'with you' (Romans 16:20) or 'with your spirit' (Galatians 6:18). 2 Thessalonians 3:18 cannot be singled out.",
+  "parallels": [
+   {
+    "tm": "77998",
+    "note": "the only other papyrus letter found with this blessing"
+   },
+   {
+    "tm": "22886",
+    "note": "AD 63: 'so that the favour of the lord may be kept whole for you'; the same Greek words, but the lord is apparently the emperor"
+   }
+  ],
+  "translation": "[…] Philoxenos and your people. The lord […] the good Phoibammon and the whole house[hold greet] you. The grace of our Lord Jesus [Christ be with you all]. (margin) […] Kyria the teacher. (address) Deliver to the most excellent Philoxenos, teacher […]",
+  "doubts": "'The lord' before the gap may be a man's title ('my lord …') and not God (?). How the marginal line attaches is unclear.",
+  "why": "This is the closing blessing of Paul's letters used to close a private letter. It is real borrowing, but it was very rare: only 2 papyrus letters in the corpus have it."
+ },
+ {
+  "tm": "372070",
+  "verdict": "shared formula",
+  "sameSense": false,
+  "differences": "Matthew has 'by the living God' (τοῦ θεοῦ τοῦ ζῶντος). The spell has 'by the god of gods' and goes on to Osiris-Apis, Mnevis and 'the lord Osiris'. The match stops in the middle of the phrase, just before the two texts part.",
+  "parallels": [
+   {
+    "tm": "63028",
+    "note": "spell: 'I adjure you by the holy name of the demon'"
+   },
+   {
+    "tm": "92236",
+    "note": "spell: 'I adjure you by the unconquered god Iao'"
+   },
+   {
+    "tm": "34053",
+    "note": "the same spell formula"
+   },
+   {
+    "tm": "97160",
+    "note": "spell: 'I adjure you, demon, by the great god'"
+   },
+   {
+    "tm": "36528",
+    "note": "6th-century legal complaint: 'I adjure you by almighty God'"
+   },
+   {
+    "tm": "64870",
+    "note": "Christian charm: 'I adjure you by those who say Holy, holy, holy'"
+   },
+   {
+    "tm": "78555",
+    "note": "2nd-1st century BC: 'I adjure you' with the gods in the accusative"
+   }
+  ],
+  "translation": "[…] that you may throw down, cause to fall and bind the […] Parthaon, Didyme, Strabos, Nymphike, Pele[…]. I adjure you by the god of gods […] Osirapis, Osor-Mnevis, Os[…] of the lord Oser[…]",
+  "doubts": "Capitalised words are horse names or divine names; several are only partly read. 'God of gods' is also biblical (Deuteronomy 10:17), but the gods named here are Egyptian.",
+  "why": "'I adjure you by…' is the normal wording of spells and oaths: 'I adjure you' occurs in 12 texts in the corpus. Both this curse on racehorses and the high priest in Matthew use it."
+ },
+ {
+  "tm": "39105",
+  "verdict": "ordinary Greek",
+  "sameSense": false,
+  "differences": "In 1 John the subject is God ('the love that God has in us'). Here it is ὁ κῦρις, a man's title ('the lord', 'the master'), and the love is εἰς τήν […], 'for the […]'. The matched run stops at the article, before the noun that makes all the difference.",
+  "parallels": [
+   {
+    "tm": "10051",
+    "note": "'we know your zeal and your love for us through God'"
+   },
+   {
+    "tm": "35067",
+    "note": "'I received your love toward me'"
+   },
+   {
+    "tm": "26874",
+    "note": "same relative clause: 'the affection I have toward you'"
+   },
+   {
+    "tm": "39097",
+    "note": "same archive: ὁ κῦρις as a title before a man's name, as also in 39106, 39124 and 39125"
+   },
+   {
+    "tm": "39115",
+    "note": "same archive: 'he is the lord' of something lost"
+   }
+  ],
+  "translation": "[…] to your blessed city, knowing the love that the lord (Kyris) has for the […] my master, to keep for me the beneficent support of my God-guarded master […]",
+  "doubts": "Whether Κῦρις is a title or a personal name is uncertain. The noun after 'for the' is lost.",
+  "why": "This is polite official Greek about one man's affection. The similarity to 1 John is an accident of common words."
+ },
+ {
+  "tm": "749353",
+  "verdict": "echo",
+  "sameSense": false,
+  "differences": "The five words match exactly, but in Psalm 45:11 God speaks ('know that I am God'). Here the letter-writer says it of himself, and continues 'crucified, begotten, unbegotten'. 'That' depends on 'having remembered', not 'know'.",
+  "parallels": [
+   {
+    "tm": "65313",
+    "note": "'I am the God of the fathers', biblical-style narrative"
+   },
+   {
+    "tm": "64170",
+    "note": "magic: 'I am the god who is in heaven'"
+   },
+   {
+    "tm": "62216",
+    "note": "a manuscript of Psalm 45:11 itself (this part restored)"
+   }
+  ],
+  "translation": "I, then, thrown into such great forgetfulness, and having suffered so much, and having with difficulty remembered that I am God, crucified, begotten, unbegotten, and having learned that no writing, nor even the common talk of people about God, lies in what it announces as a whole, and that in my own kingdom I suffer these things, do not know what to say.",
+  "doubts": "Greek ὁ θεός could be 'the God' or 'God'. How literally the writer meant the claim is not for grammar to decide. The words are too few to prove Psalm 45 as the source.",
+  "why": "The writer speaks in the Bible's divine 'I am God' style and applies it to himself. That is an echo of scriptural language in general, not a citation of the psalm."
+ },
+ {
+  "tm": "244019",
+  "verdict": "cannot tell",
+  "sameSense": false,
+  "differences": "'And he said to them, Listen to me' matches Judges 9:7, but there Jotham shouts to the men of Shechem. Here someone in or of a church goes on 'and I teach you'. Psalm 33:12 is closer: 'Come, children, listen to me; I will teach you the fear of the Lord'.",
+  "parallels": [
+   {
+    "tm": "128586",
+    "note": "a copy of Psalm 33:12, 'listen to me… I will teach you' (restored)"
+   },
+   {
+    "tm": "61940",
+    "note": "Isaiah text: 'and Isaiah said to them'"
+   },
+   {
+    "tm": "58947",
+    "note": "narrative papyrus with 'and he said to them', no link to the Bible"
+   }
+  ],
+  "translation": "[…] I teach you. I have seen (him?) in bright clothing, and to be quiet not […] of the church, and he said to them: 'Listen to me, and I teach you […] help(?) the poor man,' said Stephanos; and then Stephanos the brother, a deacon […] of Stephanos we heard […] signs and […]",
+  "doubts": "Both sides of every line are lost, so speaker and hearers are unknown. 'Help' is largely restored. The date and the kind of text (letter or story) are uncertain.",
+  "why": "The Judges match is five very common words in ordinary narrative order. A memory of Psalm 33 is possible, but too little survives to say."
+ },
+ {
+  "tm": "33603",
+  "verdict": "ordinary Greek",
+  "sameSense": false,
+  "differences": "In Acts the Holy Spirit is the subject of 'placed' ('among which the Holy Spirit placed you as overseers'). Here ὑμᾶς belongs to ἐνδύσῃ, 'may … clothe you', and the sentence ends at 'Holy Spirit'. The clothing image is itself biblical, but from other places: 1 Chronicles 12:18 and 2 Chronicles 24:20 (the spirit 'clothed' a man) and Luke 24:49.",
+  "parallels": [
+   {
+    "tm": "61652",
+    "note": "amulet with 'the Holy Spirit' in the same word order"
+   },
+   {
+    "tm": "59099",
+    "note": "8th-century Easter letter, same phrase"
+   },
+   {
+    "tm": "65232",
+    "note": "creed, same phrase"
+   },
+   {
+    "tm": "65053",
+    "note": "liturgy, same phrase"
+   }
+  ],
+  "translation": "Pray about […] of Saint Ioannes and Saint Euphemia and Saint Menas and Saint Petros and Saint Ioulianos. May he(?) make your affairs prosper […] may the Holy Spirit clothe you (or: may he clothe you in the Holy Spirit). Be so kind […] as to send me a honeycomb(?) so that […]",
+  "doubts": "Subject and object are ambiguous, as the translation shows. κηρίον may be a honeycomb or a wax candle (?).",
+  "why": "The overlap with Acts is only 'you' next to the usual name of the Holy Spirit, which is in 13 texts in the corpus. The wish itself has a biblical image, but not one from Acts."
+ },
+ {
+  "tm": "102801",
+  "verdict": "quotation",
+  "sameSense": true,
+  "differences": "Colossians 2:9 has 'in him dwells… bodily'. The inscription has ἔνθα ('where') for 'in him' and omits 'bodily'. The scribe wrote κατωκει for κατοικεῖ. The six matched words are otherwise exact. The text goes on with the Sanctus and a statement about the incarnation.",
+  "parallels": [
+   {
+    "tm": "59099",
+    "note": "8th-century Easter letter with 'the godhead', in another phrase"
+   },
+   {
+    "tm": "65453",
+    "note": "prayer with 'the godhead', another phrase"
+   }
+  ],
+  "translation": "[…] of Abraham, who shines gloriously, having no darkness at all, where dwells all the fullness of the godhead; whom the hosts above serve, holy angels, holy archangels, and without ceasing honour him, singing with thrice-holy voice and saying: 'Holy, holy, holy are you, Lord; full are the heaven and the earth of your holy glory' […]",
+  "doubts": "'Blessed Jesus Christ, the son' before 'of Abraham' is a suggested restoration; without it the 'who' has no certain owner. The catalogue date 335 looks wrong: the text dates itself to year 451 of Diocletian, indiction 3, which is AD 735, and both figures agree.",
+  "why": "'All the fullness of the godhead dwells' was found in no other text in the corpus and is distinctive Pauline wording. The author has worked it into his own sentence praising Christ."
+ },
+ {
+  "tm": "370029",
+  "verdict": "shared formula",
+  "sameSense": true,
+  "differences": "Revelation has an oath by him 'who created' (ἔκτισεν) heaven, earth and sea. The prayer has 'to you who made' (ποιήσαντι) and lists seas, rivers, lakes and springs. It is as close to Nehemiah 9:6 and Psalm 145:6. The copyist left out τά and wrote ουρανον for οὐρανῷ.",
+  "parallels": [
+   {
+    "tm": "65198",
+    "note": "same eucharistic prayer, 6th-7th century: 'to you who made the heaven and what is in the heaven, earth and seas and rivers'"
+   },
+   {
+    "tm": "64606",
+    "note": "same prayer, 4th-5th century, partly restored"
+   },
+   {
+    "tm": "62312",
+    "note": "Genesis 1:1"
+   },
+   {
+    "tm": "63986",
+    "note": "prayer: 'who created the heaven and the earth and the sea and all that is in…' (restored)"
+   }
+  ],
+  "translation": "[…] to confess you night and day with unceasing lips and unsilenced heart: you who made the heaven and what is in the heaven, earth and what is in it, seas, rivers, lakes, springs and all that is in them; you who made man after your own image and after your likeness. And you made all things through your wisdom, your true light, your Son […]",
+  "doubts": "'And what is in the heaven' depends on the editor's added word and corrections. 'Springs and all that is in them' is partly restored.",
+  "why": "This is a fixed church prayer (the liturgy of St Mark) with older copies in the corpus. The creation list is general biblical wording, not taken from Revelation."
+ },
+ {
+  "tm": "64926",
+  "verdict": "shared formula",
+  "sameSense": true,
+  "differences": "Eusebius writes 'the divinity of our Lord and Saviour Jesus Christ'; here it is 'the body of our Lord and Saviour Jesus Christ'. The scribe in fact wrote ὑμῶν ('your Lord'), which sounded the same as ἡμῶν ('our') and was corrected by the editor.",
+  "parallels": [
+   {
+    "tm": "65239",
+    "note": "same prayer moment: 'make this bread the body of our Lord and Saviour Jesus Christ'"
+   },
+   {
+    "tm": "64606",
+    "note": "prayer, 'through our Lord and Saviour Jesus Christ'"
+   },
+   {
+    "tm": "64744",
+    "note": "prayer, late 5th century"
+   },
+   {
+    "tm": "65053",
+    "note": "prayer"
+   },
+   {
+    "tm": "65198",
+    "note": "prayer, partly restored"
+   },
+   {
+    "tm": "370029",
+    "note": "prayer, largely restored"
+   }
+  ],
+  "translation": "[…] from heaven upon these your gifts set forth, the bread and the cup, and make the bread the body of our Lord and Saviour Jesus Christ. Amen. […] blood […] so that in this too, as in everything, your all-holy and blessed name may be glorified and exalted, with Jesus Christ and the Holy Spirit […]",
+  "doubts": "Because the cup clause is mostly lost, how 'blood' was joined is not known. The Eusebius passage is not Bible text at all.",
+  "why": "'Our Lord and Saviour Jesus Christ' is a fixed Christian title, found in 6 other texts in the corpus, all of them prayers or liturgies. There is no link to Eusebius."
+ },
+ {
+  "tm": "370041",
+  "verdict": "shared formula",
+  "sameSense": false,
+  "differences": "In Ephesians 'in' goes with Christ: 'to sum up all things in Christ, those in the heavens and those on the earth'. In the prayer 'in' goes with heaven, and the verb is 'are made holy' by the Spirit. The wording is nearer to Colossians 1:16 and 1:20.",
+  "parallels": [
+   {
+    "tm": "64920",
+    "note": "prayer: 'every family in the heavens and on earth is named' (partly restored)"
+   },
+   {
+    "tm": "23506",
+    "note": "AD 131 petition: 'everything in the house', showing how ordinary τὰ πάντα ἐν is"
+   }
+  ],
+  "translation": "[…] holy and all-holy is also your only-begotten Son, our Lord and God Jesus the Christ; and holy and all-holy is also your Holy Spirit, through whom all things in heaven and those on earth are made holy. Therefore we all praise, hymn, bless and beseech you. For your people and your church and your inheritance beseech you […]",
+  "doubts": "The Greek has a singular verb with neuter plural subject, which is normal. Several words around the matched line are partly restored.",
+  "why": "Heaven-and-earth lists are common property of Christian prayer. Here the matched words are divided differently from Ephesians, so it is not a quotation of that verse."
+ }
+]

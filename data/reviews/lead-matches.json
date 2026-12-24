@@ -1,0 +1,4115 @@
+[
+ {
+  "tm": "61652",
+  "hgv": [
+   "61652"
+  ],
+  "ref": "P.Oxy. 8 1151",
+  "hybrid": "p.oxy;8;1151",
+  "kind": "documentary",
+  "title": "Christian Amulet",
+  "terms": [
+   "Amulett",
+   "christlich",
+   "gegen Krankheit"
+  ],
+  "place": "Oxyrhynchos",
+  "lo": 401,
+  "hi": 500,
+  "score": 233.8,
+  "full": 233.8,
+  "restored": 0.0,
+  "words": 27,
+  "collection": "New Testament",
+  "work": "John",
+  "passage": "John 1:1 to John 1:3",
+  "papyrus": [
+   [
+    "ἔτεκεν",
+    false
+   ],
+   [
+    "Ἀναστασία",
+    false
+   ],
+   [
+    "ἡ",
+    false
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "Εὐφημία",
+    false
+   ],
+   [
+    "ἀπὸ",
+    false
+   ],
+   [
+    "παντὸς",
+    false
+   ],
+   [
+    "κακοῦ.",
+    false
+   ],
+   [
+    "ἐν",
+    true
+   ],
+   [
+    "ἀρχῇ",
+    true
+   ],
+   [
+    "ἦν",
+    true
+   ],
+   [
+    "ὁ",
+    true
+   ],
+   [
+    "λόγος",
+    true
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "ὁ",
+    true
+   ],
+   [
+    "λόγος",
+    true
+   ],
+   [
+    "ἦν",
+    true
+   ],
+   [
+    "πρὸς",
+    true
+   ],
+   [
+    "τὸν",
+    true
+   ],
+   [
+    "θεὸν",
+    true
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "θεὸς",
+    true
+   ],
+   [
+    "ἦν",
+    true
+   ],
+   [
+    "ὁ",
+    true
+   ],
+   [
+    "λόγος.",
+    true
+   ],
+   [
+    "πάντα",
+    false
+   ],
+   [
+    "δι’",
+    false
+   ],
+   [
+    "αὐτοῦ",
+    true
+   ],
+   [
+    "ἐγένετο",
+    true
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "χωρὶς",
+    true
+   ],
+   [
+    "αὐτοῦ",
+    true
+   ],
+   [
+    "ἐγένετο",
+    true
+   ],
+   [
+    "οὐδὲ",
+    true
+   ],
+   [
+    "ἓν",
+    true
+   ],
+   [
+    "ὃ",
+    true
+   ],
+   [
+    "γέγονεν.",
+    true
+   ],
+   [
+    "κύριε",
+    false
+   ],
+   [
+    "Χριστέ,",
+    false
+   ],
+   [
+    "υἱὲ",
+    false
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "λόγε",
+    false
+   ],
+   [
+    "τοῦ",
+    false
+   ],
+   [
+    "θεοῦ",
+    false
+   ],
+   [
+    "τοῦ",
+    false
+   ]
+  ],
+  "source": [
+   [
+    "Ἐν",
+    true
+   ],
+   [
+    "ἀρχῇ",
+    true
+   ],
+   [
+    "ἦν",
+    true
+   ],
+   [
+    "ὁ",
+    true
+   ],
+   [
+    "λόγος,",
+    true
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "ὁ",
+    true
+   ],
+   [
+    "λόγος",
+    true
+   ],
+   [
+    "ἦν",
+    true
+   ],
+   [
+    "πρὸς",
+    true
+   ],
+   [
+    "τὸν",
+    true
+   ],
+   [
+    "θεόν,",
+    true
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "θεὸς",
+    true
+   ],
+   [
+    "ἦν",
+    true
+   ],
+   [
+    "ὁ",
+    true
+   ],
+   [
+    "λόγος.",
+    true
+   ],
+   [
+    "οὗτος",
+    false
+   ],
+   [
+    "ἦν",
+    false
+   ],
+   [
+    "ἐν",
+    false
+   ],
+   [
+    "ἀρχῇ",
+    false
+   ],
+   [
+    "πρὸς",
+    false
+   ],
+   [
+    "τὸν",
+    false
+   ],
+   [
+    "θεόν.",
+    false
+   ],
+   [
+    "πάντα",
+    false
+   ],
+   [
+    "διʼ",
+    false
+   ],
+   [
+    "αὐτοῦ",
+    true
+   ],
+   [
+    "ἐγένετο,",
+    true
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "χωρὶς",
+    true
+   ],
+   [
+    "αὐτοῦ",
+    true
+   ],
+   [
+    "ἐγένετο",
+    true
+   ],
+   [
+    "οὐδὲ",
+    true
+   ],
+   [
+    "ἕν.",
+    true
+   ],
+   [
+    "ὃ",
+    true
+   ],
+   [
+    "γέγονεν",
+    true
+   ],
+   [
+    "ἐν",
+    false
+   ],
+   [
+    "αὐτῷ",
+    false
+   ],
+   [
+    "ζωὴ",
+    false
+   ]
+  ],
+  "flagged": false,
+  "tier": "A",
+  "vague": false
+ },
+ {
+  "tm": "77998",
+  "hgv": [
+   "77998"
+  ],
+  "ref": "P.Benaki 5",
+  "hybrid": "sb;26;16687",
+  "kind": "documentary",
+  "title": "Privatbrief",
+  "terms": [
+   "Brief (privat)",
+   "Sohn an Mutter",
+   "Freude über deren wohlbehaltene Heimkehr"
+  ],
+  "place": "Arsinoites",
+  "lo": 301,
+  "hi": 400,
+  "score": 137.1,
+  "full": 137.1,
+  "restored": 0.03,
+  "words": 14,
+  "collection": "New Testament",
+  "work": "Phil",
+  "passage": "Phil 4:22 to Phil 4:23",
+  "papyrus": [
+   [
+    "τῷ",
+    false
+   ],
+   [
+    "θεῷ",
+    false
+   ],
+   [
+    "ὅτι",
+    false
+   ],
+   [
+    "ἤλθατε",
+    false
+   ],
+   [
+    "ὑγιαίνοντες",
+    false
+   ],
+   [
+    "κυρία",
+    false
+   ],
+   [
+    "μου",
+    false
+   ],
+   [
+    "μῆτερ.",
+    false
+   ],
+   [
+    "ἀσπάζονται",
+    true
+   ],
+   [
+    "ὑμᾶς",
+    true
+   ],
+   [
+    "πάντες",
+    true
+   ],
+   [
+    "οἱ",
+    true
+   ],
+   [
+    "μετʼ",
+    false
+   ],
+   [
+    "ἐμοῦ.",
+    false
+   ],
+   [
+    "ἄσπασαι",
+    false
+   ],
+   [
+    "τοὺς",
+    false
+   ],
+   [
+    "φιλοῦντας",
+    false
+   ],
+   [
+    "ἡμᾶς",
+    false
+   ],
+   [
+    ".[…].αιοτατα.",
+    false
+   ],
+   [
+    "ἡ",
+    true
+   ],
+   [
+    "χάρις",
+    true
+   ],
+   [
+    "τοῦ",
+    true
+   ],
+   [
+    "κυρίου",
+    true
+   ],
+   [
+    "ἡμῶν",
+    false
+   ],
+   [
+    "Ἰησοῦ",
+    true
+   ],
+   [
+    "Χριστοῦ",
+    true
+   ],
+   [
+    "μετὰ",
+    true
+   ],
+   [
+    "τοῦ",
+    true
+   ],
+   [
+    "πνεύματος",
+    true
+   ],
+   [
+    "ὑμῶν.",
+    true
+   ],
+   [
+    "",
+    false
+   ]
+  ],
+  "source": [
+   [
+    "σὺν",
+    false
+   ],
+   [
+    "ἐμοὶ",
+    false
+   ],
+   [
+    "ἀδελφοί.",
+    false
+   ],
+   [
+    "ἀσπάζονται",
+    true
+   ],
+   [
+    "ὑμᾶς",
+    true
+   ],
+   [
+    "πάντες",
+    true
+   ],
+   [
+    "οἱ",
+    true
+   ],
+   [
+    "ἅγιοι,",
+    false
+   ],
+   [
+    "μάλιστα",
+    false
+   ],
+   [
+    "δὲ",
+    false
+   ],
+   [
+    "οἱ",
+    false
+   ],
+   [
+    "ἐκ",
+    false
+   ],
+   [
+    "τῆς",
+    false
+   ],
+   [
+    "Καίσαρος",
+    false
+   ],
+   [
+    "οἰκίας.",
+    false
+   ],
+   [
+    "ἡ",
+    true
+   ],
+   [
+    "χάρις",
+    true
+   ],
+   [
+    "τοῦ",
+    true
+   ],
+   [
+    "κυρίου",
+    true
+   ],
+   [
+    "Ἰησοῦ",
+    true
+   ],
+   [
+    "Χριστοῦ",
+    true
+   ],
+   [
+    "μετὰ",
+    true
+   ],
+   [
+    "⸂τοῦ",
+    true
+   ],
+   [
+    "πνεύματος⸃",
+    true
+   ],
+   [
+    "⸀ὑμῶν.",
+    true
+   ]
+  ],
+  "flagged": false,
+  "tier": "A",
+  "vague": false
+ },
+ {
+  "tm": "78964",
+  "hgv": [
+   "78964"
+  ],
+  "ref": "BASP 31 (1994), p. 114 no. 4",
+  "hybrid": "sb;22;15375",
+  "kind": "documentary",
+  "title": "Gebet",
+  "terms": [
+   "Gebet"
+  ],
+  "place": "Abu Sha’ar",
+  "lo": 401,
+  "hi": 600,
+  "score": 95.8,
+  "full": 95.8,
+  "restored": 0.0,
+  "words": 11,
+  "collection": "Septuagint",
+  "work": "Odae",
+  "passage": "Odae 8:1",
+  "papyrus": [
+   [
+    "δέομαί",
+    false
+   ],
+   [
+    "σου",
+    false
+   ],
+   [
+    "κύριε",
+    false
+   ],
+   [
+    "ὦ",
+    true
+   ],
+   [
+    "θεὸς",
+    true
+   ],
+   [
+    "τῶν",
+    true
+   ],
+   [
+    "πατέρον",
+    true
+   ],
+   [
+    "ἡμῶν",
+    true
+   ],
+   [
+    "Ἀβραὰμ",
+    true
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "Ἰσαὰκ",
+    true
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "Ἰακὼβ",
+    true
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "πάντων",
+    false
+   ],
+   [
+    "τῶν",
+    false
+   ],
+   [
+    "ἁγίων",
+    false
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "τῆς",
+    false
+   ],
+   [
+    "ἁγίας",
+    false
+   ],
+   [
+    "θεοτόκου",
+    false
+   ],
+   [
+    "Μαρίας.",
+    false
+   ]
+  ],
+  "source": [
+   [
+    "Κύριε",
+    false
+   ],
+   [
+    "παντοκράτωρ",
+    false
+   ],
+   [
+    "ἐπουράνιε,",
+    false
+   ],
+   [
+    "ὁ",
+    true
+   ],
+   [
+    "θεὸς",
+    true
+   ],
+   [
+    "τῶν",
+    true
+   ],
+   [
+    "πατέρων",
+    true
+   ],
+   [
+    "ἡμῶν,",
+    true
+   ],
+   [
+    "τοῦ",
+    false
+   ],
+   [
+    "Ἀβραὰμ",
+    true
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "Ἰσαὰκ",
+    true
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "Ἰακώβ",
+    true
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "τοῦ",
+    false
+   ],
+   [
+    "σπέρματος",
+    false
+   ],
+   [
+    "αὐτῶν",
+    false
+   ]
+  ],
+  "flagged": false,
+  "tier": "A",
+  "vague": false
+ },
+ {
+  "tm": "102801",
+  "hgv": [],
+  "ref": "IGChrEg 69",
+  "hybrid": "tm;;102801",
+  "kind": "literary",
+  "title": "TM 102801",
+  "terms": [],
+  "place": "Found: Cairo (Egypt); written: Cairo (Egypt)",
+  "lo": 335,
+  "hi": 335,
+  "score": 72.6,
+  "full": 72.6,
+  "restored": 0.0,
+  "words": 6,
+  "collection": "New Testament",
+  "work": "Col",
+  "passage": "Col 2:9",
+  "papyrus": [
+   [
+    "ὃς",
+    false
+   ],
+   [
+    "ἀγλαῶς",
+    false
+   ],
+   [
+    "λαμπρύνεται",
+    false
+   ],
+   [
+    "ἀχλῦς",
+    false
+   ],
+   [
+    "παντελῶς",
+    false
+   ],
+   [
+    "μὴ",
+    false
+   ],
+   [
+    "κεκτημένος,",
+    false
+   ],
+   [
+    "ἔνθα",
+    false
+   ],
+   [
+    "κατοικεῖ",
+    true
+   ],
+   [
+    "πᾶν",
+    true
+   ],
+   [
+    "τὸ",
+    true
+   ],
+   [
+    "πλήρωμα",
+    true
+   ],
+   [
+    "τῆς",
+    true
+   ],
+   [
+    "θεότητος,",
+    true
+   ],
+   [
+    "ὧι",
+    false
+   ],
+   [
+    "λειτουργοῦσιν",
+    false
+   ],
+   [
+    "αἱ",
+    false
+   ],
+   [
+    "ἄνω",
+    false
+   ],
+   [
+    "στρατιαί,",
+    false
+   ],
+   [
+    "ἅγιοι",
+    false
+   ],
+   [
+    "ἄγγελοι",
+    false
+   ],
+   [
+    "ἅγιοι",
+    false
+   ]
+  ],
+  "source": [
+   [
+    "ὅτι",
+    false
+   ],
+   [
+    "ἐν",
+    false
+   ],
+   [
+    "αὐτῷ",
+    false
+   ],
+   [
+    "κατοικεῖ",
+    true
+   ],
+   [
+    "πᾶν",
+    true
+   ],
+   [
+    "τὸ",
+    true
+   ],
+   [
+    "πλήρωμα",
+    true
+   ],
+   [
+    "τῆς",
+    true
+   ],
+   [
+    "θεότητος",
+    true
+   ],
+   [
+    "σωματικῶς,",
+    false
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "ἐστὲ",
+    false
+   ]
+  ],
+  "flagged": false,
+  "tier": "A",
+  "vague": true
+ },
+ {
+  "tm": "33599",
+  "hgv": [
+   "33599"
+  ],
+  "ref": "P.Oxy. 56 3858",
+  "hybrid": "p.oxy;56;3858",
+  "kind": "documentary",
+  "title": "Barys to Diogenes",
+  "terms": [
+   "Brief (privat)",
+   "Barys an Diogenes",
+   "Bitte um Freistellung für Horos"
+  ],
+  "place": "Oxyrhynchos",
+  "lo": 301,
+  "hi": 400,
+  "score": 71.6,
+  "full": 71.6,
+  "restored": 0.0,
+  "words": 8,
+  "collection": "New Testament",
+  "work": "Phlm",
+  "passage": "Phlm 1:5",
+  "papyrus": [
+   [
+    "Διογένει",
+    false
+   ],
+   [
+    "Βαρὺς",
+    false
+   ],
+   [
+    "ὁ",
+    false
+   ],
+   [
+    "ἀδελφὸς",
+    false
+   ],
+   [
+    "ἐν",
+    false
+   ],
+   [
+    "κυρίῳ",
+    false
+   ],
+   [
+    "χαίρειν.",
+    false
+   ],
+   [
+    "εἰδώς",
+    false
+   ],
+   [
+    "σου",
+    true
+   ],
+   [
+    "τὴν",
+    true
+   ],
+   [
+    "ἀγάπην",
+    true
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "τὴν",
+    true
+   ],
+   [
+    "θεοσέβειαν",
+    false
+   ],
+   [
+    "ἣν",
+    true
+   ],
+   [
+    "ἔχεις",
+    true
+   ],
+   [
+    "πρὸς",
+    true
+   ],
+   [
+    "ἡμᾶς,",
+    false
+   ],
+   [
+    "κύριέ",
+    false
+   ],
+   [
+    "μου",
+    false
+   ],
+   [
+    "πάτερ,",
+    false
+   ],
+   [
+    "διʼ",
+    false
+   ],
+   [
+    "αὐτὸ",
+    false
+   ],
+   [
+    "τοῦτο",
+    false
+   ],
+   [
+    "ἔγραψά",
+    false
+   ]
+  ],
+  "source": [
+   [
+    "προσευχῶν",
+    false
+   ],
+   [
+    "μου,",
+    false
+   ],
+   [
+    "ἀκούων",
+    false
+   ],
+   [
+    "σου",
+    true
+   ],
+   [
+    "τὴν",
+    true
+   ],
+   [
+    "ἀγάπην",
+    true
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "τὴν",
+    true
+   ],
+   [
+    "πίστιν",
+    false
+   ],
+   [
+    "ἣν",
+    true
+   ],
+   [
+    "ἔχεις",
+    true
+   ],
+   [
+    "⸀πρὸς",
+    true
+   ],
+   [
+    "τὸν",
+    false
+   ],
+   [
+    "κύριον",
+    false
+   ],
+   [
+    "Ἰησοῦν",
+    false
+   ]
+  ],
+  "flagged": false,
+  "tier": "A",
+  "vague": false
+ },
+ {
+  "tm": "341737",
+  "hgv": [
+   "341737"
+  ],
+  "ref": "ZPE 188 (2014), p. 241-244",
+  "hybrid": "zpe;188;242",
+  "kind": "documentary",
+  "title": "Schreibübung",
+  "terms": [
+   "Schreibübung",
+   "Psalm"
+  ],
+  "place": "Arsinoites",
+  "lo": 701,
+  "hi": 800,
+  "score": 70.5,
+  "full": 70.5,
+  "restored": 0.06,
+  "words": 7,
+  "collection": "New Testament",
+  "work": "Acts",
+  "passage": "Acts 2:34",
+  "papyrus": [
+   [
+    "[…]",
+    false
+   ],
+   [
+    "χωρίον",
+    false
+   ],
+   [
+    "Ὀννιτῶν",
+    false
+   ],
+   [
+    "διὰ",
+    false
+   ],
+   [
+    "Ἰωάννου",
+    false
+   ],
+   [
+    "Γεωργίου",
+    false
+   ],
+   [
+    "Σεμεων",
+    false
+   ],
+   [
+    "[…]",
+    false
+   ],
+   [
+    "εἶπεν",
+    true
+   ],
+   [
+    "ὁ",
+    true
+   ],
+   [
+    "κύριος",
+    true
+   ],
+   [
+    "τῷ",
+    true
+   ],
+   [
+    "κυρίῳ",
+    true
+   ],
+   [
+    "μου·",
+    true
+   ],
+   [
+    "κάθου",
+    true
+   ],
+   [
+    "[…]",
+    false
+   ],
+   [
+    "",
+    false
+   ]
+  ],
+  "source": [
+   [
+    "λέγει",
+    false
+   ],
+   [
+    "δὲ",
+    false
+   ],
+   [
+    "αὐτός·",
+    false
+   ],
+   [
+    "Εἶπεν",
+    true
+   ],
+   [
+    "⸀ὁ",
+    true
+   ],
+   [
+    "κύριος",
+    true
+   ],
+   [
+    "τῷ",
+    true
+   ],
+   [
+    "κυρίῳ",
+    true
+   ],
+   [
+    "μου·",
+    true
+   ],
+   [
+    "Κάθου",
+    true
+   ],
+   [
+    "ἐκ",
+    false
+   ],
+   [
+    "δεξιῶν",
+    false
+   ],
+   [
+    "μου,",
+    false
+   ]
+  ],
+  "flagged": true,
+  "tier": "A",
+  "vague": false
+ },
+ {
+  "tm": "36021",
+  "hgv": [
+   "36021"
+  ],
+  "ref": "SB 12 11144",
+  "hybrid": "sb;12;11144",
+  "kind": "documentary",
+  "title": "Privatbrief mit Pauluszitaten",
+  "terms": [
+   "Brief (privat)",
+   "NN an NN",
+   "Mönchtum (?)",
+   "Erkrankung eines Abts (?)",
+   "Bitte um Hilfe",
+   "Bibel (Zitat)"
+  ],
+  "place": "unbekannt",
+  "lo": 501,
+  "hi": 700,
+  "score": 68.4,
+  "full": 68.4,
+  "restored": 0.02,
+  "words": 6,
+  "collection": "New Testament",
+  "work": "1Cor",
+  "passage": "1Cor 4:10",
+  "papyrus": [
+   [
+    "γὰρ",
+    false
+   ],
+   [
+    "μωρὰ",
+    false
+   ],
+   [
+    "ἐξελέξατο",
+    false
+   ],
+   [
+    "ὁ",
+    false
+   ],
+   [
+    "θεὸς",
+    false
+   ],
+   [
+    "ἵνα",
+    false
+   ],
+   [
+    "καταισχύνῃ",
+    false
+   ],
+   [
+    "[…]",
+    false
+   ],
+   [
+    "Χριστόν,",
+    true
+   ],
+   [
+    "ὑμεῖς",
+    true
+   ],
+   [
+    "δὲ",
+    true
+   ],
+   [
+    "φρόνιμοι",
+    true
+   ],
+   [
+    "ἐν",
+    true
+   ],
+   [
+    "Χριστῷ.",
+    true
+   ],
+   [
+    "ὁ",
+    false
+   ],
+   [
+    "θεὸς",
+    false
+   ],
+   [
+    "ὤφειλεν",
+    false
+   ],
+   [
+    "[…]",
+    false
+   ],
+   [
+    "πολλὰ",
+    false
+   ],
+   [
+    "ἔτη",
+    false
+   ],
+   [
+    "καλά,",
+    false
+   ],
+   [
+    "ὑγιαίνοντες",
+    false
+   ]
+  ],
+  "source": [
+   [
+    "ἡμεῖς",
+    false
+   ],
+   [
+    "μωροὶ",
+    false
+   ],
+   [
+    "διὰ",
+    false
+   ],
+   [
+    "Χριστόν,",
+    true
+   ],
+   [
+    "ὑμεῖς",
+    true
+   ],
+   [
+    "δὲ",
+    true
+   ],
+   [
+    "φρόνιμοι",
+    true
+   ],
+   [
+    "ἐν",
+    true
+   ],
+   [
+    "Χριστῷ·",
+    true
+   ],
+   [
+    "ἡμεῖς",
+    false
+   ],
+   [
+    "ἀσθενεῖς,",
+    false
+   ],
+   [
+    "ὑμεῖς",
+    false
+   ]
+  ],
+  "flagged": true,
+  "tier": "A",
+  "vague": false
+ },
+ {
+  "tm": "220289",
+  "hgv": [
+   "220289"
+  ],
+  "ref": "O.Frangé 751",
+  "hybrid": "o.frange;;751",
+  "kind": "documentary",
+  "title": "keine",
+  "terms": [
+   "Exercice scolaire",
+   "Sentences de Ménandre, citation biblique et invocation en grec",
+   "Archives de Frangé (?)"
+  ],
+  "place": "Theben",
+  "lo": 601,
+  "hi": 800,
+  "score": 68.3,
+  "full": 68.3,
+  "restored": 0.0,
+  "words": 7,
+  "collection": "New Testament",
+  "work": "Matt",
+  "passage": "Matt 25:13",
+  "papyrus": [
+   [
+    "γράμματα",
+    false
+   ],
+   [
+    "βίος",
+    false
+   ],
+   [
+    "βίου",
+    false
+   ],
+   [
+    "δεόμενος",
+    false
+   ],
+   [
+    "οὐκ",
+    false
+   ],
+   [
+    "ἔστιν",
+    false
+   ],
+   [
+    "βίος",
+    false
+   ],
+   [
+    "γρηγορεῖτε",
+    false
+   ],
+   [
+    "ὅτι",
+    true
+   ],
+   [
+    "οὐκ",
+    true
+   ],
+   [
+    "οἴδατε",
+    true
+   ],
+   [
+    "τὴν",
+    true
+   ],
+   [
+    "ἡμέραν",
+    true
+   ],
+   [
+    "οὐδὲ",
+    true
+   ],
+   [
+    "τὴν",
+    true
+   ],
+   [
+    "ὥραν[…]",
+    false
+   ],
+   [
+    "δένδρον",
+    false
+   ],
+   [
+    "παλαιὸν",
+    false
+   ],
+   [
+    "[…]",
+    false
+   ],
+   [
+    "μεταφυτεύειν",
+    false
+   ],
+   [
+    "δύσκολον",
+    false
+   ],
+   [
+    "ἐν",
+    false
+   ],
+   [
+    "ὀνόματι",
+    false
+   ]
+  ],
+  "source": [
+   [
+    "ὑμᾶς.",
+    false
+   ],
+   [
+    "γρηγορεῖτε",
+    false
+   ],
+   [
+    "οὖν,",
+    false
+   ],
+   [
+    "ὅτι",
+    true
+   ],
+   [
+    "οὐκ",
+    true
+   ],
+   [
+    "οἴδατε",
+    true
+   ],
+   [
+    "τὴν",
+    true
+   ],
+   [
+    "ἡμέραν",
+    true
+   ],
+   [
+    "οὐδὲ",
+    true
+   ],
+   [
+    "τὴν",
+    true
+   ],
+   [
+    "⸀ὥραν.",
+    false
+   ],
+   [
+    "Ὥσπερ",
+    false
+   ],
+   [
+    "γὰρ",
+    false
+   ]
+  ],
+  "flagged": true,
+  "tier": "A",
+  "vague": true
+ },
+ {
+  "tm": "370029",
+  "hgv": [],
+  "ref": "Jahrbuch für Antike und Christentum 30 (1987), p. 90-96",
+  "hybrid": "tm;;370029",
+  "kind": "literary",
+  "title": "TM 370029",
+  "terms": [],
+  "place": "Found: Primis (Egypt, Aethiopia); written: Primis (Egypt, Aethiopia)",
+  "lo": 900,
+  "hi": 1099,
+  "score": 64.0,
+  "full": 75.6,
+  "restored": 0.17,
+  "words": 10,
+  "collection": "New Testament",
+  "work": "Rev",
+  "passage": "Rev 10:6",
+  "papyrus": [
+   [
+    "ἀκαταπαύστοις",
+    false
+   ],
+   [
+    "χείλεσιν",
+    false
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "ἀσιωπήτῳ",
+    false
+   ],
+   [
+    "καρδίᾳ",
+    false
+   ],
+   [
+    "σοί",
+    false
+   ],
+   [
+    "τῶι",
+    false
+   ],
+   [
+    "ποιήσαντι",
+    false
+   ],
+   [
+    "τὸν",
+    true
+   ],
+   [
+    "οὐρανὸν",
+    true
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "τὰ",
+    true
+   ],
+   [
+    "ἐν",
+    true
+   ],
+   [
+    "τῶι",
+    false
+   ],
+   [
+    "οὐρανῷ",
+    false
+   ],
+   [
+    "γῆν",
+    true
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "τὰ",
+    true
+   ],
+   [
+    "ἐν",
+    true
+   ],
+   [
+    "αὐτῇ",
+    true
+   ],
+   [
+    "θαλάσσας",
+    false
+   ],
+   [
+    "ποταμούς",
+    false
+   ],
+   [
+    "λίμνας",
+    false
+   ],
+   [
+    "πηγάς",
+    false
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "πάντα",
+    false
+   ],
+   [
+    "τὰ",
+    false
+   ],
+   [
+    "ἐν",
+    false
+   ]
+  ],
+  "source": [
+   [
+    "αἰώνων,",
+    false
+   ],
+   [
+    "ὃς",
+    false
+   ],
+   [
+    "ἔκτισεν",
+    false
+   ],
+   [
+    "τὸν",
+    true
+   ],
+   [
+    "οὐρανὸν",
+    true
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "τὰ",
+    true
+   ],
+   [
+    "ἐν",
+    true
+   ],
+   [
+    "αὐτῷ",
+    false
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "τὴν",
+    false
+   ],
+   [
+    "γῆν",
+    true
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "τὰ",
+    true
+   ],
+   [
+    "ἐν",
+    true
+   ],
+   [
+    "αὐτῇ",
+    true
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "τὴν",
+    false
+   ],
+   [
+    "θάλασσαν",
+    false
+   ]
+  ],
+  "flagged": false,
+  "tier": "A",
+  "vague": true
+ },
+ {
+  "tm": "64926",
+  "hgv": [],
+  "ref": "Publ.Sorb.Pap. 1024 descr.",
+  "hybrid": "mper.ns;17;50",
+  "kind": "literary",
+  "title": "Mpern. S. 17 50",
+  "terms": [
+   "liturgy",
+   "prayer",
+   "religion",
+   "christian",
+   "anaphora (of Marcus - Cyrillus?)"
+  ],
+  "place": "Found: Egypt; written: Egypt",
+  "lo": 400,
+  "hi": 599,
+  "score": 62.6,
+  "full": 62.6,
+  "restored": 0.0,
+  "words": 7,
+  "collection": "Early Christian and Jewish",
+  "work": "Eusebius, Historia Ecclesiastica",
+  "passage": "Eusebius, Historia Ecclesiastica 1.13.1",
+  "papyrus": [
+   [
+    "τὸ",
+    false
+   ],
+   [
+    "ποτήριον,",
+    false
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "ποιήσῃς",
+    false
+   ],
+   [
+    "τὸν",
+    false
+   ],
+   [
+    "μὲν",
+    false
+   ],
+   [
+    "ἄρτον",
+    false
+   ],
+   [
+    "σῶμα",
+    false
+   ],
+   [
+    "τοῦ",
+    true
+   ],
+   [
+    "κυρίου",
+    true
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "σωτῆρος",
+    true
+   ],
+   [
+    "ἡμῶν",
+    true
+   ],
+   [
+    "Ἰησοῦ",
+    true
+   ],
+   [
+    "Χριστοῦ·",
+    true
+   ],
+   [
+    "ἀμήν.",
+    false
+   ],
+   [
+    "..[…]",
+    false
+   ],
+   [
+    "αἷμα",
+    false
+   ],
+   [
+    "[…]ἵνα",
+    false
+   ],
+   [
+    "σου",
+    false
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "ἐν",
+    false
+   ],
+   [
+    "τούτωι",
+    false
+   ]
+  ],
+  "source": [
+   [
+    "IV,",
+    false
+   ],
+   [
+    "29]",
+    false
+   ],
+   [
+    "’H",
+    false
+   ],
+   [
+    "τοῦ",
+    true
+   ],
+   [
+    "κυρίου",
+    true
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "σωτῆρος",
+    true
+   ],
+   [
+    "ἡμῶν",
+    true
+   ],
+   [
+    "Ἰησοῦ",
+    true
+   ],
+   [
+    "Χριστοῦ",
+    true
+   ],
+   [
+    "θειότης,",
+    false
+   ],
+   [
+    "εἰς",
+    false
+   ],
+   [
+    "πάντας",
+    false
+   ]
+  ],
+  "flagged": false,
+  "tier": "A",
+  "vague": true
+ },
+ {
+  "tm": "39851",
+  "hgv": [
+   "39851"
+  ],
+  "ref": "P.Lond. 1 p. 231-236 no. 77",
+  "hybrid": "p.lond;1;77",
+  "kind": "documentary",
+  "title": "keiner",
+  "terms": [
+   "Testament des Bischofs Flavius Abraham"
+  ],
+  "place": "Ta Memnoneia (Theben)",
+  "lo": 610,
+  "hi": 610,
+  "score": 60.0,
+  "full": 60.0,
+  "restored": 0.0,
+  "words": 6,
+  "collection": "New Testament",
+  "work": "Eph",
+  "passage": "Eph 1:21",
+  "papyrus": [
+   [
+    "οὖσαν",
+    false
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "βεβαίαν",
+    false
+   ],
+   [
+    "ἁπανταχοῦ",
+    false
+   ],
+   [
+    "προφερομένην",
+    false
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "ἀναγιγνωσκομένην",
+    false
+   ],
+   [
+    "ἐπὶ",
+    false
+   ],
+   [
+    "πάσης",
+    true
+   ],
+   [
+    "ἀρχῆς",
+    true
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "ἐξουσίας",
+    true
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "δυνάμεως",
+    true
+   ],
+   [
+    "ἔννομον",
+    false
+   ],
+   [
+    "ἰσχυρὰν",
+    false
+   ],
+   [
+    "ἐφʼ",
+    false
+   ],
+   [
+    "ὑπογραφῆς",
+    false
+   ],
+   [
+    "τοῦ",
+    false
+   ],
+   [
+    "ὑπὲρ",
+    false
+   ],
+   [
+    "ἐμοῦ",
+    false
+   ],
+   [
+    "ὑπογράφοντος",
+    false
+   ]
+  ],
+  "source": [
+   [
+    "τοῖς",
+    false
+   ],
+   [
+    "ἐπουρανίοις",
+    false
+   ],
+   [
+    "ὑπεράνω",
+    false
+   ],
+   [
+    "πάσης",
+    true
+   ],
+   [
+    "ἀρχῆς",
+    true
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "ἐξουσίας",
+    true
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "δυνάμεως",
+    true
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "κυριότητος",
+    false
+   ],
+   [
+    "καὶ",
+    false
+   ]
+  ],
+  "flagged": false,
+  "tier": "A",
+  "vague": true
+ },
+ {
+  "tm": "32660",
+  "hgv": [
+   "32660"
+  ],
+  "ref": "P.Lond. 6 1927",
+  "hybrid": "p.lond;6;1927",
+  "kind": "documentary",
+  "title": "keiner",
+  "terms": [
+   "Brief (privat)",
+   "Dorotheos an Paphnutios",
+   "Mönche"
+  ],
+  "place": "Oxyrhynchites (?)",
+  "lo": 326,
+  "hi": 375,
+  "score": 59.9,
+  "full": 59.9,
+  "restored": 0.0,
+  "words": 5,
+  "collection": "New Testament",
+  "work": "Eph",
+  "passage": "Eph 5:16",
+  "papyrus": [
+   [
+    "τὸν",
+    false
+   ],
+   [
+    "καιρὸν",
+    false
+   ],
+   [
+    "γὰρ",
+    false
+   ],
+   [
+    "ἐξαγοράζοντες,",
+    false
+   ],
+   [
+    "κηρύττει",
+    false
+   ],
+   [
+    "ὁ",
+    false
+   ],
+   [
+    "τρισμακάριος",
+    false
+   ],
+   [
+    "ἀπόστολος,",
+    false
+   ],
+   [
+    "ὅτι",
+    true
+   ],
+   [
+    "αἱ",
+    true
+   ],
+   [
+    "ἡμέραι",
+    true
+   ],
+   [
+    "πονηραί",
+    true
+   ],
+   [
+    "εἰσιν.",
+    true
+   ],
+   [
+    "ἐπίστευον",
+    false
+   ],
+   [
+    "δὲ",
+    false
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "τὸν",
+    false
+   ],
+   [
+    "χαρακτῆρά",
+    false
+   ],
+   [
+    "σου",
+    false
+   ],
+   [
+    "θεάσασθαι",
+    false
+   ],
+   [
+    "ἐὰν",
+    false
+   ]
+  ],
+  "source": [
+   [
+    "ἐξαγοραζόμενοι",
+    false
+   ],
+   [
+    "τὸν",
+    false
+   ],
+   [
+    "καιρόν,",
+    false
+   ],
+   [
+    "ὅτι",
+    true
+   ],
+   [
+    "αἱ",
+    true
+   ],
+   [
+    "ἡμέραι",
+    true
+   ],
+   [
+    "πονηραί",
+    true
+   ],
+   [
+    "εἰσιν.",
+    true
+   ],
+   [
+    "διὰ",
+    false
+   ],
+   [
+    "τοῦτο",
+    false
+   ],
+   [
+    "μὴ",
+    false
+   ]
+  ],
+  "flagged": false,
+  "tier": "B",
+  "vague": true
+ },
+ {
+  "tm": "370041",
+  "hgv": [],
+  "ref": "Dinkler, Kunst und Geschichte Nubiens in christlicher Zeit p. 251-254, ils 208-16",
+  "hybrid": "tm;;370041",
+  "kind": "literary",
+  "title": "TM 370041",
+  "terms": [],
+  "place": "Found: Sunnarti (Sudan); written: Sunnarti (Sudan)",
+  "lo": 900,
+  "hi": 1099,
+  "score": 59.0,
+  "full": 59.0,
+  "restored": 0.0,
+  "words": 8,
+  "collection": "New Testament",
+  "work": "Eph",
+  "passage": "Eph 1:10",
+  "papyrus": [
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "τὸ",
+    false
+   ],
+   [
+    "πνεῦμά",
+    false
+   ],
+   [
+    "σου",
+    false
+   ],
+   [
+    "τό",
+    false
+   ],
+   [
+    "ἅγιον",
+    false
+   ],
+   [
+    "δι",
+    false
+   ],
+   [
+    "οὗ",
+    false
+   ],
+   [
+    "τὰ",
+    true
+   ],
+   [
+    "πάντα",
+    true
+   ],
+   [
+    "ἐν",
+    true
+   ],
+   [
+    "τῶι",
+    false
+   ],
+   [
+    "οὐρανῶι",
+    false
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "τὰ",
+    true
+   ],
+   [
+    "ἐπὶ",
+    true
+   ],
+   [
+    "τῆς",
+    true
+   ],
+   [
+    "γῆς",
+    true
+   ],
+   [
+    "ἁγιάζεται",
+    false
+   ],
+   [
+    "διὰ",
+    false
+   ],
+   [
+    "τοῦτο",
+    false
+   ],
+   [
+    "αἰνοῦμεν,",
+    false
+   ],
+   [
+    "ὑμνοῦμεν,",
+    false
+   ],
+   [
+    "εὐλογοῦμεν,",
+    false
+   ],
+   [
+    "αἰτοῦμεν",
+    false
+   ],
+   [
+    "οἱ",
+    false
+   ]
+  ],
+  "source": [
+   [
+    "τῶν",
+    false
+   ],
+   [
+    "καιρῶν,",
+    false
+   ],
+   [
+    "ἀνακεφαλαιώσασθαι",
+    false
+   ],
+   [
+    "τὰ",
+    true
+   ],
+   [
+    "πάντα",
+    true
+   ],
+   [
+    "ἐν",
+    true
+   ],
+   [
+    "τῷ",
+    false
+   ],
+   [
+    "Χριστῷ,",
+    false
+   ],
+   [
+    "τὰ",
+    false
+   ],
+   [
+    "ἐπὶ",
+    false
+   ],
+   [
+    "τοῖς",
+    false
+   ],
+   [
+    "οὐρανοῖς",
+    false
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "τὰ",
+    true
+   ],
+   [
+    "ἐπὶ",
+    true
+   ],
+   [
+    "τῆς",
+    true
+   ],
+   [
+    "γῆς·",
+    true
+   ],
+   [
+    "ἐν",
+    false
+   ],
+   [
+    "αὐτῷ,",
+    false
+   ],
+   [
+    "ἐν",
+    false
+   ]
+  ],
+  "flagged": false,
+  "tier": "B",
+  "vague": true
+ },
+ {
+  "tm": "37198",
+  "hgv": [
+   "37198"
+  ],
+  "ref": "CPR 14 13",
+  "hybrid": "cpr;14;13",
+  "kind": "documentary",
+  "title": "Exchange of Inherited Property",
+  "terms": [
+   "Erbschaft",
+   "Haus",
+   "Tausch",
+   "Vertrag"
+  ],
+  "place": "Arsinoites",
+  "lo": 501,
+  "hi": 700,
+  "score": 57.8,
+  "full": 57.8,
+  "restored": 0.0,
+  "words": 5,
+  "collection": "Septuagint",
+  "work": "Odae",
+  "passage": "Odae 10:73",
+  "papyrus": [
+   [
+    "ομ[…]",
+    false
+   ],
+   [
+    "[…]",
+    false
+   ],
+   [
+    "μετὰ",
+    false
+   ],
+   [
+    "γνώμης",
+    false
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "συναινέσεως",
+    false
+   ],
+   [
+    "[…]",
+    false
+   ],
+   [
+    "[…]",
+    false
+   ],
+   [
+    "ἀστραπὲ",
+    true
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "νεφέλαι",
+    true
+   ],
+   [
+    "τὸν",
+    true
+   ],
+   [
+    "κύριον",
+    true
+   ],
+   [
+    "εὐλογεῖτε",
+    false
+   ],
+   [
+    "[…].θυνη",
+    false
+   ],
+   [
+    "τὸν",
+    false
+   ],
+   [
+    "κύριον",
+    false
+   ],
+   [
+    "εὐλογεῖτε",
+    false
+   ],
+   [
+    "κύριον",
+    false
+   ],
+   [
+    "[…].",
+    false
+   ],
+   [
+    "Λιφουρίου",
+    false
+   ]
+  ],
+  "source": [
+   [
+    "τοὺς",
+    false
+   ],
+   [
+    "αἰῶνας.",
+    false
+   ],
+   [
+    "εὐλογεῖτε,",
+    false
+   ],
+   [
+    "ἀστραπαὶ",
+    true
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "νεφέλαι,",
+    true
+   ],
+   [
+    "τὸν",
+    true
+   ],
+   [
+    "κύριον·",
+    true
+   ],
+   [
+    "ὑμνεῖτε",
+    false
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "ὑπερυψοῦτε",
+    false
+   ]
+  ],
+  "flagged": false,
+  "tier": "B",
+  "vague": false
+ },
+ {
+  "tm": "16855",
+  "hgv": [
+   "16855"
+  ],
+  "ref": "P.Lond. 6 1917",
+  "hybrid": "p.lond;6;1917",
+  "kind": "documentary",
+  "title": "keiner",
+  "terms": [
+   "Brief",
+   "NN an Paieon",
+   "Meletianer"
+  ],
+  "place": "Herakleopolites bzw. Kynopolites",
+  "lo": 330,
+  "hi": 340,
+  "score": 55.6,
+  "full": 55.6,
+  "restored": 0.0,
+  "words": 5,
+  "collection": "Septuagint",
+  "work": "Psalmi",
+  "passage": "Psalmi 85:15",
+  "papyrus": [
+   [
+    "ἀποστερήσωσί",
+    false
+   ],
+   [
+    "με",
+    false
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "μὴ",
+    false
+   ],
+   [
+    "ἐ[…]ωσί",
+    false
+   ],
+   [
+    "με,",
+    false
+   ],
+   [
+    "ἀλλὰ",
+    false
+   ],
+   [
+    "ᾧ",
+    false
+   ],
+   [
+    "ὁ",
+    true
+   ],
+   [
+    "θεὸς",
+    true
+   ],
+   [
+    "οἰκτίρμων",
+    true
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "ἐλεήμων",
+    true
+   ],
+   [
+    "οὕτως",
+    false
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "ὑμεῖς",
+    false
+   ],
+   [
+    "οἰκτίρμονες",
+    false
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "ἐλεήμονες",
+    false
+   ],
+   [
+    "γίγνεσθε",
+    false
+   ],
+   [
+    "διὰ",
+    false
+   ]
+  ],
+  "source": [
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "σύ,",
+    false
+   ],
+   [
+    "Κύριε",
+    false
+   ],
+   [
+    "ὁ",
+    true
+   ],
+   [
+    "θεός,",
+    true
+   ],
+   [
+    "οἰκτίρμων",
+    true
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "ἐλεήμων,",
+    true
+   ],
+   [
+    "μακρόθυμος",
+    false
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "πολυέλεος",
+    false
+   ]
+  ],
+  "flagged": false,
+  "tier": "B",
+  "vague": true
+ },
+ {
+  "tm": "18004",
+  "hgv": [
+   "18004"
+  ],
+  "ref": "SB 5 7872",
+  "hybrid": "sb;5;7872",
+  "kind": "documentary",
+  "title": "Christlicher Brief",
+  "terms": [
+   "Brief (privat)",
+   "NN an NN",
+   "Fragment"
+  ],
+  "place": "unbekannt",
+  "lo": 306,
+  "hi": 337,
+  "score": 54.8,
+  "full": 139.0,
+  "restored": 0.68,
+  "words": 11,
+  "collection": "New Testament",
+  "work": "2Tim",
+  "passage": "2Tim 1:16",
+  "papyrus": [
+   [
+    "ἐλπίζω",
+    false
+   ],
+   [
+    "δὲ",
+    false
+   ],
+   [
+    "διασωθήσεσθαί",
+    false
+   ],
+   [
+    "με",
+    false
+   ],
+   [
+    "διὰ",
+    false
+   ],
+   [
+    "τῶν",
+    false
+   ],
+   [
+    "εὐχῶν",
+    false
+   ],
+   [
+    "σου.",
+    false
+   ],
+   [
+    "δῴη",
+    true
+   ],
+   [
+    "ἔλεος",
+    true
+   ],
+   [
+    "ὁ",
+    true
+   ],
+   [
+    "κύριος",
+    true
+   ],
+   [
+    "τῷ",
+    true
+   ],
+   [
+    "Ὀνησιφόρου",
+    true
+   ],
+   [
+    "οἴκῳ,",
+    true
+   ],
+   [
+    "ὅτι",
+    true
+   ],
+   [
+    "πολλάκις",
+    true
+   ],
+   [
+    "με",
+    true
+   ],
+   [
+    "ἀνέψυξεν,",
+    true
+   ],
+   [
+    "ὅτι",
+    false
+   ],
+   [
+    "οὐκ",
+    false
+   ],
+   [
+    "ἐδυνήθην",
+    false
+   ],
+   [
+    "πώποτε",
+    false
+   ],
+   [
+    "ἐλθεῖν",
+    false
+   ],
+   [
+    "πρὸς",
+    false
+   ],
+   [
+    "σέ.",
+    false
+   ],
+   [
+    "ὀφείλω",
+    false
+   ]
+  ],
+  "source": [
+   [
+    "Φύγελος",
+    false
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "Ἑρμογένης.",
+    false
+   ],
+   [
+    "δῴη",
+    true
+   ],
+   [
+    "ἔλεος",
+    true
+   ],
+   [
+    "ὁ",
+    true
+   ],
+   [
+    "κύριος",
+    true
+   ],
+   [
+    "τῷ",
+    true
+   ],
+   [
+    "Ὀνησιφόρου",
+    true
+   ],
+   [
+    "οἴκῳ,",
+    true
+   ],
+   [
+    "ὅτι",
+    true
+   ],
+   [
+    "πολλάκις",
+    true
+   ],
+   [
+    "με",
+    true
+   ],
+   [
+    "ἀνέψυξεν,",
+    true
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "τὴν",
+    false
+   ],
+   [
+    "ἅλυσίν",
+    false
+   ]
+  ],
+  "flagged": false,
+  "tier": "B",
+  "vague": false
+ },
+ {
+  "tm": "32935",
+  "hgv": [
+   "32935"
+  ],
+  "ref": "ZPE 18 (1975), p. 317",
+  "hybrid": "sb;14;11532",
+  "kind": "documentary",
+  "title": "Fragment eines Privatbriefes",
+  "terms": [
+   "Brief (privat)",
+   "NN an Philoxenos",
+   "Didaskalos"
+  ],
+  "place": "unbekannt",
+  "lo": 301,
+  "hi": 325,
+  "score": 54.7,
+  "full": 94.1,
+  "restored": 0.4,
+  "words": 10,
+  "collection": "New Testament",
+  "work": "2Thess",
+  "passage": "2Thess 3:18",
+  "papyrus": [
+   [
+    "καλὸς",
+    false
+   ],
+   [
+    "Φοιβάμμων",
+    false
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "πᾶσα",
+    false
+   ],
+   [
+    "ἡ",
+    false
+   ],
+   [
+    "οἰκία",
+    false
+   ],
+   [
+    "προσαγορεύουσιν",
+    false
+   ],
+   [
+    "ὑμᾶς.",
+    false
+   ],
+   [
+    "ἡ",
+    true
+   ],
+   [
+    "χάρις",
+    true
+   ],
+   [
+    "τοῦ",
+    true
+   ],
+   [
+    "κυρίου",
+    true
+   ],
+   [
+    "ἡμῶν",
+    true
+   ],
+   [
+    "Ἰησοῦ",
+    true
+   ],
+   [
+    "Χριστοῦ",
+    true
+   ],
+   [
+    "μετὰ",
+    true
+   ],
+   [
+    "πάντων",
+    true
+   ],
+   [
+    "ὑμῶν.",
+    true
+   ],
+   [
+    "Κυρίαν",
+    false
+   ],
+   [
+    "τὴν",
+    false
+   ],
+   [
+    "διδάσκαλον",
+    false
+   ],
+   [
+    "ἀπόδος",
+    false
+   ],
+   [
+    "τῷ",
+    false
+   ],
+   [
+    "παναρίστῳ",
+    false
+   ],
+   [
+    "Φιλοξένῳ",
+    false
+   ],
+   [
+    "διδασκάλῳ",
+    false
+   ]
+  ],
+  "source": [
+   [
+    "ἐπιστολῇ·",
+    false
+   ],
+   [
+    "οὕτως",
+    false
+   ],
+   [
+    "γράφω.",
+    false
+   ],
+   [
+    "ἡ",
+    true
+   ],
+   [
+    "χάρις",
+    true
+   ],
+   [
+    "τοῦ",
+    true
+   ],
+   [
+    "κυρίου",
+    true
+   ],
+   [
+    "ἡμῶν",
+    true
+   ],
+   [
+    "Ἰησοῦ",
+    true
+   ],
+   [
+    "Χριστοῦ",
+    true
+   ],
+   [
+    "μετὰ",
+    true
+   ],
+   [
+    "πάντων",
+    true
+   ],
+   [
+    "⸀ὑμῶν.",
+    true
+   ]
+  ],
+  "flagged": false,
+  "tier": "B",
+  "vague": false
+ },
+ {
+  "tm": "372070",
+  "hgv": [
+   "372070"
+  ],
+  "ref": "P.Oxy. 79 5205",
+  "hybrid": "p.oxy;79;5205",
+  "kind": "documentary",
+  "title": "Spell for the Chariot Race",
+  "terms": [
+   "Magie",
+   "defixio",
+   "Schadenszauber gegen Pferde eines Wagenrennens",
+   "Namen der Pferde",
+   "Zirkuspartei der Blauen",
+   "semiliterarisch (?)"
+  ],
+  "place": "Oxyrhynchos",
+  "lo": 301,
+  "hi": 500,
+  "score": 50.1,
+  "full": 50.1,
+  "restored": 0.0,
+  "words": 5,
+  "collection": "New Testament",
+  "work": "Matt",
+  "passage": "Matt 26:63",
+  "papyrus": [
+   [
+    "τοὺς",
+    false
+   ],
+   [
+    "....[…]",
+    false
+   ],
+   [
+    "Παρθάων",
+    false
+   ],
+   [
+    "Διδύμη",
+    false
+   ],
+   [
+    "Στραβὸς",
+    false
+   ],
+   [
+    "Νυμφική",
+    false
+   ],
+   [
+    "Πελη.",
+    false
+   ],
+   [
+    "μ..[…]",
+    false
+   ],
+   [
+    "ἐξορκίζω",
+    true
+   ],
+   [
+    "σε",
+    true
+   ],
+   [
+    "κατὰ",
+    true
+   ],
+   [
+    "τοῦ",
+    true
+   ],
+   [
+    "θεοῦ",
+    true
+   ],
+   [
+    "τῶν",
+    false
+   ],
+   [
+    "θεῶν",
+    false
+   ],
+   [
+    "ενφ...[…]",
+    false
+   ],
+   [
+    "........",
+    false
+   ],
+   [
+    "Οὐσίραπιν",
+    false
+   ],
+   [
+    "Οὐσορ",
+    false
+   ],
+   [
+    "Μνευειν",
+    false
+   ],
+   [
+    "Οὐσ[…]",
+    false
+   ]
+  ],
+  "source": [
+   [
+    "ἀρχιερεὺς",
+    false
+   ],
+   [
+    "εἶπεν",
+    false
+   ],
+   [
+    "αὐτῷ·",
+    false
+   ],
+   [
+    "Ἐξορκίζω",
+    true
+   ],
+   [
+    "σε",
+    true
+   ],
+   [
+    "κατὰ",
+    true
+   ],
+   [
+    "τοῦ",
+    true
+   ],
+   [
+    "θεοῦ",
+    true
+   ],
+   [
+    "τοῦ",
+    false
+   ],
+   [
+    "ζῶντος",
+    false
+   ],
+   [
+    "ἵνα",
+    false
+   ]
+  ],
+  "flagged": false,
+  "tier": "B",
+  "vague": false
+ },
+ {
+  "tm": "39105",
+  "hgv": [
+   "39105"
+  ],
+  "ref": "P.Apoll. 44",
+  "hybrid": "p.apoll;;44",
+  "kind": "documentary",
+  "title": "De Pésynthios: en faveur de Jacob séparé de sa femme",
+  "terms": [
+   "Brief (amtlich)",
+   "Pesynthios (?) an Papas (?)",
+   "die Frau eines bei ihm arbeitenden Mannes soll zu ihrem Gatten geschickt werden",
+   "um ihn aufzumuntern"
+  ],
+  "place": "unbekannt",
+  "lo": 651,
+  "hi": 700,
+  "score": 49.0,
+  "full": 49.0,
+  "restored": 0.0,
+  "words": 5,
+  "collection": "New Testament",
+  "work": "1John",
+  "passage": "1John 4:16",
+  "papyrus": [
+   [
+    "προεῖπον",
+    false
+   ],
+   [
+    "[…]",
+    false
+   ],
+   [
+    "εἰς",
+    false
+   ],
+   [
+    "τὴν",
+    false
+   ],
+   [
+    "εὐλογημένην",
+    false
+   ],
+   [
+    "ὑμῶν",
+    false
+   ],
+   [
+    "πόλιν,",
+    false
+   ],
+   [
+    "ἐπιστάμενος",
+    false
+   ],
+   [
+    "τὴν",
+    true
+   ],
+   [
+    "ἀγάπην",
+    true
+   ],
+   [
+    "ἣν",
+    true
+   ],
+   [
+    "ἔχει",
+    true
+   ],
+   [
+    "ὁ",
+    true
+   ],
+   [
+    "Κῦρις",
+    false
+   ],
+   [
+    "εἰς",
+    false
+   ],
+   [
+    "τὴν",
+    false
+   ],
+   [
+    "[…]",
+    false
+   ],
+   [
+    "[…]",
+    false
+   ],
+   [
+    "ὁ",
+    false
+   ],
+   [
+    "δεσπότης",
+    false
+   ],
+   [
+    "μου",
+    false
+   ]
+  ],
+  "source": [
+   [
+    "ἐγνώκαμεν",
+    false
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "πεπιστεύκαμεν",
+    false
+   ],
+   [
+    "τὴν",
+    true
+   ],
+   [
+    "ἀγάπην",
+    true
+   ],
+   [
+    "ἣν",
+    true
+   ],
+   [
+    "ἔχει",
+    true
+   ],
+   [
+    "ὁ",
+    true
+   ],
+   [
+    "θεὸς",
+    false
+   ],
+   [
+    "ἐν",
+    false
+   ],
+   [
+    "ἡμῖν.",
+    false
+   ]
+  ],
+  "flagged": false,
+  "tier": "B",
+  "vague": false
+ },
+ {
+  "tm": "749353",
+  "hgv": [
+   "749353"
+  ],
+  "ref": "ZPE 205 (2018), p. 127-142",
+  "hybrid": "zpe;205;128",
+  "kind": "documentary",
+  "title": "Greek letter",
+  "terms": [
+   "Brief",
+   "Theodoros an Psais"
+  ],
+  "place": "Fundort: Kellis (Oasis Magna, Ägypten)",
+  "lo": 301,
+  "hi": 400,
+  "score": 47.8,
+  "full": 47.8,
+  "restored": 0.0,
+  "words": 5,
+  "collection": "Septuagint",
+  "work": "Psalmi",
+  "passage": "Psalmi 45:11",
+  "papyrus": [
+   [
+    "λήθην",
+    false
+   ],
+   [
+    "ἐμβληθεὶς",
+    false
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "τοσαῦτα",
+    false
+   ],
+   [
+    "παθὼν",
+    false
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "μόλις",
+    false
+   ],
+   [
+    "ἀναμνησθεὶς",
+    false
+   ],
+   [
+    "ὅτι",
+    true
+   ],
+   [
+    "ἐγώ",
+    true
+   ],
+   [
+    "εἰμι",
+    true
+   ],
+   [
+    "ὁ",
+    true
+   ],
+   [
+    "Θεὸς",
+    true
+   ],
+   [
+    "ἐσταυρωμένος",
+    false
+   ],
+   [
+    "δὲ",
+    false
+   ],
+   [
+    "γεννητὸς",
+    false
+   ],
+   [
+    "ἀγέννητος",
+    false
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "μαθὼν",
+    false
+   ],
+   [
+    "ὅτι",
+    false
+   ],
+   [
+    "οὐδεμία",
+    false
+   ]
+  ],
+  "source": [
+   [
+    "σχολάσατε,",
+    false
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "γνῶτε",
+    false
+   ],
+   [
+    "ὅτι",
+    true
+   ],
+   [
+    "ἐγὼ",
+    true
+   ],
+   [
+    "εἰμι",
+    true
+   ],
+   [
+    "ὁ",
+    true
+   ],
+   [
+    "θεός·",
+    true
+   ],
+   [
+    "ὑψωθήσομαι",
+    false
+   ],
+   [
+    "ἐν",
+    false
+   ],
+   [
+    "τοῖς",
+    false
+   ]
+  ],
+  "flagged": false,
+  "tier": "B",
+  "vague": false
+ },
+ {
+  "tm": "244019",
+  "hgv": [
+   "244019"
+  ],
+  "ref": "AnalPap 23 - 24 (2011-2012), p. 95-104",
+  "hybrid": "analpap;23_24;96",
+  "kind": "documentary",
+  "title": "Frühchristlicher Brief",
+  "terms": [
+   "Brief",
+   "Kirche"
+  ],
+  "place": "unbekannt",
+  "lo": 301,
+  "hi": 500,
+  "score": 46.9,
+  "full": 46.9,
+  "restored": 0.0,
+  "words": 5,
+  "collection": "Septuagint",
+  "work": "Judices",
+  "passage": "Judices 9:7",
+  "papyrus": [
+   [
+    "λαμπρῷ",
+    false
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "ἡσυχάζειν",
+    false
+   ],
+   [
+    "οὐκ",
+    false
+   ],
+   [
+    "ε[…]",
+    false
+   ],
+   [
+    "[…]",
+    false
+   ],
+   [
+    "τῆς",
+    false
+   ],
+   [
+    "ἐκκλησίας",
+    false
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "εἶπεν",
+    true
+   ],
+   [
+    "αὐτοῖς·",
+    true
+   ],
+   [
+    "ἀκούσατέ",
+    true
+   ],
+   [
+    "μου,",
+    true
+   ],
+   [
+    "καὶ",
+    false
+   ],
+   [
+    "διδάσκω",
+    false
+   ],
+   [
+    "ὑμᾶς",
+    false
+   ],
+   [
+    "αω[…]",
+    false
+   ],
+   [
+    "[…]",
+    false
+   ],
+   [
+    "συνεπισχύετε",
+    false
+   ],
+   [
+    "πτωχῷ,",
+    false
+   ],
+   [
+    "εἶπε",
+    false
+   ]
+  ],
+  "source": [
+   [
+    "αὐτοῦ",
+    false
+   ],
+   [
+    "κα",
+    false
+   ],
+   [
+    "ἔκλαυσεν,",
+    false
+   ],
+   [
+    "καὶ",
+    true
+   ],
+   [
+    "εἶπεν",
+    true
+   ],
+   [
+    "αὐτοῖς",
+    true
+   ],
+   [
+    "Ἀκούσατέ",
+    true
+   ],
+   [
+    "μου,",
+    true
+   ],
+   [
+    "ἄνδρες",
+    false
+   ],
+   [
+    "Σικίμων,",
+    false
+   ],
+   [
+    "καὶ",
+    false
+   ]
+  ],
+  "flagged": false,
+  "tier": "B",
+  "vague": false
+ },
+ {
+  "tm": "33603",
+  "hgv": [
+   "33603"
+  ],
+  "ref": "P.Oxy. 56 3862",
+  "hybrid": "p.oxy;56;3862",
+  "kind": "documentary",
+  "title": "Philoxenus to his Parents and Uncle",
+  "terms": [
+   "Brief (privat)",
+   "Philoxenos an Eltern und Onkel Theophanios",
+   "christlich",
+   "Empfang",
+   "Nahrungsmittel"
+  ],
+  "place": "Oxyrhynchos",
+  "lo": 301,
+  "hi": 500,
+  "score": 46.1,
+  "full": 46.1,
+  "restored": 0.0,
+  "words": 5,
+  "collection": "New Testament",
+  "work": "Acts",
+  "passage": "Acts 20:28",
+  "papyrus": [
+   [
+    "τοῦ",
+    false
+   ],
+   [
+    "ἁγίου",
+    false
+   ],
+   [
+    "Ἰουλιανοῦ.",
+    false
+   ],
+   [
+    "κατευοδώσῃ",
+    false
+   ],
+   [
+    "τὰ",
+    false
+   ],
+   [
+    "πράγματα",
+    false
+   ],
+   [
+    "κα[…]",
+    false
+   ],
+   [
+    "ἐνδύσῃ",
+    false
+   ],
+   [
+    "ὑμᾶς",
+    true
+   ],
+   [
+    "τὸ",
+    true
+   ],
+   [
+    "πνεῦμα",
+    true
+   ],
+   [
+    "τὸ",
+    true
+   ],
+   [
+    "ἅγιον.",
+    true
+   ],
+   [
+    "καταξιώσατε",
+    false
+   ],
+   [
+    "[…]",
+    false
+   ],
+   [
+    "ἀποστεῖλαί",
+    false
+   ],
+   [
+    "μοι",
+    false
+   ],
+   [
+    "κηρίον",
+    false
+   ],
+   [
+    "ἵνα",
+    false
+   ],
+   [
+    "ἀπαλαξξ[…]",
+    false
+   ],
+   [
+    "ναις",
+    false
+   ]
+  ],
+  "source": [
+   [
+    "ποιμνίῳ,",
+    false
+   ],
+   [
+    "ἐν",
+    false
+   ],
+   [
+    "ᾧ",
+    false
+   ],
+   [
+    "ὑμᾶς",
+    true
+   ],
+   [
+    "τὸ",
+    true
+   ],
+   [
+    "πνεῦμα",
+    true
+   ],
+   [
+    "τὸ",
+    true
+   ],
+   [
+    "ἅγιον",
+    true
+   ],
+   [
+    "ἔθετο",
+    false
+   ],
+   [
+    "ἐπισκόπους,",
+    false
+   ],
+   [
+    "ποιμαίνειν",
+    false
+   ]
+  ],
+  "flagged": false,
+  "tier": "B",
+  "vague": false
+ }
+]

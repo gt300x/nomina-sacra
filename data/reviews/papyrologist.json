@@ -1,0 +1,646 @@
+{
+ "grades": [
+  {
+   "pair": 1,
+   "group": "P009",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Rare alias, same village, same amounts for the same tax year in the same dossier; successive versions of one arrears list, so not an independent find"
+  },
+  {
+   "pair": 3,
+   "group": "P129",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "Three common Oxyrhynchite names, 28-year gap, no mother, age or status in the grain order to test it"
+  },
+  {
+   "pair": 5,
+   "group": "P054",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Same priest and deputy prophet (diadochos propheteias) of the same Tebtynis temple"
+  },
+  {
+   "pair": 7,
+   "group": "P037",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "Stotoetis s. Stotoetis s. Stotoetis at Soknopaiou Nesos: name is not distinctive (two homonyms in one register, CPR 15 28); bare list entry, no mother or age, against a first-phyle priest aged 30"
+  },
+  {
+   "pair": 9,
+   "group": "P037",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "Stotoetis s. Stotoetis s. Stotoetis at Soknopaiou Nesos: name is not distinctive (two homonyms in one register, CPR 15 28); camel buyer 159 and dyke-tax payer 168 share no other clue"
+  },
+  {
+   "pair": 11,
+   "group": "P120",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Priest of Soknopaiou Nesos; age 25 in 185 and 36 in 194 (2 years off), whitened left eye then both eyes"
+  },
+  {
+   "pair": 13,
+   "group": "P037",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Two sides of one camel sale: Horos s. Horos s. Harpagathes sells to Stotoetis, who declares that purchase the same month; HGV already cross-refers both to AnalPap 30"
+  },
+  {
+   "pair": 15,
+   "group": "P049",
+   "grade": "not-a-person",
+   "sameTextTwice": false,
+   "why": "Misparse: \"of the thirty-aroura men of Phyleus: Dionysios son of Pyrrhichos\". Phyleus is the commander, not a son of Dionysios; also serial yearly lists of one archive"
+  },
+  {
+   "pair": 17,
+   "group": "P037",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "Stotoetis s. Stotoetis s. Stotoetis at Soknopaiou Nesos: name is not distinctive (two homonyms in one register, CPR 15 28); camel owner 141 and presenting priest of 148 or 171; no other clue"
+  },
+  {
+   "pair": 19,
+   "group": "P037",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "Stotoetis s. Stotoetis s. Stotoetis at Soknopaiou Nesos: name is not distinctive (two homonyms in one register, CPR 15 28); scars differ (left thumb, right wrist); age and phyle lost in P.IFAO"
+  },
+  {
+   "pair": 21,
+   "group": "P098",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Mother and maternal grandfather agree; age 52 in 94/5 fits a corvee worker of 69"
+  },
+  {
+   "pair": 23,
+   "group": "P037",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "Stotoetis s. Stotoetis s. Stotoetis at Soknopaiou Nesos: name is not distinctive (two homonyms in one register, CPR 15 28); camel buyer against presenting priest; no shared clue"
+  },
+  {
+   "pair": 25,
+   "group": "P037",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "Stotoetis s. Stotoetis s. Stotoetis at Soknopaiou Nesos: name is not distinctive (two homonyms in one register, CPR 15 28); both own camels, but so did many villagers; 18 years apart, no age or mother"
+  },
+  {
+   "pair": 27,
+   "group": "P054",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Same priest and deputy prophet (diadochos propheteias) of the same Tebtynis temple"
+  },
+  {
+   "pair": 29,
+   "group": "P127",
+   "grade": "probable",
+   "sameTextTwice": false,
+   "why": "Same city, 6-7 years apart, no conflict; names ordinary and no mother in the 134 text"
+  },
+  {
+   "pair": 31,
+   "group": "P038",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Same mother (Tekiasis), village and corvee type"
+  },
+  {
+   "pair": 33,
+   "group": "P015",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Same alias, father, tribe and deme (Matidius/Kalliteknios); both in the known Tebtynis family archive"
+  },
+  {
+   "pair": 35,
+   "group": "P017",
+   "grade": "probable",
+   "sameTextTwice": false,
+   "why": "Alias plus fairly rare father Pyrrhos, same city, 13 years; but Didymos and Sarapion are very common and there is no other shared clue"
+  },
+  {
+   "pair": 37,
+   "group": "P060",
+   "grade": "different",
+   "sameTextTwice": false,
+   "why": "Aged 32 in 155, so about 10 in 133, yet the 133 entry is an adult taxpayer; common Theadelphian name"
+  },
+  {
+   "pair": 39,
+   "group": "P055",
+   "grade": "probable",
+   "sameTextTwice": false,
+   "why": "Same village, both declare camel herds of similar size seven years apart; no mother or age and local names"
+  },
+  {
+   "pair": 41,
+   "group": "P020",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Same alias, father, creditor (Hermione), quarter and village land"
+  },
+  {
+   "pair": 43,
+   "group": "P048",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Father, grandfather, mother and maternal grandfather all agree; receipts of one known dossier"
+  },
+  {
+   "pair": 45,
+   "group": "P037",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "Stotoetis s. Stotoetis s. Stotoetis at Soknopaiou Nesos: name is not distinctive (two homonyms in one register, CPR 15 28); priest-elder in 149, illiterate priest aged 42 in 151; compatible but untestable"
+  },
+  {
+   "pair": 47,
+   "group": "P087",
+   "grade": "different",
+   "sameTextTwice": false,
+   "why": "Different mothers (Soeris, Thaubarion) and different villages (Theadelphia, Tebtynis)"
+  },
+  {
+   "pair": 49,
+   "group": "P114",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Priest of the same Tebtynis temple, about the same date, among the same colleagues; rare name Marsisouchos"
+  },
+  {
+   "pair": 51,
+   "group": "P003",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Same grain-official (sitologos) of Karanis, same office, within two years and same colleagues; different monthly reports"
+  },
+  {
+   "pair": 53,
+   "group": "P010",
+   "grade": "probable",
+   "sameTextTwice": false,
+   "why": "Alias, father and city agree and both show a property owner; but 30 years apart with no other shared clue"
+  },
+  {
+   "pair": 55,
+   "group": "P005",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Unusual alias pair with same father, village and grain accounts five years apart"
+  },
+  {
+   "pair": 57,
+   "group": "P001",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Same Jewish taxpayer in the well-known Edfu ostraca"
+  },
+  {
+   "pair": 59,
+   "group": "P048",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Father, grandfather, mother and maternal grandfather all agree; receipts of one known dossier"
+  },
+  {
+   "pair": 61,
+   "group": "P084",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Same mother (Tapontos), village and tax series"
+  },
+  {
+   "pair": 63,
+   "group": "P037",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "Stotoetis s. Stotoetis s. Stotoetis at Soknopaiou Nesos: name is not distinctive (two homonyms in one register, CPR 15 28); presenting priest (148 or 171) against first-phyle priest dead in 178; no shared clue"
+  },
+  {
+   "pair": 65,
+   "group": "P049",
+   "grade": "not-a-person",
+   "sameTextTwice": false,
+   "why": "Misparse: \"of the thirty-aroura men of Phyleus: Dionysios son of Pyrrhichos\". Phyleus is the commander, not a son of Dionysios; also serial yearly lists of one archive"
+  },
+  {
+   "pair": 67,
+   "group": "P064",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Same mother (Toreus), village and tax series"
+  },
+  {
+   "pair": 69,
+   "group": "P037",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "Stotoetis s. Stotoetis s. Stotoetis at Soknopaiou Nesos: name is not distinctive (two homonyms in one register, CPR 15 28); two camel declarations 25 years apart; no age or mother"
+  },
+  {
+   "pair": 71,
+   "group": "P037",
+   "grade": "probable",
+   "sameTextTwice": false,
+   "why": "Ages agree exactly (35 in 144, 42 in 151) and the kin circle overlaps (children of Harpagathes), but scars differ: left thumb, right forearm"
+  },
+  {
+   "pair": 73,
+   "group": "P037",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "Stotoetis s. Stotoetis s. Stotoetis at Soknopaiou Nesos: name is not distinctive (two homonyms in one register, CPR 15 28); camel owner 141 and taxpayer 168; no shared clue"
+  },
+  {
+   "pair": 75,
+   "group": "P037",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "Stotoetis s. Stotoetis s. Stotoetis at Soknopaiou Nesos: name is not distinctive (two homonyms in one register, CPR 15 28); mothers lost in CPR 15 28, which itself lists two men of this name"
+  },
+  {
+   "pair": 77,
+   "group": "P130",
+   "grade": "not-a-person",
+   "sameTextTwice": false,
+   "why": "Place name: \"the estate Megales Tarouthinou of the Oxyrhynchite nome\""
+  },
+  {
+   "pair": 79,
+   "group": "P056",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "Mother lost in one; the other list itself has two homonyms with different mothers"
+  },
+  {
+   "pair": 81,
+   "group": "P037",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "Stotoetis s. Stotoetis s. Stotoetis at Soknopaiou Nesos: name is not distinctive (two homonyms in one register, CPR 15 28); elder in 149, priest dead in 178; no shared clue"
+  },
+  {
+   "pair": 83,
+   "group": "P037",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "Stotoetis s. Stotoetis s. Stotoetis at Soknopaiou Nesos: name is not distinctive (two homonyms in one register, CPR 15 28); uncertain date (148 or 171), no mother; no shared clue"
+  },
+  {
+   "pair": 85,
+   "group": "P142",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "Different villages, 38 years apart, no mother in the earlier list, common names; leans different"
+  },
+  {
+   "pair": 87,
+   "group": "P137",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "Mother lost in P.Stras.; the Munich list has two homonyms with different mothers"
+  },
+  {
+   "pair": 89,
+   "group": "P037",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "Stotoetis s. Stotoetis s. Stotoetis at Soknopaiou Nesos: name is not distinctive (two homonyms in one register, CPR 15 28); bare list entry against presenting priest"
+  },
+  {
+   "pair": 91,
+   "group": "P022",
+   "grade": "same",
+   "sameTextTwice": true,
+   "why": "Same man, but HGV marks the two papyri as duplicates of one receipt"
+  },
+  {
+   "pair": 93,
+   "group": "P037",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "Stotoetis s. Stotoetis s. Stotoetis at Soknopaiou Nesos: name is not distinctive (two homonyms in one register, CPR 15 28); scars at right forearm and right wrist; age and phyle lost in P.IFAO"
+  },
+  {
+   "pair": 95,
+   "group": "P003",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Same grain-official (sitologos) of Karanis, same office, within two years"
+  },
+  {
+   "pair": 97,
+   "group": "P037",
+   "grade": "different",
+   "sameTextTwice": false,
+   "why": "Mother is Segathis in Stud.Pal. 22 45, but the traces ]..tha. in BGU 11 2028 do not fit Segathios; common name"
+  },
+  {
+   "pair": 99,
+   "group": "P037",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "Stotoetis s. Stotoetis s. Stotoetis at Soknopaiou Nesos: name is not distinctive (two homonyms in one register, CPR 15 28); camel buyer 141 and taxpayer 168; no shared clue"
+  }
+ ],
+ "nominations": [
+  {
+   "group": "P093",
+   "person": "Hermas son of Heron, grandson of Hermas",
+   "claim": "The borrower of P.Col. 10 259 (146) is the lessee of P.Graux 2 21 (151)",
+   "for": [
+    "Three names and the metropolitan quarter agree, five years apart"
+   ],
+   "against": [
+    "Already published"
+   ],
+   "checks": [
+    {
+     "source": "Berichtigungsliste Online",
+     "url": "https://beehive.zaw.uni-heidelberg.de/info/70344",
+     "result": "\"Derselbe Hermas in S.B. 14. 12105 und in P. Graux 2. 21, vgl. P. Graux 2. 21, Einl.\""
+    },
+    {
+     "source": "Berichtigungsliste Online",
+     "url": "https://beehive.zaw.uni-heidelberg.de/info/60387",
+     "result": "Same Hermas also in P.Oslo 2 39; cites ZPE 100 (1994) 78"
+    },
+    {
+     "source": "papyri.info / Trismegistos People",
+     "url": "https://papyri.info/ddbdp/p.graux;2;21 ; https://www.trismegistos.org/text/11299",
+     "result": "Tried for P093: papyri.info showed a bot check, Trismegistos returned 403. Neither was readable, so person links there are unchecked"
+    }
+   ],
+   "status": "already known"
+  },
+  {
+   "group": "P025",
+   "person": "Sarapous alias Tadiogas, daughter of Diogenes",
+   "claim": "The landholder of SB 16 12235 is the one in P.Oxy. 7 1044",
+   "for": [
+    "Rare alias, same city"
+   ],
+   "against": [
+    "Already published"
+   ],
+   "checks": [
+    {
+     "source": "Berichtigungsliste Online",
+     "url": "https://beehive.zaw.uni-heidelberg.de/hgv/30259",
+     "result": "Hagedorn, ZPE 110 (1996) 159 corrected the alias and called her \"identisch\" with the woman of P.Oxy. 7 1044, 4"
+    },
+    {
+     "source": "papyri.info / Trismegistos People",
+     "url": "https://papyri.info/ddbdp/p.graux;2;21 ; https://www.trismegistos.org/text/11299",
+     "result": "Tried for P093: papyri.info showed a bot check, Trismegistos returned 403. Neither was readable, so person links there are unchecked"
+    }
+   ],
+   "status": "already known"
+  },
+  {
+   "group": "P116",
+   "person": "Soterichos son of Pollion, grandson of Theon",
+   "claim": "The man in P.Muench. 3 145 is the robbery victim of P.Tebt. 2 332 (176)",
+   "for": [
+    "Three names and village agree"
+   ],
+   "against": [
+    "Already proposed"
+   ],
+   "checks": [
+    {
+     "source": "Berichtigungsliste Online",
+     "url": "https://beehive.zaw.uni-heidelberg.de/hgv/13491",
+     "result": "BL VIII 491: Soterichos is \"viell. identisch\" with the man in P.Mon. 3 145"
+    },
+    {
+     "source": "WebSearch (standard)",
+     "url": "query: P.Muench. III 145 ... Soterichos ... P.Tebt. II 332",
+     "result": "Berkeley catalogue also has a corvee certificate for a Soterichos s. Ptollion s. Theon"
+    },
+    {
+     "source": "papyri.info / Trismegistos People",
+     "url": "https://papyri.info/ddbdp/p.graux;2;21 ; https://www.trismegistos.org/text/11299",
+     "result": "Tried for P093: papyri.info showed a bot check, Trismegistos returned 403. Neither was readable, so person links there are unchecked"
+    }
+   ],
+   "status": "already known"
+  },
+  {
+   "group": "P108",
+   "person": "Alexas son of Herieus, grandson of Aphrodisios",
+   "claim": "The former palm-grove tenant of P.Oslo 2 36 (145) is the taxpayer of BGU 9 1891 (133)",
+   "for": [
+    "Three names and village agree",
+    "Aged 50 in 145, so about 38 in 133"
+   ],
+   "against": [
+    "No mother named in P.Oslo",
+    "The link depends on a corrected reading: the first edition had \"son of Horion\"; Herieus is from Maravela, Tyche 37 (2022) 139-140, so the link was very probably made there"
+   ],
+   "checks": [
+    {
+     "source": "Local DDbDP file for TM 12563",
+     "url": "local corpus: DDbDP/12/12563.xml",
+     "result": "Reading Herieus credited to A. Maravela, Tyche 37 (2022) 139-140"
+    },
+    {
+     "source": "Tyche article \"Contributions to the Prosopography of Theadelpheia\"",
+     "url": "https://tyche.univie.ac.at/index.php/tyche/article/view/8878",
+     "result": "Bot check; text not read"
+    },
+    {
+     "source": "Berichtigungsliste Online",
+     "url": "https://beehive.zaw.uni-heidelberg.de/hgv/9461",
+     "result": "No entry about Alexas returned"
+    },
+    {
+     "source": "Oslo papyri catalogue",
+     "url": "https://ub-baser.uio.no/opes/prev?id=188",
+     "result": "Still prints \"son of Horion\"; no link to BGU 9 1891 shown"
+    },
+    {
+     "source": "Trismegistos archive 685",
+     "url": "https://trismegistos.org/arch/archives/pdf/685.pdf",
+     "result": "Previous tenant mentioned, no link to BGU 9 1891"
+    },
+    {
+     "source": "papyri.info / Trismegistos People",
+     "url": "https://papyri.info/ddbdp/p.graux;2;21 ; https://www.trismegistos.org/text/11299",
+     "result": "Tried for P093: papyri.info showed a bot check, Trismegistos returned 403. Neither was readable, so person links there are unchecked"
+    }
+   ],
+   "status": "unchecked"
+  },
+  {
+   "group": "P102",
+   "person": "Pakysis son of Onnophris, grandson of Satabous",
+   "claim": "The debtor of BGU 2 514 (26 Feb. 172) is the Karanis taxpayer of P.Mich. 4 223 (172) and of the later Michigan rolls",
+   "for": [
+    "Three names, village and year agree",
+    "Aged 20 in 172, so of taxpaying age",
+    "In the local corpus the rolls always give this man the same mother, Soeris: no homonym seen"
+   ],
+   "against": [
+    "BGU 2 514 names no mother",
+    "All three names are common at Karanis",
+    "The commentary volume of P.Mich. 4 was not read"
+   ],
+   "checks": [
+    {
+     "source": "Berichtigungsliste Online",
+     "url": "https://beehive.zaw.uni-heidelberg.de/hgv/9209",
+     "result": "One entry, on a reading; no person link"
+    },
+    {
+     "source": "Berichtigungsliste Online",
+     "url": "https://beehive.zaw.uni-heidelberg.de/hgv/11998",
+     "result": "No records"
+    },
+    {
+     "source": "WebSearch (standard)",
+     "url": "query: BGU II 514 Pakysis son of Onnophris grandson of Satabous Karanis P.Mich. IV 223 tax roll prosopography",
+     "result": "Nothing found; not proof of novelty"
+    },
+    {
+     "source": "WebSearch (standard)",
+     "url": "query: Pakysis Onnophreos tou Sataboutos Karanis Soeris BGU 514 \"P.Mich. IV\" identified",
+     "result": "Nothing found; not proof of novelty"
+    },
+    {
+     "source": "papyri.info / Trismegistos People",
+     "url": "https://papyri.info/ddbdp/p.graux;2;21 ; https://www.trismegistos.org/text/11299",
+     "result": "Tried for P093: papyri.info showed a bot check, Trismegistos returned 403. Neither was readable, so person links there are unchecked"
+    }
+   ],
+   "status": "worth asking a papyrologist"
+  },
+  {
+   "group": "P110",
+   "person": "Harpagathes son of Herieus, grandson of Harpagathes",
+   "claim": "The priest who registers a birth in Stud.Pal. 22 18 (149) is the guardian in P.Ryl. 2 162 (159)",
+   "for": [
+    "Three names and village agree",
+    "Aged 30 in 159, so about 20 in 149",
+    "Both act among Soknopaiou Nesos families that hold the same names"
+   ],
+   "against": [
+    "He would have fathered the child at about 18: possible but early",
+    "Names recur in this village; no mother or phyle in P.Ryl. 2 162",
+    "First edition commentaries and Micucci's Pylon article not read"
+   ],
+   "checks": [
+    {
+     "source": "Berichtigungsliste Online",
+     "url": "https://beehive.zaw.uni-heidelberg.de/hgv/12950",
+     "result": "Three entries, all on readings; no person link"
+    },
+    {
+     "source": "Berichtigungsliste Online",
+     "url": "https://beehive.zaw.uni-heidelberg.de/hgv/15094",
+     "result": "Entries on readings and date; no person link"
+    },
+    {
+     "source": "WebSearch (standard)",
+     "url": "query: P.Ryl. II 162 Harpagathes son of Herieus Soknopaiou Nesos SPP XXII 18 ...",
+     "result": "No link found; Pylon article discusses this family circle"
+    },
+    {
+     "source": "Pylon article (Micucci, on SB 22 15472)",
+     "url": "https://prop.ub.uni-heidelberg.de/journals/pylon/article/download/105735/100951/270769",
+     "result": "Bot check; text not read"
+    },
+    {
+     "source": "WebSearch (standard)",
+     "url": "query: Soknopaiou Nesos priests prosopography Harpagathes son of Herieus Taphiomis ...",
+     "result": "No link found; not proof of novelty"
+    },
+    {
+     "source": "papyri.info / Trismegistos People",
+     "url": "https://papyri.info/ddbdp/p.graux;2;21 ; https://www.trismegistos.org/text/11299",
+     "result": "Tried for P093: papyri.info showed a bot check, Trismegistos returned 403. Neither was readable, so person links there are unchecked"
+    }
+   ],
+   "status": "worth asking a papyrologist"
+  },
+  {
+   "group": "P018",
+   "person": "Herakles (Herakleos) alias Demetrios, son of Sarapion",
+   "claim": "The man who signs for an illiterate in P.Oxy. 40 2894 (270) is the lender of P.Oxy.Hels. 43 (late 3rd c.)",
+   "for": [
+    "Alias, father and city agree"
+   ],
+   "against": [
+    "Name forms differ slightly",
+    "All names common; no mother or age in P.Oxy. 40 2894",
+    "P.Oxy.Hels. 43 is dated only roughly"
+   ],
+   "checks": [
+    {
+     "source": "Berichtigungsliste Online",
+     "url": "https://beehive.zaw.uni-heidelberg.de/hgv/30199",
+     "result": "Two entries, both on readings"
+    },
+    {
+     "source": "Berichtigungsliste Online",
+     "url": "https://beehive.zaw.uni-heidelberg.de/hgv/16602",
+     "result": "No records"
+    },
+    {
+     "source": "WebSearch (standard)",
+     "url": "query: P.Oxy.Hels. 43 Herakleos alias Demetrios son of Sarapion P.Oxy. XL 2894 ...",
+     "result": "Nothing found; the edition commentary was not read"
+    },
+    {
+     "source": "papyri.info / Trismegistos People",
+     "url": "https://papyri.info/ddbdp/p.graux;2;21 ; https://www.trismegistos.org/text/11299",
+     "result": "Tried for P093: papyri.info showed a bot check, Trismegistos returned 403. Neither was readable, so person links there are unchecked"
+    }
+   ],
+   "status": "unchecked"
+  },
+  {
+   "group": "P044",
+   "person": "Sotas son of Ptolemaios, grandson of Mysthes",
+   "claim": "The poll-tax payer of Stud.Pal. 22 124 and SB 14 11713 (172-173) is the debtor of P.Lond. 2 341 (183)",
+   "for": [
+    "Three names agree, ten years apart, same region"
+   ],
+   "against": [
+    "No mother or quarter in P.Lond. 2 341; Boubastos, not the metropolis",
+    "Very common names"
+   ],
+   "checks": [
+    {
+     "source": "Berichtigungsliste Online",
+     "url": "https://beehive.zaw.uni-heidelberg.de/hgv/11720",
+     "result": "One entry, on a reading"
+    },
+    {
+     "source": "Berichtigungsliste Online",
+     "url": "https://beehive.zaw.uni-heidelberg.de/hgv/14511",
+     "result": "Links the two tax receipts by scribe; P.Lond. 2 341 not mentioned"
+    },
+    {
+     "source": "WebSearch (standard)",
+     "url": "query: Sotas Ptolemaiou tou Mysthou Thaisarion laographia SPP XXII 124 141 P.Lond. II 341 ...",
+     "result": "Nothing found; republication in BASP 14 (1977) not read"
+    },
+    {
+     "source": "papyri.info / Trismegistos People",
+     "url": "https://papyri.info/ddbdp/p.graux;2;21 ; https://www.trismegistos.org/text/11299",
+     "result": "Tried for P093: papyri.info showed a bot check, Trismegistos returned 403. Neither was readable, so person links there are unchecked"
+    }
+   ],
+   "status": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,371 @@
+[
+ {
+  "tm": "18004",
+  "status": "already known",
+  "knownFrom": "S. de Ricci, editio princeps, Annuaire de l'Institut de philologie et d'histoire orientales 2 (1934) = SB 5 7872, noted the echo of 2 Tim 1:16 (as reported by 4CARE no. 1717).",
+  "checks": [
+   {
+    "source": "4CARE 1717 (page and JSON)",
+    "url": "https://4care-skos.mf.no/4care-artefacts/1717",
+    "result": "States that in line 12 the ed. pr. notes an echo of 2 Timothy 1:16; Horsley, New Documents 2 (1982) §97.2 suggests a conjectural reminiscence of John 13:34 in line 9. Bibliography includes Naldini no. 75 and Choat 2006."
+   },
+   {
+    "source": "Local IDP corpus (HGV/DDbDP/DCLP XML)",
+    "url": ".corpus/idp/DDbDP/18/18004.xml",
+    "result": "The words 'δῴη ἔλεος ὁ κ(ύριο)ς τῷ Ὀνησι-' and 'με ἀνέψυξεν' are editorial restorations; the papyrus itself has '-φόρω οἴκῳ, ὅτι πολλάκις'."
+   },
+   {
+    "source": "BL Online",
+    "url": "https://beehive.zaw.uni-heidelberg.de/hgv/18004",
+    "result": "Choat doubts it is a private letter; Naldini reprints the text without the SB supplements. No remark on 2 Timothy."
+   },
+   {
+    "source": "papyri.info and trismegistos.org",
+    "url": "https://papyri.info/hgv/18004 ; https://www.trismegistos.org/text/18004",
+    "result": "Not readable: papyri.info served a bot check, Trismegistos returned 403. Local IDP copy of the same record used instead."
+   }
+  ],
+  "notOpened": [
+   "De Ricci 1934 itself",
+   "Naldini, Cristianesimo no. 75",
+   "Horsley, New Documents 2",
+   "Choat 2006, NT echoes essay"
+  ],
+  "why": "The first editor saw it. About two thirds of the match is his own restoration, presumably modelled on the verse, so it is not independent evidence."
+ },
+ {
+  "tm": "32935",
+  "status": "already known",
+  "knownFrom": "G.H.R. Horsley, New Documents Illustrating Early Christianity 2 (1982) 157 §97.2, lists New Testament passages echoed by the greeting (as reported by 4CARE no. 1726); ed. pr. M. Nagel, ZPE 18 (1975) 317-323.",
+  "checks": [
+   {
+    "source": "4CARE 1726",
+    "url": "https://4care-skos.mf.no/4care-artefacts/1726",
+    "result": "Line 11 is described as a greeting often occurring in the New Testament, not encountered in the papyri. Horsley 1982 lists passages echoed; 4CARE names Gal 6:18, Phil 4:23, 1 Thess 5:28. 2 Thess 3:18 is not named on the page."
+   },
+   {
+    "source": "Local IDP corpus (HGV/DDbDP/DCLP XML)",
+    "url": ".corpus/idp/DDbDP/32/32935.xml",
+    "result": "'Χρ(ιστοῦ) μετὰ πάντων ὑμῶν' is entirely restored, so the wording that would single out 2 Thess 3:18 is not on the papyrus."
+   },
+   {
+    "source": "BL Online",
+    "url": "https://beehive.zaw.uni-heidelberg.de/info/3909",
+    "result": "Only Choat's note that Philoxenos and Kyria gave rather secular instruction."
+   },
+   {
+    "source": "papyri.info and trismegistos.org",
+    "url": "https://papyri.info/hgv/32935 ; https://www.trismegistos.org/text/32935",
+    "result": "Not readable: papyri.info served a bot check, Trismegistos returned 403. Local IDP copy of the same record used instead."
+   }
+  ],
+  "notOpened": [
+   "Nagel, ZPE 18 (1975)",
+   "Horsley, New Documents 2",
+   "Tibiletti no. 32"
+  ],
+  "why": "The Pauline closing blessing is recognised in print. The papyrus cannot be tied to 2 Thess 3:18 in particular."
+ },
+ {
+  "tm": "372070",
+  "status": "rejected",
+  "knownFrom": null,
+  "checks": [
+   {
+    "source": "4CARE 1616",
+    "url": "https://4care-skos.mf.no/4care-artefacts/1616/",
+    "result": "Describes a curse against the Blues' horses; no biblical quotation identified and Matthew not mentioned. Ed. pr. Amirav, Bevan, Colomo, P.Oxy. LXXIX (2014) 149-154."
+   },
+   {
+    "source": "WebSearch: ἐξορκίζω σε κατὰ τοῦ θεοῦ formula magical papyri Matthew 26:63",
+    "url": "",
+    "result": "Search summaries of LSJ and Moulton-Milligan entries: 'adjure, κατά + genitive' is frequent in magical papyri, e.g. P.Lond. I 46. Lexicon pages not opened individually."
+   },
+   {
+    "source": "Local IDP corpus (HGV/DDbDP/DCLP XML)",
+    "url": ".corpus/idp/DDbDP and DCLP, pattern search",
+    "result": "The same (ἐξ)ορκίζω/ὁρκῶ σε κατὰ τοῦ construction appears in four other files (92236, 34053, 89306, 36528). The papyrus continues 'τοῦ θεοῦ τῶν θεῶν', not Matthew's 'τοῦ θεοῦ τοῦ ζῶντος', and also adjures by Horus."
+   },
+   {
+    "source": "papyri.info and trismegistos.org",
+    "url": "https://papyri.info/hgv/372070 ; https://www.trismegistos.org/text/372070",
+    "result": "Not readable: papyri.info served a bot check, Trismegistos returned 403. Local IDP copy of the same record used instead."
+   }
+  ],
+  "notOpened": [
+   "P.Oxy. LXXIX 5205 printed edition and notes",
+   "Oxford portal record (403)"
+  ],
+  "why": "Standard adjuration formula of magic, not a quotation of the high priest's words."
+ },
+ {
+  "tm": "39105",
+  "status": "rejected",
+  "knownFrom": null,
+  "checks": [
+   {
+    "source": "Local IDP corpus (HGV/DDbDP/DCLP XML)",
+    "url": ".corpus/idp/HGV_meta_EpiDoc/HGV40/39105.xml",
+    "result": "No commentary on Scripture. Text reads 'ἐπιστάμενος τὴν ἀγάπην ἣν ἔχει ὁ Κῦρις εἰς τὴν ...': the love a human 'Kyris' has, in a sentence of courtesy."
+   },
+   {
+    "source": "BL Online",
+    "url": "https://beehive.zaw.uni-heidelberg.de/hgv/39105",
+    "result": "One entry: Rees, JHS 75 (1955) 199, on the submissive tone. Nothing biblical."
+   },
+   {
+    "source": "WebSearch: P.Apoll. 44 with 1 John 4:16; second search with ἀμφιλάφειαν, Rémondon",
+    "url": "",
+    "result": "No discussion of a biblical echo found."
+   },
+   {
+    "source": "papyri.info and trismegistos.org",
+    "url": "https://papyri.info/hgv/39105 ; https://www.trismegistos.org/text/39105",
+    "result": "Not readable: papyri.info served a bot check, Trismegistos returned 403. Local IDP copy of the same record used instead."
+   }
+  ],
+  "notOpened": [
+   "Rémondon, Papyrus grecs d'Apollônos Anô (1953) no. 44"
+  ],
+  "why": "Five ordinary words with a different subject and a different construction. Coincidence."
+ },
+ {
+  "tm": "749353",
+  "status": "worth asking a papyrologist",
+  "knownFrom": null,
+  "checks": [
+   {
+    "source": "4CARE 1368 (page and JSON)",
+    "url": "https://4care-skos.mf.no/4care-artefacts/1368",
+    "result": "Says the letter has what appear to be scriptural quotations or allusions, but that none of these corresponds to verses in the canonical scriptures (description drawn from Gardner and Worp 2018). No mention of Psalms or Isaiah."
+   },
+   {
+    "source": "BL Online",
+    "url": "https://beehive.zaw.uni-heidelberg.de/hgv/749353",
+    "result": "No records for this text."
+   },
+   {
+    "source": "WebSearch: three searches on Gardner-Worp, Theodoros, Kellis, 'I am God', Psalm 45 (one extended)",
+    "url": "",
+    "result": "Edition and 4CARE found; no discussion of a Psalm 45:11 echo found. Teigen and Brand turned up only as titles; not read."
+   },
+   {
+    "source": "Local Swete LXX, phrase count",
+    "url": ".corpus/swete/data",
+    "result": "'ὅτι ἐγώ εἰμι ὁ θεός' occurs once in Psalms and once in Isaiah, so it does not point to one verse."
+   },
+   {
+    "source": "papyri.info and trismegistos.org",
+    "url": "https://papyri.info/hgv/749353 ; https://www.trismegistos.org/text/749353",
+    "result": "Not readable: papyri.info served a bot check, Trismegistos returned 403. Local IDP copy of the same record used instead."
+   }
+  ],
+  "notOpened": [
+   "I. Gardner and K.A. Worp, ZPE 205 (2018) 127-142 (4CARE prints the volume as 117)",
+   "Teigen, The Manichaean Church in Kellis"
+  ],
+  "why": "Weak lead. The published description already says the scripture-like lines match no canonical verse, so present it only as a question: does 'remembering that I am God' play on Ps 45:11 or Isa 45:22? The edition must be read first."
+ },
+ {
+  "tm": "244019",
+  "status": "rejected",
+  "knownFrom": null,
+  "checks": [
+   {
+    "source": "REAL repository, Á. Mihálykó, Acta Antiqua 51 (2011) 307-314",
+    "url": "https://real.mtak.hu/43771/",
+    "result": "Abstract: account of a speech by the deacon Stephan which may echo James 2:2-6. No mention of Judges."
+   },
+   {
+    "source": "WebSearch: Mihálykó, Analecta Papyrologica 23-24, PL III/633 (standard and extended)",
+    "url": "",
+    "result": "Confirms the edition 'Frühchristlicher Brief', AnalPap 23-24, 95-104. No mention of Judges 9:7."
+   },
+   {
+    "source": "Local Swete LXX, phrase count",
+    "url": ".corpus/swete/data",
+    "result": "'ἀκούσατέ μου' occurs in ten books, so it is a common way to open a speech."
+   },
+   {
+    "source": "papyri.info and trismegistos.org",
+    "url": "https://papyri.info/hgv/244019 ; https://www.trismegistos.org/text/244019",
+    "result": "Not readable: papyri.info served a bot check, Trismegistos returned 403. Local IDP copy of the same record used instead."
+   }
+  ],
+  "notOpened": [
+   "Mihálykó, AnalPap 23-24, 95-104",
+   "Mihálykó, Acta Antiqua 51, full text (restricted until 2031)"
+  ],
+  "why": "'And he said to them, Listen to me' is ordinary narrative. The biblical echo scholars do propose, James 2:2-6, was published in 2011; do not claim it as new."
+ },
+ {
+  "tm": "33603",
+  "status": "rejected",
+  "knownFrom": null,
+  "checks": [
+   {
+    "source": "4CARE 1209",
+    "url": "https://4care-skos.mf.no/4care-artefacts/1209/",
+    "result": "Editor (Sirivianou 1989) remarks on the exuberant pious language and an allusion to 1 Peter 1:3 in line 12. No mention of Acts."
+   },
+   {
+    "source": "BL Online",
+    "url": "https://beehive.zaw.uni-heidelberg.de/hgv/33603",
+    "result": "One entry, on lines 21-22 (Theon the carpet-maker). Nothing biblical."
+   },
+   {
+    "source": "Local IDP corpus (HGV/DDbDP/DCLP XML)",
+    "url": ".corpus/idp/DDbDP/33/33603.xml",
+    "result": "Line 29: ἐνδύσῃ ὑμᾶς τὸ πνεῦμα τὸ ἅγιον, 'may the Holy Spirit clothe you', several letters uncertain. The verb and sense differ from Acts 20:28."
+   },
+   {
+    "source": "WebSearch: P.Oxy. LVI 3862 Holy Spirit, Luke 24:49, Acts 20:28, Blumell",
+    "url": "",
+    "result": "No discussion of this phrase found."
+   },
+   {
+    "source": "papyri.info and trismegistos.org",
+    "url": "https://papyri.info/hgv/33603 ; https://www.trismegistos.org/text/33603",
+    "result": "Not readable: papyri.info served a bot check, Trismegistos returned 403. Local IDP copy of the same record used instead."
+   }
+  ],
+  "notOpened": [
+   "P.Oxy. LVI 3862 printed edition and notes",
+   "Oxford Cult of Saints record E00160 (403)",
+   "Blumell, Lettered Christians"
+  ],
+  "why": "The overlap is only 'you' plus 'the Holy Spirit'. Not Acts 20:28. The 1 Peter 1:3 allusion elsewhere in the letter is already published."
+ },
+ {
+  "tm": "102801",
+  "status": "already known",
+  "knownFrom": "L.S.B. MacCoull, ZPE 64 (1986) 230-234, at p. 233; repeated by J.-L. Fournet, BIFAO 93 (1993) 237-244, at p. 241.",
+  "checks": [
+   {
+    "source": "Fournet, BIFAO 93 (1993), HAL open access",
+    "url": "https://shs.hal.science/halshs-01595866",
+    "result": "Read p. 241, note to line 1: 'comme l'a montré L.S.B. MacCoull (p. 233), on a là une citation des Colossiens 2, 6 (ἐν αὐτῷ ... κατοικεῖ πᾶν τὸ πλήρωμα τῆς θεότητος)'. The words quoted are Col 2:9; '2, 6' is evidently a slip."
+   },
+   {
+    "source": "Crossref, Hammerstaedt 1999 chapter 23",
+    "url": "https://api.crossref.org/works/10.1007/978-3-663-14412-0_23",
+    "result": "Title only: the inscription is a donor text citing Ante-Sanctus, Sanctus and Post-Sanctus, pp. 187-199."
+   },
+   {
+    "source": "Local IDP corpus (HGV/DDbDP/DCLP XML)",
+    "url": ".corpus/idp/DCLP/*/102801.xml",
+    "result": "Bibliography lists IGChrEg 69, Sacopoulo 1957, SEG 18 653, MacCoull 1986, Hammerstaedt 1999 no. 17."
+   },
+   {
+    "source": "papyri.info and trismegistos.org",
+    "url": "https://papyri.info/hgv/102801 ; https://www.trismegistos.org/text/102801",
+    "result": "Not readable: papyri.info served a bot check, Trismegistos returned 403. Local IDP copy of the same record used instead."
+   }
+  ],
+  "notOpened": [
+   "MacCoull, ZPE 64 (1986)",
+   "Hammerstaedt 1999 pp. 187-199 (Springer 503)",
+   "Lefebvre 1907 no. 69"
+  ],
+  "why": "Explicitly identified as a quotation of Colossians. Also correct the date: Fournet dates it 7 May 735; the 335 in the DCLP data is wrong."
+ },
+ {
+  "tm": "370029",
+  "status": "already known",
+  "knownFrom": "The passage is part of the Anaphora of St Mark (J. Hammerstaedt, ZPE 101 (1994) 67 n. 5, on Frend and Dragas, JbAC 30 (1987) 90-98). Its scriptural sources were indexed by F.E. Brightman, Liturgies Eastern and Western I (1896), index to p. 125.26-27: Ps 145:6, Neh 9:6, Rev 14:7.",
+  "checks": [
+   {
+    "source": "Hammerstaedt, ZPE 101 (1994) 67-70",
+    "url": "https://www.uni-koeln.de/phil-fak/ifa/zpe/downloads/1994/101pdf/101067.pdf",
+    "result": "Note 5 assigns Qasr Ibrim fr. III a/c to the Liturgy of Mark."
+   },
+   {
+    "source": "Brightman 1896, archive.org (public domain), OCR text",
+    "url": "https://archive.org/details/liturgieseastern01unknuoft",
+    "result": "Biblical index for the Greek Mark, p. 125: line 26 'Ps cxlv 6; Neh ix 6', line 27 'Apoc xiv 7; Ps cxlv 6'. Rev 10:6 is not listed there."
+   },
+   {
+    "source": "WebSearch: anaphora of St Mark, who made heaven and what is in it, Psalm 145/146:6, Rev 10:6",
+    "url": "",
+    "result": "Encyclopaedia summary says Alexandrian anaphoras usually quote Ps 146:6 here. Nothing on Rev 10:6."
+   },
+   {
+    "source": "papyri.info and trismegistos.org",
+    "url": "https://papyri.info/hgv/370029 ; https://www.trismegistos.org/text/370029",
+    "result": "Not readable: papyri.info served a bot check, Trismegistos returned 403. Local IDP copy of the same record used instead."
+   }
+  ],
+  "notOpened": [
+   "Frend and Dragas, JbAC 30 (1987)",
+   "Hammerstaedt 1999 no. 6",
+   "Cuming, The Liturgy of St Mark (1990)"
+  ],
+  "why": "Known liturgical text with a known biblical creation formula. Drop the Rev 10:6 label: the recognised sources are Ps 145:6 LXX and Neh 9:6. The verse references were noted for the liturgy, not (as far as seen) for this leaf."
+ },
+ {
+  "tm": "64926",
+  "status": "rejected",
+  "knownFrom": null,
+  "checks": [
+   {
+    "source": "Hammerstaedt, ZPE 101 (1994) 67-70",
+    "url": "https://www.uni-koeln.de/phil-fak/ifa/zpe/downloads/1994/101pdf/101067.pdf",
+    "result": "Read in full: P.Vindob. G 26134 (Treu/Diethart no. 50) is the epiclesis and closing doxology of the Anaphora of St Mark. No mention of Eusebius."
+   },
+   {
+    "source": "Local IDP corpus (HGV/DDbDP/DCLP XML)",
+    "url": ".corpus/idp/DCLP and DDbDP, pattern search",
+    "result": "'τοῦ κυρίου καὶ σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ' occurs in seven literary or liturgical files, including 370029."
+   },
+   {
+    "source": "WebSearch: MPER N.S. XVII 50, G 26134, Hammerstaedt, Mihálykó",
+    "url": "",
+    "result": "Table of contents of Hammerstaedt 1999 lists it as epiclesis and final doxology of the Mark/Cyril anaphora. No link to Eusebius found."
+   },
+   {
+    "source": "papyri.info and trismegistos.org",
+    "url": "https://papyri.info/hgv/64926 ; https://www.trismegistos.org/text/64926",
+    "result": "Not readable: papyri.info served a bot check, Trismegistos returned 403. Local IDP copy of the same record used instead."
+   }
+  ],
+  "notOpened": [
+   "MPER N.S. XVII 50",
+   "Hammerstaedt 1999 no. 5",
+   "Mihálykó 2019 no. 300"
+  ],
+  "why": "A stock Christian title, not a quotation of Eusebius. The papyrus itself is a long-identified liturgy."
+ },
+ {
+  "tm": "370041",
+  "status": "rejected",
+  "knownFrom": null,
+  "checks": [
+   {
+    "source": "DBMNT 1502",
+    "url": "https://dbmnt.uw.edu.pl/texts/1502/",
+    "result": "Eucharistic prayer from Sunnarti; editions Müller 1970 and Hammerstaedt 1999 pp. 203-218 no. 19. No biblical references given."
+   },
+   {
+    "source": "Crossref, Hammerstaedt 1999 chapter 25",
+    "url": "https://api.crossref.org/works/10.1007/978-3-663-14412-0_25",
+    "result": "Title only: thanksgiving, Ante-Sanctus, Post-Sanctus, epiclesis, institution narrative."
+   },
+   {
+    "source": "WebSearch: Sunnarti fragments, Ephesians 1:10, Post-Sanctus (two searches)",
+    "url": "",
+    "result": "No discussion of Ephesians 1:10 found."
+   },
+   {
+    "source": "papyri.info and trismegistos.org",
+    "url": "https://papyri.info/hgv/370041 ; https://www.trismegistos.org/text/370041",
+    "result": "Not readable: papyri.info served a bot check, Trismegistos returned 403. Local IDP copy of the same record used instead."
+   }
+  ],
+  "notOpened": [
+   "Hammerstaedt 1999 pp. 203-218 (Springer 503)",
+   "Müller 1970",
+   "Gamber 1971"
+  ],
+  "why": "The match skips words. The prayer says all things in heaven and on earth are sanctified through the Spirit; Ephesians says they are summed up in Christ. Shared 'heaven and earth' wording only, in a known Eucharistic prayer."
+ }
+]

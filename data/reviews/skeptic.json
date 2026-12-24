@@ -1,0 +1,683 @@
+{
+ "leads": [
+  {
+   "tm": "61652",
+   "survives": "yes",
+   "caseAgainst": "Openly catalogued as a Christian amulet and also held in the literary database, so it is no discovery and is not an 'everyday' document. Creeds, amulets and lectionaries all carried John 1, so the writer may know it from ritual use, not from a gospel book. It is nonetheless a verbatim quotation.",
+   "tests": [
+    "27 matched words, all fully preserved",
+    "'ἐν ἀρχῇ ἦν ὁ λόγος' occurs in 3 papyri in the corpus: this one, a gospel excerpt book (TM 61837) and another amulet (TM 64853)"
+   ]
+  },
+  {
+   "tm": "77998",
+   "survives": "yes",
+   "caseAgainst": "The score is inflated by joining two unrelated things. 'ἀσπάζονται ὑμᾶς πάντες οἱ' is an ordinary letter greeting and must not count. The rest is a Pauline benediction that could come from worship, and it fits Phlm 25 and Gal 6:18 at least as well as Phil 4:23, so the reference shown is arbitrary. The benediction itself is intact and distinctive.",
+   "tests": [
+    "The greeting also stands in SB 1 4650 (AD 201-225, no Christian marker) and P.Oxy. 8 1161",
+    "'μετὰ τοῦ πνεύματος ὑμῶν' occurs nowhere else in the papyri; in the reference texts only Gal 6:18, Phil 4:23, Phlm 25, Barnabas 21.9",
+    "13 of 14 matched words fully preserved"
+   ]
+  },
+  {
+   "tm": "78964",
+   "survives": "weakened",
+   "caseAgainst": "Catalogued as a prayer. 'God of our fathers, Abraham, Isaac and Jacob' is a fixed liturgical address found all over scripture and in Christian epitaphs, so no verse is identified; the Odes 8:1 label is an artefact. Biblical language, not a citation.",
+   "tests": [
+    "The three-patriarch phrase occurs in 4 documentary texts, the other 3 being Christian epitaphs, and 56 times in the reference texts",
+    "'ὁ θεὸς τῶν πατέρων' occurs in 5 papyri, 2 of them (TM 128923, 65221) hymn or doxology texts"
+   ]
+  },
+  {
+   "tm": "33599",
+   "survives": "weakened",
+   "caseAgainst": "Not a quotation. The verb differs (εἰδώς, not ἀκούων), πίστιν is replaced by θεοσέβειαν, and the object is 'us', not the Lord Jesus. '[quality] which you have towards X' is a politeness idiom centuries older than Paul. What is left is the opening 'σου τὴν ἀγάπην καὶ τὴν'. A reminiscence of Phlm 5 is reasonable but unprovable.",
+   "tests": [
+    "'ἣν ἔχεις πρὸς' occurs in 9 documents, 7 dated before AD 250, 5 of them Ptolemaic petitions with ὁσιότητα or εὐσέβειαν",
+    "'σου τὴν ἀγάπην' occurs in no other papyrus and in the reference texts only at Phlm 5, which is the best evidence for the lead"
+   ]
+  },
+  {
+   "tm": "341737",
+   "survives": "yes",
+   "caseAgainst": "Already labelled as a psalm in the catalogue and also in the literary database. It is a writing exercise, and the reference is wrong: the source is Ps 109(110):1, not Acts 2:34, which itself quotes the psalm. The program reports the first tied text it reads.",
+   "tests": [
+    "The phrase occurs in 14 reference passages including Ps 109:1",
+    "A second exercise, TM 62681, has the same line",
+    "The last word κάθου is 60 per cent preserved"
+   ]
+  },
+  {
+   "tm": "36021",
+   "survives": "yes",
+   "caseAgainst": "The catalogue title is 'Private letter with Pauline quotations', so nothing is new. The quotation is sound.",
+   "tests": [
+    "'ὑμεῖς δὲ φρόνιμοι' occurs nowhere else in the papyri; only 1 Cor 4:10 in the reference texts",
+    "The same letter also uses 1 Cor 1:27 (τὰ μωρὰ ἐξελέξατο ὁ θεός), which the program did not report"
+   ]
+  },
+  {
+   "tm": "220289",
+   "survives": "yes",
+   "caseAgainst": "Already labelled a school exercise with a biblical citation. The line stands among Menander sentences, so it is a copied maxim, not evidence of gospel reading.",
+   "tests": [
+    "'οὐκ οἴδατε τὴν ἡμέραν' occurs once in the papyri and once in the reference texts (Matt 25:13)",
+    "All 7 matched words preserved"
+   ]
+  },
+  {
+   "tm": "39851",
+   "survives": "weakened",
+   "caseAgainst": "A legal formula: the will is to be valid 'before every magistracy and authority'. Notaries wrote this in sales, loans and wills. Only the added 'καὶ δυνάμεως' goes beyond it. A scribal echo of Eph 1:21 is possible, a quotation is not shown.",
+   "tests": [
+    "'πάσης ἀρχῆς καὶ ἐξουσίας' occurs in 15 papyri, 14 documentary, AD 428 onward, in legal contexts",
+    "The third term occurs in one other papyrus, a liturgical text (TM 65239). P.Cair.Masp. 2 67151 instead adds 'καὶ θρόνου καὶ κυριότητος', so notaries did embroider the formula with such words"
+   ]
+  },
+  {
+   "tm": "32660",
+   "survives": "yes",
+   "caseAgainst": "No surviving case against it: the letter introduces the words as what 'the thrice-blessed apostle proclaims'. For that reason it is a declared quotation, not something hidden. The program matched only half; 'redeeming the time' is also there in changed order.",
+   "tests": [
+    "'αἱ ἡμέραι πονηραί' occurs once in the papyri",
+    "All 5 matched words preserved"
+   ]
+  },
+  {
+   "tm": "37198",
+   "survives": "yes",
+   "caseAgainst": "The sheet is damaged and the hymn words have no syntactic link to the property exchange, so they may be a pious heading, a separate text or a pen trial and not part of the contract. The source is the Benedicite as sung (Dan 3:73 / Odes), so this shows liturgy, not Bible reading. The wording itself is distinctive.",
+   "tests": [
+    "'ἀστραπαὶ καὶ νεφέλαι' occurs in no other papyrus; in the reference texts only in the two Daniel versions and the Odes",
+    "εὐλογεῖτε occurs in only 4 papyri; twice in the surviving lines here"
+   ]
+  },
+  {
+   "tm": "16855",
+   "survives": "weakened",
+   "caseAgainst": "A stock divine epithet, present in several psalms and Sirach, and common in prayer. The writer uses it as a description, plays on it, and later has 'μακρόθυμος καὶ ἐλεήμων'. Scriptural idiom is certain, Ps 85:15 as the source is not.",
+   "tests": [
+    "'οἰκτίρμων καὶ ἐλεήμων' occurs at Pss 85:15, 102:8, 144:8 and Sir 2:11",
+    "The only other papyrus with it is a psalm codex (TM 61945)"
+   ]
+  },
+  {
+   "tm": "18004",
+   "survives": "yes",
+   "caseAgainst": "Most of the verse is the editor's: 'may the Lord grant mercy to the house of Onesi-' and 'refreshed me' were filled in from 2 Timothy. Only '-φόρου οἴκῳ, ὅτι πολλάκις' is on the papyrus, so the published score is partly circular. Those surviving words still fit 2 Tim 1:16 and nothing else found. The text has long been in the standard collection of Christian letters (Naldini 75). Any public wording must show the brackets.",
+   "tests": [
+    "Restored share 0.68; 3 matched words fully preserved and half of the name",
+    "The half-restored name is scored as if whole. Counting only fully preserved words the score falls from 54.8 to 34.6, under the program's own cut-off of 45",
+    "'οἴκῳ ὅτι πολλάκις' occurs in no other papyrus"
+   ]
+  },
+  {
+   "tm": "32935",
+   "survives": "weakened",
+   "caseAgainst": "'Χριστοῦ μετὰ πάντων ὑμῶν' is entirely restored, so the ending that would separate 2 Thess 3:18 from the other Pauline benedictions is the editor's choice. What survives is 'the grace of our Lord Jesus', a standard Christian closing. A Pauline-type benediction survives; a verse reference does not.",
+   "tests": [
+    "4 of 10 matched words are restored in full",
+    "'ἡ χάρις τοῦ κυρίου ἡμῶν' occurs in one other papyrus, P.Benaki 5, which continues with 'τοῦ πνεύματος ὑμῶν'"
+   ]
+  },
+  {
+   "tm": "372070",
+   "survives": "no",
+   "caseAgainst": "A racing curse calling on 'the god of gods' and Osiris. 'I adjure you by the god' is the generic formula of adjuration, used in Matthew because it was the formula. The program stops before the words that show the difference (Matthew: 'the living God').",
+   "tests": [
+    "TM 63028 (AD 276-325, Egyptian magic) has 'ἐξορκίζω σε κατὰ τοῦ ἁγίου ὀνόματος τοῦ δαίμονος'",
+    "The spell itself repeats ἐξορκίζω σε with other names",
+    "'ὁρκίζω σε κατά' occurs in 2 more amulets"
+   ]
+  },
+  {
+   "tm": "39105",
+   "survives": "no",
+   "caseAgainst": "An official's polite remark, 'knowing the affection which Kyris has towards ...'. The match ends on the article ὁ, before a man's name instead of God. Every word is common and the grammar forces the order.",
+   "tests": [
+    "'ἣν ἔχει ὁ' also occurs in a contract register (TM 26054) about a dowry",
+    "'ἣν ἔχει' occurs in 37 papyri, from 257 BC on"
+   ]
+  },
+  {
+   "tm": "749353",
+   "survives": "no",
+   "caseAgainst": "As a match to Ps 45:11 it fails. The writer speaks of himself as 'I am God, crucified, begotten, unbegotten'; the psalm has none of that. 'I am God' is a self-declaration also found in magic. The letter explicitly cites 'scriptures' and Jeremiah, but not through these words. It deserves attention for its content, not for this match.",
+   "tests": [
+    "'ἐγώ εἰμι ὁ θεός' occurs 34 times in the reference texts and in a pagan-type magical text, TM 64170",
+    "An encoder's note in the source record calls lines 10-11 a quotation running to ἀγέννητος, which is not the psalm's wording"
+   ]
+  },
+  {
+   "tm": "244019",
+   "survives": "weakened",
+   "caseAgainst": "'And he said to them, Listen to me' is bare narrative Greek; Judges 9:7 has no connection. The next words, 'and I teach you', are closer to Ps 33:12 ('listen to me; I will teach you the fear of the Lord'), which the program missed because the wording differs. At most biblical style in a church letter.",
+   "tests": [
+    "'ἀκούσατέ μου' occurs 44 times in the reference texts, 'καὶ εἶπεν αὐτοῖς' 124 times",
+    "TM 128586, a psalter, preserves the Ps 33:12 parallel"
+   ]
+  },
+  {
+   "tm": "33603",
+   "survives": "no",
+   "caseAgainst": "The match ignores syntax. In Acts 'you' is the object of 'appointed'; here it is a wish that the Holy Spirit clothe you. What remains is 'the Holy Spirit', the commonest phrase in Christian Greek, next to a pronoun. If there is an echo it is of 'clothed with power' (Luke 24:49), not Acts 20:28.",
+   "tests": [
+    "'τὸ πνεῦμα τὸ ἅγιον' occurs in 13 papyri and 127 times in the reference texts",
+    "'ἐνδύσῃ ὑμᾶς' occurs only here"
+   ]
+  },
+  {
+   "tm": "102801",
+   "survives": "yes",
+   "caseAgainst": "The words of Col 2:9 are intact, but they sit in a composed prayer around the Sanctus, so the source may be liturgy. The date shown is wrong by 400 years: the inscription ends 'indiction 3, Diocletian 451', which is AD 735, not 335. An amateur page that called this a fourth-century witness would be badly mistaken. It is an inscription, not a papyrus.",
+   "tests": [
+    "The corpus encodes the year as 451 of Diocletian; 284 + 451 = 735",
+    "735 is a third indiction; 335 is not (it would be the eighth)",
+    "The corpus date itself is marked '335 (?)', low certainty",
+    "'πλήρωμα τῆς θεότητος' occurs in no other papyrus"
+   ]
+  },
+  {
+   "tm": "370029",
+   "survives": "no",
+   "caseAgainst": "A Nubian copy of a eucharistic prayer. 'Who made heaven and what is in it, earth and what is in it' is the fixed creation clause of that prayer. Rev 10:6 is an accident of which text has nearest word order, and the match drops words to reach it. The copy is medieval.",
+   "tests": [
+    "TM 65198 (AD 500-699), tagged as an anaphora, has the same clause 'τῷ ποιήσαντι τὸν οὐρανὸν καὶ τὰ ἐν τῷ οὐρανῷ, γῆν καὶ'",
+    "Dated 900-1099"
+   ]
+  },
+  {
+   "tm": "64926",
+   "survives": "no",
+   "caseAgainst": "Catalogued as liturgy, probably the anaphora of Mark or Cyril. The matched words are only the title 'our Lord and Saviour Jesus Christ'. The passage named is a sentence of Eusebius' own narrative, not a text being cited.",
+   "tests": [
+    "The full title occurs in 6 papyri, all 6 liturgical or prayer texts",
+    "9 passages of Eusebius and Origen have it, so the reference is arbitrary",
+    "The text finds no hit at all in the Bible or Apostolic Fathers"
+   ]
+  },
+  {
+   "tm": "370041",
+   "survives": "no",
+   "caseAgainst": "A Nubian eucharistic prayer. The match is 'all things in' plus 'and the things on the earth', stitched together across a gap, and the text actually differs from Eph 1:10 ('in heaven', not 'in Christ'). The dates conflict in the source record (900-1099 in the attribute, 1000-1399 in the label). The same text has an institution narrative that is a far better parallel.",
+   "tests": [
+    "'καὶ τὰ ἐπὶ τῆς γῆς' occurs 19 times in the reference texts",
+    "'τὰ πάντα ἐν' occurs in P.Yadin 1 26 (AD 131, a Jewish family lawsuit) and a Herculaneum philosophy roll"
+   ]
+  }
+ ],
+ "grades": [
+  {
+   "pair": 2,
+   "group": "P038",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Same village, father, grandfather and mother (Tekiasis), within ten years. Separate receipts."
+  },
+  {
+   "pair": 4,
+   "group": "P043",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "No mother in the first text. The man of 139 is already one of the elder priests; the man of 164 pays a priestly admission fee, which suits a new priest. That points towards two men."
+  },
+  {
+   "pair": 6,
+   "group": "P047",
+   "grade": "different",
+   "sameTextTwice": false,
+   "why": "One is a Theadelphia taxpayer whose mother is Tano…; the other is 'from the village of Tebtynis'. Common names, different villages."
+  },
+  {
+   "pair": 8,
+   "group": "P001",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Sambathion also called Jesus, son of Papias: tax receipts from Apollonopolis with the same rare double name, father and place, a few years apart. Different tax years, so not duplicates."
+  },
+  {
+   "pair": 10,
+   "group": "P089",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Two tax rolls of one village a few years apart, same three names; the damaged mother's name (…ιεθε…) is compatible with Tapetheus."
+  },
+  {
+   "pair": 12,
+   "group": "P047",
+   "grade": "different",
+   "sameTextTwice": false,
+   "why": "Mothers contradict: Tano… at Theadelphia against P… at Tebtynis."
+  },
+  {
+   "pair": 14,
+   "group": "P001",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Sambathion also called Jesus, son of Papias: tax receipts from Apollonopolis with the same rare double name, father and place, a few years apart. Different tax years, so not duplicates."
+  },
+  {
+   "pair": 16,
+   "group": "P001",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Sambathion also called Jesus, son of Papias: tax receipts from Apollonopolis with the same rare double name, father and place, a few years apart. Different tax years, so not duplicates."
+  },
+  {
+   "pair": 18,
+   "group": "P004",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Eponychos also called Apathes, son of Herakles, paying tax in the Charax quarter of Thebes; part of a long run of receipts AD 112-150."
+  },
+  {
+   "pair": 20,
+   "group": "P110",
+   "grade": "probable",
+   "sameTextTwice": false,
+   "why": "Same three names in one village. The ages fit only tightly: 30 in AD 159 means about 20 in 149, with a child of two. Mother and priestly tribe appear in one text only."
+  },
+  {
+   "pair": 22,
+   "group": "P037",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "Stotoetis son of Stotoetis grandson of Stotoetis was several men in this village at once (ages 35 in AD 144, 42 in 151, 31 around 150, 37 in 169, 30 in 166). A camel buyer and a priest buying land; no age, mother or scar to link them."
+  },
+  {
+   "pair": 24,
+   "group": "P044",
+   "grade": "probable",
+   "sameTextTwice": false,
+   "why": "Rare combination of names ten years apart, but one is paid through the metropolis and the other is tied to Boubastos, and the mother appears only once."
+  },
+  {
+   "pair": 26,
+   "group": "P068",
+   "grade": "different",
+   "sameTextTwice": false,
+   "why": "Mothers contradict (Helene against Tapetheus) and so do villages (Theadelphia against Karanis)."
+  },
+  {
+   "pair": 28,
+   "group": "P048",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Same father, grandfather, mother (Apollonous daughter of Philippos) and tax district. Separate receipts."
+  },
+  {
+   "pair": 30,
+   "group": "P019",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Same alias, father and mother (Sparte) at Hermopolis."
+  },
+  {
+   "pair": 32,
+   "group": "P037",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "Stotoetis son of Stotoetis grandson of Stotoetis was several men in this village at once (ages 35 in AD 144, 42 in 151, 31 around 150, 37 in 169, 30 in 166). A priest with a son to circumcise and a camel owner; nothing links them."
+  },
+  {
+   "pair": 34,
+   "group": "P078",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Two Theadelphia tax rolls a few years apart; father, grandfather and mother all agree. In 62 Herakles/Heraklas is a spelling variant."
+  },
+  {
+   "pair": 36,
+   "group": "P040",
+   "grade": "same",
+   "sameTextTwice": true,
+   "why": "The same census return of Hatres, same day and household, addressed to different officials. One declaration in several copies."
+  },
+  {
+   "pair": 38,
+   "group": "P047",
+   "grade": "probable",
+   "sameTextTwice": false,
+   "why": "Same three names and same village (Tebtynis), but one text is dated only to the second century and the lease gives no mother."
+  },
+  {
+   "pair": 40,
+   "group": "P001",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Sambathion also called Jesus, son of Papias: tax receipts from Apollonopolis with the same rare double name, father and place, a few years apart. Different tax years, so not duplicates."
+  },
+  {
+   "pair": 42,
+   "group": "P037",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "Stotoetis son of Stotoetis grandson of Stotoetis was several men in this village at once (ages 35 in AD 144, 42 in 151, 31 around 150, 37 in 169, 30 in 166). A camel buyer in 159 and a priest of the first tribe who died in 178; nothing links them."
+  },
+  {
+   "pair": 44,
+   "group": "P001",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Sambathion also called Jesus, son of Papias: tax receipts from Apollonopolis with the same rare double name, father and place, a few years apart. Different tax years, so not duplicates."
+  },
+  {
+   "pair": 46,
+   "group": "P034",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Eudaimonis also called Tetes, daughter of Eudaimon, beside the same relation Demetria daughter of Hermaios in both. Both pieces come from the P.Flor. 388 b/c group but are different accounts with different dates."
+  },
+  {
+   "pair": 48,
+   "group": "P053",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Two Theadelphia tax rolls a few years apart; father, grandfather and mother all agree. In 62 Herakles/Heraklas is a spelling variant."
+  },
+  {
+   "pair": 50,
+   "group": "P038",
+   "grade": "probable",
+   "sameTextTwice": false,
+   "why": "Same village and names, but one text is a loosely dated shipping note (AD 101-200) with no mother. Its 'year 3' would fit AD 162/3."
+  },
+  {
+   "pair": 52,
+   "group": "P121",
+   "grade": "different",
+   "sameTextTwice": false,
+   "why": "Mothers contradict: Apollon… against Sambous."
+  },
+  {
+   "pair": 54,
+   "group": "P037",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "Stotoetis son of Stotoetis grandson of Stotoetis was several men in this village at once (ages 35 in AD 144, 42 in 151, 31 around 150, 37 in 169, 30 in 166). A camel owner in 141 and an elder of the priests in 149; nothing links them."
+  },
+  {
+   "pair": 56,
+   "group": "P038",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Same village, father, grandfather and mother (Tekiasis), within ten years. Separate receipts."
+  },
+  {
+   "pair": 58,
+   "group": "P037",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "Stotoetis son of Stotoetis grandson of Stotoetis was several men in this village at once (ages 35 in AD 144, 42 in 151, 31 around 150, 37 in 169, 30 in 166). A camel buyer in 141 and a priest in 163/4; nothing links them."
+  },
+  {
+   "pair": 60,
+   "group": "P135",
+   "grade": "same",
+   "sameTextTwice": true,
+   "why": "Two copies of one land sale; each catalogue entry names the other as its duplicate."
+  },
+  {
+   "pair": 62,
+   "group": "P051",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Two Theadelphia tax rolls a few years apart; father, grandfather and mother all agree. In 62 Herakles/Heraklas is a spelling variant."
+  },
+  {
+   "pair": 64,
+   "group": "P041",
+   "grade": "different",
+   "sameTextTwice": false,
+   "why": "Mothers contradict: Th… against Stotoetis."
+  },
+  {
+   "pair": 66,
+   "group": "P090",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "The grandfather is Glaukios in one text and Glaukos in the other, which the program folds into one name. Same village, but no mother in the second text."
+  },
+  {
+   "pair": 68,
+   "group": "P004",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Eponychos also called Apathes, son of Herakles, paying tax in the Charax quarter of Thebes; part of a long run of receipts AD 112-150."
+  },
+  {
+   "pair": 70,
+   "group": "P037",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "Stotoetis son of Stotoetis grandson of Stotoetis was several men in this village at once (ages 35 in AD 144, 42 in 151, 31 around 150, 37 in 169, 30 in 166). The first text is a bare list with a broken mother's name, loosely dated and catalogued under Karanis (?)."
+  },
+  {
+   "pair": 72,
+   "group": "P042",
+   "grade": "probable",
+   "sameTextTwice": false,
+   "why": "Same village, same three names, seven years apart; the mother is given only once."
+  },
+  {
+   "pair": 74,
+   "group": "P038",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Same village, father, grandfather and mother (Tekiasis), within ten years. Separate receipts."
+  },
+  {
+   "pair": 76,
+   "group": "P028",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "A very common name and alias. One is a witness at Tebtynis, the other a citizen of Antinoopolis from the same province whose father has an alias missing from the first text."
+  },
+  {
+   "pair": 78,
+   "group": "P072",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Two Theadelphia tax rolls, one or two years apart, same three names. The mother is Tephorsais in one and Tephoras in the other, but the serial numbers (14 and 13) follow the small offset seen for the other shared taxpayers (35/33, 21/20, 51/49)."
+  },
+  {
+   "pair": 80,
+   "group": "P099",
+   "grade": "different",
+   "sameTextTwice": false,
+   "why": "Mothers contradict: Tapheros against Taptosiris. The Karanis roll also has a second homonym whose mother is Tapsais, so there were at least three such men."
+  },
+  {
+   "pair": 82,
+   "group": "P002",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Didyme also called Matrona, daughter of Asklepiades, landholder at Theadelphia, one year apart; further texts from AD 147 to 166 agree."
+  },
+  {
+   "pair": 84,
+   "group": "P040",
+   "grade": "same",
+   "sameTextTwice": true,
+   "why": "The same census return of Hatres in another copy, addressed to the village secretary. One declaration in several copies."
+  },
+  {
+   "pair": 86,
+   "group": "P037",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "Stotoetis son of Stotoetis grandson of Stotoetis was several men in this village at once (ages 35 in AD 144, 42 in 151, 31 around 150, 37 in 169, 30 in 166). The mother's name survives only as a few letters in one text and is absent in the other."
+  },
+  {
+   "pair": 88,
+   "group": "P065",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Two Theadelphia tax rolls a few years apart; father, grandfather and mother all agree. In 62 Herakles/Heraklas is a spelling variant."
+  },
+  {
+   "pair": 90,
+   "group": "P104",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "Petesouchos three times over is very common in the Arsinoite nome. The list has no village or exact date, and its mother's name is lost."
+  },
+  {
+   "pair": 92,
+   "group": "P001",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Sambathion also called Jesus, son of Papias: tax receipts from Apollonopolis with the same rare double name, father and place, a few years apart. Different tax years, so not duplicates."
+  },
+  {
+   "pair": 94,
+   "group": "P108",
+   "grade": "probable",
+   "sameTextTwice": false,
+   "why": "The man of the contract is 'from Theadelphia', where the tax roll lists the same three names twelve years earlier; aged 50, so an adult in both. The mother is given only once."
+  },
+  {
+   "pair": 96,
+   "group": "P048",
+   "grade": "same",
+   "sameTextTwice": false,
+   "why": "Same father, grandfather, mother (Apollonous daughter of Philippos) and tax district. Separate receipts."
+  },
+  {
+   "pair": 98,
+   "group": "P037",
+   "grade": "uncertain",
+   "sameTextTwice": false,
+   "why": "Stotoetis son of Stotoetis grandson of Stotoetis was several men in this village at once (ages 35 in AD 144, 42 in 151, 31 around 150, 37 in 169, 30 in 166). A camel owner in 141 and a priest dealing with his sisters in 151; nothing links them."
+  },
+  {
+   "pair": 100,
+   "group": "P037",
+   "grade": "different",
+   "sameTextTwice": false,
+   "why": "Ages contradict: 42 in AD 151 would be about 60 in AD 166-169, but the second man is 37. Scars differ too (right forearm against left wrist)."
+  }
+ ],
+ "method": [
+  {
+   "issue": "At the lower cut-off (45) the matches as a group are not above chance by the project's own BC control.",
+   "severity": "high",
+   "evidence": "matches.json: 37 found, 34.2 expected from BC documents, 13.6 from Josephus. The BC figure rests on 14 hits, so its 95% Poisson range is about 19 to 57; the Josephus figure rests on 9 hits (about 6 to 26). Observed 37 lies inside the BC range. The 30 matches scoring 45 to 60 include 'the wheat and the barley' and 'my mother and my brothers'.",
+   "fix": "Do not publish tier B as 'matches'. Treat it as a reading list, and show only items a person has confirmed, each with its reason."
+  },
+  {
+   "issue": "'Chance 0.0' at the upper cut-off (60) is an absence of events in a small control, not a zero rate.",
+   "severity": "high",
+   "evidence": "Zero BC hits, scaled by 2.44, is compatible with up to about 7 expected hits (95%, rule of three); zero Josephus hits, scaled by 1.51, with up to about 4.5. The script finds 7. An unused control, 20,245 documents of AD 1-249 (1.50M words, closer in date and language), gives 11 hits at 45 and 2 at 60, or 12.5 and 2.3 after scaling. Those two are a calendar date (64.7) and a family greeting (63.2).",
+   "fix": "Report the raw control counts with an interval, add the AD 1-249 control, and never print 0.0 as the chance level. The individual tier A texts are convincing because of their wording, not because of this statistic."
+  },
+  {
+   "issue": "The controls measure accidental overlap, not shared Christian formula, which is the main rival explanation.",
+   "severity": "high",
+   "evidence": "BC documents contain no Christian vocabulary, so they cannot produce benedictions, 'God of Abraham', or doxologies by habit. When a real shared formula exists the score does not stop it: BC documents against Josephus give 27 hits at 45 and 7 at 60 (up to 70.8), nearly all letter-opening or royal formulas. In this sample 7 of 22 leads fail and 6 are weakened mostly because the phrase is formulaic.",
+   "fix": "Test each phrase against late Christian letters, liturgy and legal texts, and label results 'quotation', 'biblical phrase' or 'formula'. A useful control is Christian documents matched to Christian prose that no letter-writer is likely to have quoted."
+  },
+  {
+   "issue": "Scaling Josephus linearly by corpus size is not sound.",
+   "severity": "medium",
+   "evidence": "On the same BC documents the Bible set gives 14 hits and Josephus gives 27, or 40.9 after the 1.51 scaling, so the scaled figure is wrong by a factor of about three there. On the late documents it gives 13.6 against 34.2 from the BC control. Rates depend on register and quoted documents (Josephus embeds letters and decrees), not only on length.",
+   "fix": "Use several comparison prose works, each cut to equal length, and give the spread. Call it a rough check, not an expectation."
+  },
+  {
+   "issue": "Scaling BC documents by words is acceptable arithmetic but the populations differ, and the controls overlap in copies.",
+   "severity": "medium",
+   "evidence": "Hits need runs of 5 words (or 4 plus others), so rates depend on text length, genre and breakage, not words alone. The late set is defined by end date 250-800, so 2,271 of 24,851 documents begin before AD 200 and 1,316 have ranges wider than 200 years. The documentary set also holds 320 repeat Trismegistos numbers.",
+   "fix": "Match controls on genre and length, count one record per text, and require the start date, not only the end date, to fall in the period."
+  },
+  {
+   "issue": "The score counts half-restored words as fully preserved.",
+   "severity": "high",
+   "evidence": "summary() reports 'score' as preserved evidence, but run() adds the whole rarity of any word with preserved share >= 0.5. SB 5 7872 (TM 18004) scores 54.8 because Ὀνησιφόρου, exactly half restored by the editor from the verse, counts in full. Counting only intact words gives 34.6. Weighting each word by its preserved share drops 9 of the 37 documentary matches below 45, including TM 244072, 244079, 69769 and 141653.",
+   "fix": "Multiply each word's rarity by its preserved share, or require full preservation, and show brackets in the public text."
+  },
+  {
+   "issue": "Restored words still help a match qualify and choose which verse is reported.",
+   "severity": "medium",
+   "evidence": "The five-word seed rule and the chain run over restored words as well. For TM 32935 the words that would decide between benedictions are restored in full, yet a single verse, 2 Thess 3:18, is reported.",
+   "fix": "Require the seed run to consist of preserved words, and list all references tied on preserved words."
+  },
+  {
+   "issue": "The verse shown is often arbitrary.",
+   "severity": "medium",
+   "evidence": "Ties go to the first text read. A psalm exercise is labelled Acts 2:34 instead of Ps 109:1; the Benedicite is labelled Odes; a church letter is labelled Judges 9:7; a liturgical title is labelled as Eusebius' own narrative.",
+   "fix": "Report every tied passage and prefer the source over later quotations of it."
+  },
+  {
+   "issue": "The literary matches have no control, and many are pagan classics.",
+   "severity": "high",
+   "evidence": "131 of the 168 matches are literary and no chance figure covers them. 46 of the 131 are catalogued as classical. Papyri of Homer and Plato match Eusebius and Origen only because those authors quote Homer and Plato (for example TM 62649, Plato's Phaedo, 3rd century BC, score 981; TM 61122, Iliad).",
+   "fix": "Drop texts dated before Christianity and those tagged classical, or describe the match as 'same passage quoted by a church father'."
+  },
+  {
+   "issue": "The recovery rate shown is not a rate for quotations in letters.",
+   "severity": "medium",
+   "evidence": "84 of 86 comes from actual Bible manuscripts with a median of 97 words. In a simulation of undamaged, exact New Testament wording, 5-word quotations pass 60 only 31% of the time and 4-word ones never qualify. A changed word, as in most real allusions, breaks the run.",
+   "fix": "Say that the test recovers copied Bible pages. Add a test with short, damaged and altered quotations. Do not infer that unlisted papyri contain no scripture."
+  },
+  {
+   "issue": "Rarity is added up as if words were independent.",
+   "severity": "medium",
+   "evidence": "The score is a sum of single-word log frequencies, so fixed expressions gain full credit for each word. 'Every magistracy and authority and power' scores 60 although 14 documents share its first four words.",
+   "fix": "Score by how often the whole phrase occurs outside scripture; phrase counts in the papyri decided most cases in this review."
+  },
+  {
+   "issue": "The filter for common phrases works on three-word pieces and only up to 10 documents.",
+   "severity": "low",
+   "evidence": "Without the cap, tier A rises from 7 to 30 and the total from 37 to 131, nearly all of them 'Father, Son and Holy Spirit'. So results depend strongly on this setting, while 'πάσης ἀρχῆς καὶ ἐξουσίας' (15 documents) still leaks through on its rarer last piece. The recovery test runs with the cap off, but here that made no difference (84 and 81 either way).",
+   "fix": "State the setting, apply the cap to the whole matched phrase, and run the recovery test with the same setting as the search."
+  },
+  {
+   "issue": "Catalogue dates are trusted without checks.",
+   "severity": "high",
+   "evidence": "TM 102801 is shown as AD 335 but is dated in its own text to Diocletian 451, indiction 3, which is AD 735. TM 370041 has 900-1099 in one field and 1000-1399 in another.",
+   "fix": "Correct TM 102801 before publication, show 'uncertain' where the source marks low certainty, and check any early date by hand."
+  },
+  {
+   "issue": "Texts already labelled biblical slip past the label check or are counted as finds.",
+   "severity": "medium",
+   "evidence": "The flag does not catch 'Christian Amulet' (P.Oxy. 8 1151, the top hit) or 'Gebet'. The found count of 37 includes 4 flagged items, and 'found' is compared with chance without removing them.",
+   "fix": "Separate 'already identified by the editors' from 'not labelled in the catalogue', and say that a missing label does not mean the editor missed it. The printed commentaries were not checked."
+  },
+  {
+   "issue": "people.py ignores contradicting evidence.",
+   "severity": "high",
+   "evidence": "It never compares mothers, ages, villages or scars. In this sample 5 pairs name clearly different mothers, 1 has impossible ages and 1 has a different stated village.",
+   "fix": "Extract the mother's name after μητρός and the stated age and village; reject contradictions and rank agreement on the mother highest."
+  },
+  {
+   "issue": "people.py has no measure of name rarity, although its description says 'rare name'.",
+   "severity": "high",
+   "evidence": "Nothing in the code tests rarity. Stotoetis son of Stotoetis grandson of Stotoetis alone supplies 105 of the 578 possible pairs (18%), and none of its 9 sampled pairs can be confirmed. It was several men. In 40 of 264 groups the man has his grandfather's name.",
+   "fix": "Weight by name frequency in the village and drop groups in which all three names are the same or very common."
+  },
+  {
+   "issue": "Copies of one document are counted as a person found in several documents.",
+   "severity": "medium",
+   "evidence": "3 of the 50 pairs: two census returns of Hatres and one land sale whose catalogue entry says 'Duplikat'.",
+   "fix": "Use the catalogue's duplicate notes and compare the texts before counting."
+  },
+  {
+   "issue": "The 40-year limit uses the middle of the date range, and name endings are cut aggressively.",
+   "severity": "medium",
+   "evidence": "A text dated 101-200 is treated as AD 150; 28 of 264 groups contain a document with a range over 40 years. The ending-cutter merges Glaukios with Glaukos.",
+   "fix": "Require overlap within 40 years at the outer dates, or mark as undated. Show the spellings when they differ."
+  },
+  {
+   "issue": "Pair-level accuracy overstates independent evidence.",
+   "severity": "medium",
+   "evidence": "The 50 pairs come from only 29 groups; 6 are the same man, Sambathion-Jesus, and 9 are one ambiguous name. Rates should be given per group as well.",
+   "fix": "Sample groups, not pairs, or give intervals that allow for clustering."
+  },
+  {
+   "issue": "Public wording.",
+   "severity": "high",
+   "evidence": "The defensible claim is about individual, hand-checked texts. The statistics support neither 'N new quotations found' nor a stated false-match rate.",
+   "fix": "Suggested wording: 'A program compared about 25,000 everyday papyri with the Greek Bible and flagged 37. By its own controls many of these are ordinary phrases. We read them and list the ones where the wording is distinctive. Most were already known to their editors, and words in brackets are modern restorations. A match shows shared wording. It does not prove the writer had read that book.' For people: 'probably the same person', with the evidence for each, never a bare count."
+  }
+ ]
+}

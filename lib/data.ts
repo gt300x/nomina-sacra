@@ -1,5 +1,6 @@
 import raw from "@/data/texts.json";
 import draftsRaw from "@/data/drafts.json";
+import iipRaw from "@/data/inscriptions.json";
 
 export type Draft = { title: string; english: string; note: string; confidence: "high" | "medium" | "low" };
 type Raw = {
@@ -13,10 +14,11 @@ import { CATEGORY_LABELS as CATEGORIES } from "@/lib/labels";
 export { CATEGORIES };
 export type Category = keyof typeof CATEGORIES;
 
+export type Lang = "grc" | "cop" | "he" | "arc";
 export type Text = {
   id: string; ref: string; title: string; catalogue: string; cat: Category; place: string; year: number;
-  date: string; text: string; coptic: boolean; formula: boolean; terms: string[]; source: string;
-  openEnglish: string; openLangs: string[]; draft: Draft | null;
+  date: string; text: string; lang: Lang; formula: boolean; terms: string[]; source: string;
+  openEnglish: string; openLangs: string[]; draft: Draft | null; origin: "papyri" | "iip"; also: string[];
 };
 export type Row = Pick<Text, "id" | "ref" | "title" | "cat" | "place" | "year" | "date"> & { status: "draft" | "open" | "none" };
 
@@ -46,7 +48,7 @@ function place(s: string) {
 }
 
 const yr = (n: number) => (n < 0 ? `${-n} BCE` : `${n} CE`);
-function dateText(t: Raw) {
+function dateText(t: Pick<Raw, "lo" | "hi">) {
   if (t.lo === null && t.hi === null) return "Undated";
   const lo = t.lo ?? t.hi!, hi = t.hi ?? lo;
   if (lo === hi) return yr(lo);
@@ -65,10 +67,10 @@ function reference(t: Raw) {
 const GENERIC = /^(keine?r?|\(?ohne titel\)?|TM \d+|Letter|Brief)?$/i;
 const FALLBACK: Record<Category, string> = {
   name: "Record naming a Jesus", notice: "Record mentioning Christians", scripture: "Scripture fragment",
-  prayer: "Prayer or religious text", charm: "Charm or amulet", letter: "Letter", legal: "Contract or record",
+  prayer: "Prayer or religious text", charm: "Charm or amulet", letter: "Letter", legal: "Contract or record", inscription: "Inscription",
 };
 
-export const texts: Text[] = (raw.texts as unknown as Raw[]).map((t) => {
+const papyri: Text[] = (raw.texts as unknown as Raw[]).map((t) => {
   const cat = category(t);
   const catalogue = GENERIC.test(t.title) ? "" : t.title;
   const draft = drafts[t.tm] ?? null;
@@ -77,11 +79,26 @@ export const texts: Text[] = (raw.texts as unknown as Raw[]).map((t) => {
     id: t.tm, ref: reference(t), cat, catalogue, draft,
     title: draft?.title ?? (t.kind === "literary" && catalogue ? catalogue : `${FALLBACK[cat]}, ${place(t.place) === "Findspot unknown" ? "findspot unknown" : place(t.place)}`),
     place: place(t.place), year: Math.round((lo + (t.hi ?? lo)) / 2), date: dateText(t),
-    text: t.text, coptic: t.langs.includes("cop"), formula: t.formula, terms: t.terms,
+    text: t.text, lang: t.langs.includes("cop") ? "cop" : "grc", formula: t.formula, terms: t.terms,
     source: t.kind === "literary" ? `https://papyri.info/dclp/${t.tm}` : `https://papyri.info/hgv/${t.hgv[0] ?? t.tm}`,
-    openEnglish: t.en, openLangs: t.trLangs,
+    openEnglish: t.en, openLangs: t.trLangs, origin: "papyri", also: [],
   };
 });
+
+const IIP = "https://library.brown.edu/iip/viewinscr/";
+const TITLES: Record<string, string> = { jeru0300: "Miriam, daughter of Yeshua, son of Caiaphas" };
+const inscriptions: Text[] = iipRaw.texts.map((t) => {
+  const early = t.kinds.includes("jesus") && t.hi !== null && t.hi <= 135;
+  const names = early ? "naming a Jesus" : t.kinds.includes("christian") ? "mentioning Christians" : "invoking Christ";
+  const lo = t.lo ?? t.hi ?? 0;
+  return {
+    id: t.id, ref: `IIP ${t.id}`, cat: early ? "name" : "inscription", catalogue: t.title, draft: null,
+    title: TITLES[t.id] ?? `${t.object} ${names}, ${t.place || "findspot unknown"}`, place: t.place || "Findspot unknown",
+    year: Math.round((lo + (t.hi ?? lo)) / 2), date: dateText(t), text: t.text, lang: (["he", "arc"].includes(t.lang) ? t.lang : "grc") as Lang,
+    formula: false, terms: [], source: IIP + t.id, openEnglish: t.translation, openLangs: ["en"], origin: "iip", also: t.also,
+  };
+});
+export const texts: Text[] = [...papyri, ...inscriptions].sort((a, b) => a.year - b.year);
 
 export const byId = new Map(texts.map((t) => [t.id, t]));
 export const status = (t: Text): Row["status"] => (t.openLangs.length ? "open" : t.draft ? "draft" : "none");
@@ -89,6 +106,6 @@ export const rows: Row[] = texts.map((t) => ({
   id: t.id, ref: t.ref, title: t.title, cat: t.cat, place: t.place, year: t.year, date: t.date, status: status(t),
 }));
 export const stats = {
-  scanned: raw.withText, found: texts.length, drafts: texts.filter((t) => t.draft).length,
+  scanned: raw.withText + iipRaw.searched, papyri: raw.withText, inscriptions: iipRaw.searched, found: texts.length, drafts: texts.filter((t) => t.draft).length,
   open: texts.filter((t) => t.openLangs.length).length, corpusDate: raw.corpusDate, commit: raw.commit,
 };
