@@ -162,11 +162,9 @@ export const books = [
   { id: "womens-letters", case: "mother", title: "Women’s Letters from Ancient Egypt", by: "Roger Bagnall and Raffaella Cribiore, 2006", look: "Turn to page 326. Does it say anything about Paul or Philemon?" },
 ] as const;
 
-const ANSWERS = { case: ["yes", "no", "unsure"], book: ["mentions", "absent", "unsure"] };
-/** Is this a task we asked about, with an answer we offered? */
-export function validAnswer(task: string, answer: string) {
-  const [kind, id] = task.split(":");
-  if (kind === "case") return caseById.has(id) && ANSWERS.case.includes(answer);
-  if (kind === "book") return books.some((b) => b.id === id) && ANSWERS.book.includes(answer);
-  return false;
-}
+const TASKS = new Map<string, readonly string[]>([
+  ...cases.map((c) => [`case:${c.id}`, ["yes", "no", "unsure"]] as const),
+  ...books.map((b) => [`book:${b.id}`, ["mentions", "absent", "unsure"]] as const),
+]);
+/** Is this exactly a task we asked about, with an answer we offered? */
+export const validAnswer = (task: string, answer: string) => TASKS.get(task)?.includes(answer) ?? false;

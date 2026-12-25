@@ -22,7 +22,7 @@ export default function Page() {
         </section>
       ))}
       <section className="prose"><h2>What we keep</h2>
-        <p>We save your answer, your note, the time, and a random ID made by your browser so nobody counts twice. We don’t save your name, email or IP address, so please don’t put them in the note. Notes aren’t shown on the site.</p>
+        <p>We save your answer, your note, the time, and a random ID made by your browser so nobody counts twice. We don’t save your name, email or IP address, so please leave them out of the note. To stop spam, the server remembers your IP address in memory for about an hour. Notes aren’t shown on the site.</p>
         <p>Do you read Greek or Coptic? <Link href="/guide#help">You can help check translations</Link>.</p></section>
     </>
   );
