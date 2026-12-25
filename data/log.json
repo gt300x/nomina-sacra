@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-12-24",
+    "title": "You can work the cases now",
+    "body": "Eleven of our leads are now cases you can judge yourself. Seven already have an answer, so you can train your eye. Four are unsolved. We also list the books we couldn’t open, in case you can.",
+    "link": "/cases",
+    "linkLabel": "Pick a case"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "A match somebody else found first",
+    "body": "We compared literary papyri that have no named author with about 1,900 Greek works. One scrap, P.Oxy. 53 3703, closely follows a speech by Demosthenes. Another open project, seshat-papyrology, had already posted that on 7 December, so the credit is theirs.",
+    "link": "https://github.com/TheExotech/seshat-papyrology",
+    "linkLabel": "See their project"
+  },
+  {
+    "date": "2026-12-24",
     "title": "Christmas on papyrus",
     "body": "Four Greek hymns about the birth of Jesus, sung in Egypt between about 500 and 800. One is complete, written on a piece of broken pot, and you can see the photo. All four were already published. They now have draft translations here.",
     "link": "/christmas",

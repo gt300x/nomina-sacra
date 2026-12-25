@@ -1,74 +1,51 @@
+import Image from "next/image";
 import Link from "next/link";
-import { Timeline } from "@/components/Timeline";
-import { Transcription } from "@/components/Transcription";
-import { byId, rows, stats } from "@/lib/data";
-import { leadById } from "@/lib/leads";
+import { CaseWall, type Tile } from "@/components/CaseWall";
+import { FindMap } from "@/components/FindMap";
+import { Surprise } from "@/components/Surprise";
+import { cases } from "@/lib/cases";
+import { rows, stats } from "@/lib/data";
+import { leads } from "@/lib/leads";
 import log from "@/data/log.json";
 
-const RECEIPTS: [string, string, string][] = [
-  ["23269", "96", "Poll tax"], ["18281", "98", "Dike, bath, guard"], ["20005", "99", "Poll tax"], ["23272", "101", "Dike, bath"],
-  ["18282", "103", "Jewish tax"], ["18047", "104", "Poll tax"], ["79066", "108", "Poll tax"], ["23274", "110", "Jewish tax"],
-];
-const FEATURED = ["jeru0300", "20466", "97079", "16434", "32659", "32410"];
-
+const tile = (c: (typeof cases)[number]): Tile => ({ id: c.id, question: c.question, object: c.object, answer: c.answer, names: { yes: c.yes, no: c.no } });
 export default function Home() {
-  const hero = byId.get("23269")!;
   return (
     <>
-      <Link href="/christmas" className="banner"><strong>Christmas on papyrus</strong> <span>Read a hymn someone wrote on a broken pot about 1,400 years ago</span></Link>
       <section className="hero">
         <div>
-          <h1>In February of 96, a man called Jesus paid his poll tax.</h1>
-          <p className="lede">He lived in Edfu, in southern Egypt, and he is not Jesus of Nazareth. He is one of the real people who turn up when you search {stats.scanned.toLocaleString("en")} ancient texts for that name.</p>
-          <p>This project collects papyri and inscriptions that name Jesus, Christ or Christians, and works through the ones with no open translation.</p>
-          <p className="actions"><Link className="button" href="/texts">Browse {stats.found} texts</Link><Link href="/guide">How to read them</Link></p>
+          <h1>Someone wrote a Christmas hymn on a broken pot</h1>
+          <p className="lede">It was found near Thebes in Egypt, and it’s about 1,400 years old. All nineteen lines survive, down to the spelling mistakes.</p>
+          <p className="words">“Mary, Mother of God, the ever-virgin, has given birth today, for us, to Emmanuel, God and man.”</p>
+          <p className="actions"><Link className="button" href="/christmas">Look closer</Link><Link href="/cases">Or solve a case</Link></p>
         </div>
-        <Link href="/texts/23269" className="receipt">
-          <Transcription text={hero.text} />
-          <p className="eng">{hero.draft!.english}</p>
-          <span className="cap">Tax receipt, 20 February 96. Draft translation.</span>
-        </Link>
+        <figure><Image src="/pot.webp" width={810} height={1273} priority sizes="(max-width:820px) 90vw, 440px" alt="A pointed piece of reddish pottery with nineteen lines of Greek in black ink" />
+          <figcaption className="fine">The Met, 14.1.198. Public domain.</figcaption></figure>
       </section>
 
       <section>
-        <h2>Eight receipts from one life</h2>
-        <p className="intro">His other name was Sambathion and his father was Papias. Two of the receipts are for the tax Rome put on Jews after destroying the Temple. Scholars have long had all eight in the standard collection of Jewish papyri, the CPJ.</p>
-        <ol className="receipts">
-          {RECEIPTS.map(([id, year, tax]) => <li key={id}><Link href={`/texts/${id}`}><b>{year}</b><span>{tax}</span></Link></li>)}
-        </ol>
+        <h2>Things nobody has settled</h2>
+        <p className="intro">Look at the object, weigh the clues and give your verdict. You don’t need Greek.</p>
+        <CaseWall tiles={cases.filter((c) => !c.answer).map(tile)} />
+        <p className="more"><Link href="/cases/fever">New here? Start with an easy one</Link></p>
       </section>
 
-      <section>
-        <h2>Everything found so far</h2>
-        <p className="intro">Each dot is one text, placed near the middle of its date range. The pile of contracts around 600 is mostly legal boilerplate: scribes had begun opening documents “in the name of our Lord Jesus Christ”.</p>
-        <Timeline rows={rows} />
-      </section>
+      <section><FindMap /></section>
 
       <section>
-        <h2>Leads we’re checking</h2>
-        <p className="intro">Two private letters from the 300s have lines close to Paul’s letter to Philemon. We found no earlier mention of this, but no papyrologist has checked it for us yet. They may show how early Christians used Paul. They are not evidence about Jesus himself.</p>
-        <ul className="featured">
-          {["33599", "77998"].map((id) => { const l = leadById.get(id)!; return (
-            <li key={id}><Link href={`/leads/${id}`}><h3>{l.title}</h3><p>{l.summary}</p></Link></li>
-          ); })}
-        </ul>
-        <p><Link href="/leads">All leads, including the ones that failed</Link></p>
-      </section>
-
-      <section>
-        <h2>Start with these</h2>
-        <ul className="featured">
-          {FEATURED.map((id) => { const t = byId.get(id)!; return (
-            <li key={id}><Link href={`/texts/${id}`}><h3>{t.title}</h3><p>{t.date}, {t.place}</p></Link></li>
-          ); })}
-        </ul>
+        <h2>Look for your own</h2>
+        <div className="finder">
+          <form action="/texts" role="search"><label>Search {stats.found} texts and every case<input type="search" name="q" placeholder="Try: tax, letter, Edfu" /></label><button>Search</button></form>
+          <Surprise ids={rows.filter((r) => r.status !== "none").map((r) => r.id)} />
+        </div>
       </section>
 
       <section className="split">
         <div>
           <h2>What this can and can’t tell us</h2>
           <p>Nothing here is an eyewitness record of Jesus of Nazareth. The earliest gospel copy in the set dates to roughly 125–175.</p>
-          <p>What these texts do show is the world around him: how ordinary his name was, when officials began to write the word “Christian”, and how early believers wrote to each other.</p>
+          <p>These texts show the world around him: how ordinary his name was, when officials began to write the word “Christian”, and how early believers wrote to each other.</p>
+          <p>So far we have checked {leads.length} leads and confirmed no new discoveries. It only counts once a specialist agrees.</p>
         </div>
         <div>
           <h2>Latest from the log</h2>

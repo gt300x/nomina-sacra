@@ -8,7 +8,8 @@ export default function Page() {
   const top = data.control["60"], low = data.control["45"], r = data.recall, w = data.control.words;
   return (
     <>
-      <h1>Leads</h1>
+      <p className="crumb"><Link href="/cases">Cases</Link></p>
+      <h1>All leads</h1>
       <p className="intro">A lead is something our search turned up that might be new. None of these is a discovery until a specialist confirms it, and most will turn out to be known or nothing.</p>
       {ORDER.map((s) => {
         const list = leads.filter((l) => l.status === s);

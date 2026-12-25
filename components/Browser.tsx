@@ -7,9 +7,9 @@ import { CATEGORY_LABELS, STATUS_LABELS } from "@/lib/labels";
 
 const norm = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 
-export function Browser({ rows }: { rows: Row[] }) {
+export function Browser({ rows, cases }: { rows: Row[]; cases: { id: string; question: string; object: string }[] }) {
   const params = useSearchParams();
-  const [q, setQ] = useState("");
+  const [q, setQ] = useState(params.get("q") ?? "");
   const [cat, setCat] = useState(params.get("kind") ?? "");
   const [show, setShow] = useState(params.get("show") ?? "");
   const [limit, setLimit] = useState(60);
@@ -18,6 +18,10 @@ export function Browser({ rows }: { rows: Row[] }) {
     return rows.filter((r) => (!cat || r.cat === cat) && (!show || r.status === show) &&
       words.every((w) => norm(`${r.title} ${r.ref} ${r.place} ${r.id} ${r.date}`).includes(w)));
   }, [rows, q, cat, show]);
+  const hits = useMemo(() => {
+    const words = norm(q).split(/\s+/).filter(Boolean);
+    return words.length ? cases.filter((c) => words.every((w) => norm(`${c.question} ${c.object}`).includes(w))) : [];
+  }, [cases, q]);
   return (
     <>
       <div className="filters">
@@ -29,6 +33,7 @@ export function Browser({ rows }: { rows: Row[] }) {
           <option value="">Any</option>
           {Object.entries(STATUS_LABELS).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select></label>
       </div>
+      {hits.length > 0 && <div className="hits"><h2>Cases</h2><ul>{hits.map((c) => <li key={c.id}><Link href={`/cases/${c.id}`}>{c.question}</Link> <small>{c.object}</small></li>)}</ul></div>}
       <p className="count" aria-live="polite">{found.length} {found.length === 1 ? "text" : "texts"}, oldest first</p>
       {found.length === 0 && <p>Nothing matches. Try a shorter search or clear a filter.</p>}
       <ul className="rows">

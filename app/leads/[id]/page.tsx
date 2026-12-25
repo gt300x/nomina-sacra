@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { byId } from "@/lib/data";
+import { caseByLead } from "@/lib/cases";
 import { leadById, leads, LEAD_STATUS } from "@/lib/leads";
 
 type Props = { params: Promise<{ id: string }> };
@@ -26,10 +27,11 @@ export default async function Page({ params }: Props) {
   const s = LEAD_STATUS[l.status];
   return (
     <article className="text">
-      <p className="crumb"><Link href="/leads">Leads</Link></p>
+      <p className="crumb"><Link href="/leads">All leads</Link></p>
       <h1>{l.title}</h1>
       <p className="facts">{l.date}. {l.place}. {l.ref}.</p>
       <p className={`verdict ${l.status}`}><strong>{s.heading}.</strong> {l.reason}</p>
+      {caseByLead.has(l.id) && <p><Link href={`/cases/${caseByLead.get(l.id)!.id}`}>Weigh the clues yourself</Link></p>}
       {l.knownFrom && <p className="fine">{l.status === "ask" ? "Partly noted in" : "Already noted in"}: {l.knownFrom}</p>}
       {l.context && <p>{l.context}</p>}
 

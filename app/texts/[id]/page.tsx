@@ -28,7 +28,7 @@ export default async function Page({ params }: Props) {
   if (!t) notFound();
   return (
     <article className="text">
-      <p className="crumb"><Link href="/texts">Texts</Link></p>
+      <p className="crumb"><Link href="/texts">Explore</Link></p>
       <h1>{t.title}</h1>
       <p className="facts">{t.date}. {t.place}. {t.ref}.</p>
       <div className="pair">
