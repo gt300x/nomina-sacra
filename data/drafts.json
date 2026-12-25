@@ -118,5 +118,29 @@
     "english": "Lord Jesus Christ,\nsave and\nhave mercy on\nyour servant\nSalamanis (?)\n[...]",
     "note": "An inscription from Abu Sha'ar on the Red Sea coast, 4th–6th century. The name at the end is damaged.",
     "confidence": "medium"
+  },
+  "61459": {
+    "title": "A Christmas hymn on a broken pot",
+    "english": "Mary, Mother of God,\nthe ever-virgin, has given birth\ntoday, for us, to Emmanuel,\nGod and man.\nSee, the virgin will conceive\nand bear us a son, and they will call\nhis name Emmanuel,\nwhich means\n“God with you”. A wondrous archangel\nannounced him;\na virgin’s womb conceived him\nwithout intercourse. A virgin conceived,\na virgin carried him,\na virgin was in labor, a virgin\ngave birth, and a virgin she remained:\nbefore the birth a virgin,\nin the birth a virgin,\nafter the birth\na virgin.",
+    "note": "The middle lines quote Isaiah 7:14 as it appears in Matthew 1:23. Matthew has “God with us”; this scribe wrote “with you”. The scribe also spelled by ear, writing Theodokos for Theotokos, “Mother of God”. The text was published in 1926. We haven’t seen that edition, so it may already include a translation.",
+    "confidence": "high"
+  },
+  "65395": {
+    "title": "Shepherds in Bethlehem",
+    "english": "[Heading, perhaps a musical note]\nIn Bethlehem, shepherds were out in the fields. An angel of God\nbrought them the good news of the birth\nof Emmanuel. The glory of the Lord\nshone around the shepherds,\nand he said: “Do not be afraid.” The bodiless one\nproclaimed to them a great joy\nthat is for all the people:\ntoday the king was born, Christ\nand Savior, God, in the city\nof David. We, together with the angels:\n“Glory to God in the highest, and on earth …”\n[The papyrus breaks off]",
+    "note": "This hymn retells Luke 2:8–14. The Berlin museum, which holds the papyrus, has already published an English translation online. This is our own draft from the Greek. The grammar is rough in places, so who is speaking is sometimes a guess.",
+    "confidence": "medium"
+  },
+  "65216": {
+    "title": "The magi, the star and the gifts",
+    "english": "[…] taking […]\n[…] all the powers […]\n[…] a great wonder and […]\n[…] come, let us rise and worship Christ, the […]\n[…] magi saw a star and brought gifts, frankincense […]\n[…] raised the dead, Lord, you who are from a virgin",
+    "note": "Only the middle of each line survives. “Raised” is the editor’s restoration. The text was published in 1926. We haven’t seen that edition, so it may already include a translation.",
+    "confidence": "low"
+  },
+  "64670": {
+    "title": "Angels dancing on earth",
+    "english": "[…]\n[…] said: “Hail, holy one\nand beautiful; hail, blameless one; hail, unsown […]\n[…]; hail, bride unwed.”\nThe angels dance on earth, the heavens too […],\nsaying: “Glory in the highest to God, and\non earth peace among people of good will.”\nThe prophets who came before\nspoke of the […] of the Lord […]\n[…] will give the […]\n[…] asked […]\n[…]",
+    "note": "A greeting to Mary, followed by the angels’ song from Luke 2:14. Many words are the editors’ restorations. A new edition came out in 2025 (Aegyptus 105, pp. 60–64). We haven’t seen it, and it may include a translation.",
+    "confidence": "low"
   }
 }

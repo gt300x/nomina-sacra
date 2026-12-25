@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-24",
+    "title": "Christmas on papyrus",
+    "body": "Four Greek hymns about the birth of Jesus, sung in Egypt between about 500 and 800. One is complete, written on a piece of broken pot, and you can see the photo. All four were already published. They now have draft translations here.",
+    "link": "/christmas",
+    "linkLabel": "Read the hymns"
+  },
+  {
+    "date": "2026-12-24",
     "title": "Thirty leads checked, two worth a closer look",
     "body": "Our search turned up 30 possible finds. AI reviewers checked each one against the Greek and against published scholarship. Thirteen were already known. The two best that remain are letters with lines close to Paul’s letter to Philemon. Neither is a discovery until a papyrologist says so.",
     "link": "/leads",

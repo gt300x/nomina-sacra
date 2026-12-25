@@ -15,6 +15,7 @@ export default function Home() {
   const hero = byId.get("23269")!;
   return (
     <>
+      <Link href="/christmas" className="banner"><strong>Christmas on papyrus</strong> <span>Read a hymn someone wrote on a broken pot about 1,400 years ago</span></Link>
       <section className="hero">
         <div>
           <h1>In February of 96, a man called Jesus paid his poll tax.</h1>

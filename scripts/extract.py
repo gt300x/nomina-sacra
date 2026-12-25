@@ -13,6 +13,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent / 'lib'))
 from epidoc import T, XL, CHRIST, JESUS, XIAN, FORMULA, fold, render, ids, meta, scan_tr, hgv_file
 
 ROOT = Path(sys.argv[1]).resolve()
+# Nativity hymns that call Jesus only "Emmanuel" or "the Lord", so the name search misses them.
+EXTRA = {'61459', '64670'}
 
 def scan(path):
     try: root = ET.parse(path).getroot()
@@ -23,7 +25,7 @@ def scan(path):
     if len(plain) < 8: return None
     f = fold(plain)
     c, j, x = CHRIST.findall(f), JESUS.findall(f), XIAN.findall(f)
-    if not (c or j or x): return ('text', None)
+    if not (c or j or x) and not ('/DCLP/' in path and Path(path).stem in EXTRA): return ('text', None)
     i = ids(root)
     kind = 'literary' if '/DCLP/' in path else 'documentary'
     langs = sorted({d.get(XL) for d in ed if d.get(XL)})
