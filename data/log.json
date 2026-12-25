@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-24",
+    "title": "We’re called Unread now",
+    "body": "This site used to be called Nomina Sacra, after the sacred names early Christian scribes shortened. The new name fits what we’re after: anything in these texts that nobody has noticed yet.",
+    "link": "/cases",
+    "linkLabel": "Help us look"
+  },
+  {
+    "date": "2026-12-24",
     "title": "You can work the cases now",
     "body": "Eleven of our leads are now cases you can judge yourself. Seven already have an answer, so you can train your eye. Four are unsolved. We also list the books we couldn’t open, in case you can.",
     "link": "/cases",

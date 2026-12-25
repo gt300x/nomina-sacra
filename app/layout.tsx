@@ -9,7 +9,7 @@ const coptic = Noto_Sans_Coptic({ weight: "400", subsets: ["coptic"], variable: 
 const hebrew = Noto_Serif_Hebrew({ weight: "400", subsets: ["hebrew"], variable: "--hebrew", preload: false });
 
 export const metadata: Metadata = {
-  title: { default: "Nomina Sacra", template: "%s | Nomina Sacra" },
+  title: { default: "Unread: help solve the mysteries in ancient texts", template: "%s | Unread" },
   robots: { index: false, follow: false },
   description: "Ancient papyri and inscriptions that name Jesus, Christ or Christians, with the original text and draft translations.",
 };
@@ -20,7 +20,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       <body>
         <a className="skip" href="#main">Skip to content</a>
         <header className="top">
-          <Link href="/" className="brand">Nomina Sacra</Link>
+          <Link href="/" className="brand">Unread <span>Help solve the mysteries in ancient texts</span></Link>
           <nav><Link href="/texts">Explore</Link><Link href="/cases">Cases</Link><Link href="/help">Help out</Link><Link href="/log">Log</Link></nav>
         </header>
         <main id="main">{children}</main>

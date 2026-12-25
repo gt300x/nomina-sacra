@@ -1,4 +1,4 @@
-# Nomina Sacra
+# Unread
 
 A site for ancient papyri and inscriptions that name Jesus, Christ or Christians, built from openly licensed data.
 
